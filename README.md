@@ -1,5 +1,5 @@
 # 我的 GitHub Star 收藏 :star:
-> 最后更新: 2026-12-04 06:53:16 | 总计: **617** 个仓库 | 分类: **10** 个 | 标签: **936** 个
+> 最后更新: 2026-12-04 20:06:03 | 总计: **617** 个仓库 | 分类: **10** 个 | 标签: **936** 个
 
 ---
 ## :open_file_folder: 分类目录
@@ -38,7 +38,7 @@
 **157** 个仓库
 
 ### [morluto/rea](https://github.com/morluto/rea)
-**⭐ 488481** | **TypeScript**
+**⭐ 489071** | **TypeScript**
 
 一个基于AI代理的逆向工程工具，可从应用行为分析到原生二进制文件的深度逆向。
 
@@ -48,7 +48,7 @@
 
 ---
 ### [openclaw/openclaw](https://github.com/openclaw/openclaw)
-**⭐ 395623** | **TypeScript**
+**⭐ 395640** | **TypeScript**
 
 这是一个跨平台的个人AI助手，让用户能够拥有和控制自己的数据。
 
@@ -58,7 +58,7 @@
 
 ---
 ### [affaan-m/ECC](https://github.com/affaan-m/ECC)
-**⭐ 315891** | **JavaScript**
+**⭐ 316248** | **JavaScript**
 
 这是一个为Claude Code等AI编程助手设计的性能优化系统，专注于技能、记忆、安全和研究优先的开发。
 
@@ -68,7 +68,7 @@
 
 ---
 ### [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
-**⭐ 268077** | **Python**
+**⭐ 268219** | **Python**
 
 这是一个基于大型语言模型的AI智能体框架，能够根据用户需求进行扩展和成长。
 
@@ -78,7 +78,7 @@
 
 ---
 ### [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills)
-**⭐ 238295** | **None**
+**⭐ 238432** | **None**
 
 这是一个包含改进Claude代码生成行为的提示工程文件的仓库。
 
@@ -88,7 +88,7 @@
 
 ---
 ### [anthropics/skills](https://github.com/anthropics/skills)
-**⭐ 204021** | **Python**
+**⭐ 204236** | **Python**
 
 这是一个用于构建和共享AI代理技能的公共仓库。
 
@@ -98,7 +98,7 @@
 
 ---
 ### [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents)
-**⭐ 172969** | **Shell**
+**⭐ 173063** | **Shell**
 
 一个提供多种具有个性、流程和可交付成果的AI代理（如前端专家、Reddit社区运营、创意注入者等）的完整AI代理机构。
 
@@ -108,7 +108,7 @@
 
 ---
 ### [langgenius/dify](https://github.com/langgenius/dify)
-**⭐ 162380** | **Python**
+**⭐ 162411** | **Python**
 
 Dify是一个用于开发AI智能体工作流的低代码/无代码生产就绪平台。
 
@@ -118,7 +118,7 @@ Dify是一个用于开发AI智能体工作流的低代码/无代码生产就绪�
 
 ---
 ### [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
-**⭐ 158178** | **Python**
+**⭐ 158538** | **Python**
 
 这是一个提供跨平台专业UI/UX设计智能的AI技能工具。
 
@@ -128,7 +128,7 @@ Dify是一个用于开发AI智能体工作流的低代码/无代码生产就绪�
 
 ---
 ### [langflow-ai/langflow](https://github.com/langflow-ai/langflow)
-**⭐ 157088** | **Python**
+**⭐ 157099** | **Python**
 
 Langflow 是一个用于构建和部署 AI 代理及工作流的强大工具。
 
@@ -138,7 +138,7 @@ Langflow 是一个用于构建和部署 AI 代理及工作流的强大工具。
 
 ---
 ### [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)
-**⭐ 156683** | **Python**
+**⭐ 156895** | **Python**
 
 这是一个AI编程助手工具，能将代码、文档、论文或图像文件夹转换为可查询的知识图谱。
 
@@ -148,7 +148,7 @@ Langflow 是一个用于构建和部署 AI 代理及工作流的强大工具。
 
 ---
 ### [stablyai/orca](https://github.com/stablyai/orca)
-**⭐ 154128** | **TypeScript**
+**⭐ 155582** | **TypeScript**
 
 Orca 是一个用于编排和运行多个编码 AI 代理（如 Claude Code、Codex）的平台，支持桌面、移动和远程运行时。
 
@@ -158,7 +158,7 @@ Orca 是一个用于编排和运行多个编码 AI 代理（如 Claude Code、Co
 
 ---
 ### [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo)
-**⭐ 147455** | **Python**
+**⭐ 147533** | **Python**
 
 这是一个利用AI大模型一键生成高清短视频的自动化工具。
 
@@ -168,7 +168,7 @@ Orca 是一个用于编排和运行多个编码 AI 代理（如 Claude Code、Co
 
 ---
 ### [x1xhlol/system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools)
-**⭐ 145009** | **None**
+**⭐ 145017** | **None**
 
 这是一个收集和整理各种AI编程工具（如Cursor、Devin AI、Replit等）的系统提示词、内部工具和AI模型的仓库。
 
@@ -178,7 +178,7 @@ Orca 是一个用于编排和运行多个编码 AI 代理（如 Claude Code、Co
 
 ---
 ### [openai/codex](https://github.com/openai/codex)
-**⭐ 137255** | **Rust**
+**⭐ 137304** | **Rust**
 
 这是一个轻量级的代码助手，可以在终端中运行，帮助开发者编写和优化代码。
 
@@ -188,7 +188,7 @@ Orca 是一个用于编排和运行多个编码 AI 代理（如 Claude Code、Co
 
 ---
 ### [earendil-works/pi](https://github.com/earendil-works/pi)
-**⭐ 125475** | **TypeScript**
+**⭐ 125576** | **TypeScript**
 
 这是一个AI代理工具包，提供编码代理CLI、统一的LLM API、TUI和Web UI库、Slack机器人以及vLLM pods等功能。
 
@@ -198,7 +198,7 @@ Orca 是一个用于编排和运行多个编码 AI 代理（如 Claude Code、Co
 
 ---
 ### [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)
-**⭐ 125172** | **JavaScript**
+**⭐ 125431** | **JavaScript**
 
 这是一个为AI提供审美判断能力的前端工具，旨在提升AI生成内容的品味和质量。
 
@@ -208,7 +208,7 @@ Orca 是一个用于编排和运行多个编码 AI 代理（如 Claude Code、Co
 
 ---
 ### [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman)
-**⭐ 124709** | **Go**
+**⭐ 124821** | **Go**
 
 这是一个通过模仿原始人说话风格来减少Claude AI代码生成中token使用量的技能工具。
 
@@ -217,18 +217,8 @@ Orca 是一个用于编排和运行多个编码 AI 代理（如 Claude Code、Co
 **使用场景**: 在需要控制Claude API调用成本或处理长文本时，通过简化表达来减少token消耗。
 
 ---
-### [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem)
-**⭐ 121593** | **TypeScript**
-
-这是一个Claude Code插件，能够自动记录Claude在编码会话中的所有操作，使用AI压缩存储，并在未来会话中注入相关上下文。
-
-标签: `AI助手增强` `上下文管理`
-
-**使用场景**: 开发者在与Claude AI助手进行编程协作时，该插件可以自动保存历史交互记录，通过智能压缩和检索机制，让Claude在后续会话中保持上下文连续性，提升编程效率。
-
----
 ### [pbakaus/impeccable](https://github.com/pbakaus/impeccable)
-**⭐ 121528** | **Rust**
+**⭐ 121827** | **Rust**
 
 这是一个为AI设计助手提供设计语言和组件的JavaScript库。
 
@@ -237,8 +227,18 @@ Orca 是一个用于编排和运行多个编码 AI 代理（如 Claude Code、Co
 **使用场景**: 用于构建或增强AI驱动的设计工具，使其能够生成或建议更一致、专业的用户界面。
 
 ---
+### [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem)
+**⭐ 121707** | **TypeScript**
+
+这是一个Claude Code插件，能够自动记录Claude在编码会话中的所有操作，使用AI压缩存储，并在未来会话中注入相关上下文。
+
+标签: `AI助手增强` `上下文管理`
+
+**使用场景**: 开发者在与Claude AI助手进行编程协作时，该插件可以自动保存历史交互记录，通过智能压缩和检索机制，让Claude在后续会话中保持上下文连续性，提升编程效率。
+
+---
 ### [tt-a1i/archify](https://github.com/tt-a1i/archify)
-**⭐ 102936** | **JavaScript**
+**⭐ 103206** | **JavaScript**
 
 Archify 是一个 AI Agent 技能，可将任意想法、计划或代码库自动转换为美观的交互式架构图与流程图。
 
@@ -248,7 +248,7 @@ Archify 是一个 AI Agent 技能，可将任意想法、计划或代码库自�
 
 ---
 ### [infiniflow/ragflow](https://github.com/infiniflow/ragflow)
-**⭐ 95113** | **Go**
+**⭐ 95163** | **Go**
 
 RAGFlow是一个开源的检索增强生成引擎，结合了先进的RAG技术和Agent能力，为大型语言模型提供优质的上下文层。
 
@@ -258,7 +258,7 @@ RAGFlow是一个开源的检索增强生成引擎，结合了先进的RAG技术�
 
 ---
 ### [pingdotgg/t3code](https://github.com/pingdotgg/t3code)
-**⭐ 88470** | **TypeScript**
+**⭐ 89042** | **TypeScript**
 
 T3 Code 是一个基于 TypeScript 的 AI 编程助手/代码生成工具，提供网页版和桌面应用。
 
@@ -268,7 +268,7 @@ T3 Code 是一个基于 TypeScript 的 AI 编程助手/代码生成工具，提�
 
 ---
 ### [lobehub/lobehub](https://github.com/lobehub/lobehub)
-**⭐ 86412** | **TypeScript**
+**⭐ 86429** | **TypeScript**
 
 这是一个用于构建、管理和协作AI智能体团队的平台，支持多智能体协作和知识库集成。
 
@@ -278,7 +278,7 @@ T3 Code 是一个基于 TypeScript 的 AI 编程助手/代码生成工具，提�
 
 ---
 ### [bytedance/deer-flow](https://github.com/bytedance/deer-flow)
-**⭐ 86104** | **Python**
+**⭐ 86128** | **Python**
 
 DeerFlow是一个开源的多智能体框架，通过沙箱、记忆、工具和子代理等机制，能够处理从几分钟到数小时不同复杂度的任务。
 
@@ -288,7 +288,7 @@ DeerFlow是一个开源的多智能体框架，通过沙箱、记忆、工具和
 
 ---
 ### [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage)
-**⭐ 85354** | **Python**
+**⭐ 85471** | **Python**
 
 全球首个开源、智能体驱动的视频制作系统，包含12条流水线、52个工具和500+智能体技能，可将AI编程助手转变为完整的视频制作工作室。
 
@@ -298,7 +298,7 @@ DeerFlow是一个开源的多智能体框架，通过沙箱、记忆、工具和
 
 ---
 ### [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills)
-**⭐ 80936** | **Python**
+**⭐ 80980** | **Python**
 
 这是一个收集和整理Claude AI技能、资源和工具的精选列表，用于定制Claude AI工作流程。
 
@@ -308,7 +308,7 @@ DeerFlow是一个开源的多智能体框架，通过沙箱、记忆、工具和
 
 ---
 ### [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis)
-**⭐ 75844** | **Python**
+**⭐ 75917** | **Python**
 
 这是一个基于LLM的A股和H股智能分析工具，整合多数据源行情、实时新闻和Gemini决策，提供自动化股票分析和推送服务。
 
@@ -318,7 +318,7 @@ DeerFlow是一个开源的多智能体框架，通过沙箱、记忆、工具和
 
 ---
 ### [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks)
-**⭐ 74044** | **Python**
+**⭐ 74080** | **Python**
 
 这是一个收集和提取流行聊天机器人（如ChatGPT、Claude和Gemini）系统提示词的仓库。
 
@@ -328,7 +328,7 @@ DeerFlow是一个开源的多智能体框架，通过沙箱、记忆、工具和
 
 ---
 ### [mem0ai/mem0](https://github.com/mem0ai/mem0)
-**⭐ 70016** | **Python**
+**⭐ 70047** | **Python**
 
 为AI代理提供统一的长期记忆层，支持记忆存储、检索和管理。
 
@@ -338,7 +338,7 @@ DeerFlow是一个开源的多智能体框架，通过沙箱、记忆、工具和
 
 ---
 ### [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)
-**⭐ 69637** | **HTML**
+**⭐ 69654** | **HTML**
 
 这是一个关于使用Claude AI进行编程最佳实践的仓库，主要包含HTML示例和指导文档。
 
@@ -348,7 +348,7 @@ DeerFlow是一个开源的多智能体框架，通过沙箱、记忆、工具和
 
 ---
 ### [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics)
-**⭐ 63983** | **Python**
+**⭐ 64002** | **Python**
 
 这是一个基于PyTorch的YOLO（You Only Look Once）目标检测框架，提供训练、验证和部署功能。
 
@@ -358,7 +358,7 @@ DeerFlow是一个开源的多智能体框架，通过沙箱、记忆、工具和
 
 ---
 ### [MemPalace/mempalace](https://github.com/MemPalace/mempalace)
-**⭐ 60807** | **Python**
+**⭐ 60811** | **Python**
 
 这是一个基于Python开发的AI记忆系统，通过向量数据库技术实现高效的信息存储和检索。
 
@@ -368,7 +368,7 @@ DeerFlow是一个开源的多智能体框架，通过沙箱、记忆、工具和
 
 ---
 ### [aaif-goose/goose](https://github.com/aaif-goose/goose)
-**⭐ 57282** | **Rust**
+**⭐ 57297** | **Rust**
 
 一个开源、可扩展的AI代理，超越代码建议，支持安装、执行、编辑和测试，可与任何大型语言模型配合使用。
 
@@ -378,7 +378,7 @@ DeerFlow是一个开源的多智能体框架，通过沙箱、记忆、工具和
 
 ---
 ### [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser)
-**⭐ 55327** | **Rust**
+**⭐ 55441** | **Rust**
 
 这是一个为AI智能体设计的浏览器自动化命令行工具。
 
@@ -388,7 +388,7 @@ DeerFlow是一个开源的多智能体框架，通过沙箱、记忆、工具和
 
 ---
 ### [elder-plinius/CL4R1T4S](https://github.com/elder-plinius/CL4R1T4S)
-**⭐ 53935** | **None**
+**⭐ 53943** | **None**
 
 该仓库收集并公开了多个主流AI系统（如ChatGPT、Gemini等）的系统提示词，旨在提高AI系统的透明度。
 
@@ -398,7 +398,7 @@ DeerFlow是一个开源的多智能体框架，通过沙箱、记忆、工具和
 
 ---
 ### [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official)
-**⭐ 49081** | **Python**
+**⭐ 49122** | **Python**
 
 这是Anthropic官方维护的高质量Claude代码插件目录
 
@@ -408,7 +408,7 @@ DeerFlow是一个开源的多智能体框架，通过沙箱、记忆、工具和
 
 ---
 ### [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot)
-**⭐ 47911** | **Python**
+**⭐ 47940** | **Python**
 
 这是一个支持多平台集成的智能聊天机器人基础设施，能够整合多种即时通讯平台、大语言模型和AI插件。
 
@@ -418,7 +418,7 @@ DeerFlow是一个开源的多智能体框架，通过沙箱、记忆、工具和
 
 ---
 ### [yetone/magpie](https://github.com/yetone/magpie)
-**⭐ 45330** | **Go**
+**⭐ 45612** | **Go**
 
 Magpie 是一个 macOS 菜单栏工具，让用户将 Codex、Claude Code 等 AI 编程代理连接到 DeepSeek、Kimi 等任意大模型后端。
 
@@ -428,7 +428,7 @@ Magpie 是一个 macOS 菜单栏工具，让用户将 Codex、Claude Code 等 AI
 
 ---
 ### [facebookresearch/faiss](https://github.com/facebookresearch/faiss)
-**⭐ 42025** | **C++**
+**⭐ 42031** | **C++**
 
 Faiss是一个用于高效相似性搜索和密集向量聚类的库。
 
@@ -438,7 +438,7 @@ Faiss是一个用于高效相似性搜索和密集向量聚类的库。
 
 ---
 ### [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi)
-**⭐ 40465** | **TypeScript**
+**⭐ 40497** | **TypeScript**
 
 oh-my-pi 是一个面向终端的 AI 编码代理，提供基于哈希锚定的编辑、优化的工具集、LSP 支持、Python、浏览器、子代理等功能。
 
@@ -448,7 +448,7 @@ oh-my-pi 是一个面向终端的 AI 编码代理，提供基于哈希锚定的�
 
 ---
 ### [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins)
-**⭐ 37583** | **Python**
+**⭐ 37602** | **Python**
 
 一个面向知识工作者的开源插件集合，用于在Claude Cowork中扩展功能。
 
@@ -458,7 +458,7 @@ oh-my-pi 是一个面向终端的 AI 编码代理，提供基于哈希锚定的�
 
 ---
 ### [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)
-**⭐ 36400** | **JavaScript**
+**⭐ 36419** | **JavaScript**
 
 这是一个将GPT-Image2提示词工程化的工业级模板库，包含470+个案例逆向工程和20+套模板，支持将提示词作为代码进行管理和复用。
 
@@ -468,13 +468,23 @@ oh-my-pi 是一个面向终端的 AI 编码代理，提供基于哈希锚定的�
 
 ---
 ### [openai/codex-plugin-cc](https://github.com/openai/codex-plugin-cc)
-**⭐ 35673** | **JavaScript**
+**⭐ 35686** | **JavaScript**
 
 这是一个使用Claude Code中的Codex进行代码审查或任务委派的插件。
 
 标签: `代码审查` [`AI助手`](#tag-ai助手)
 
 **使用场景**: 开发者在编写代码时，可以使用此插件调用Codex AI来检查代码质量、发现潜在问题，或将特定的编码任务委托给AI完成。
+
+---
+### [iOfficeAI/AionUi](https://github.com/iOfficeAI/AionUi)
+**⭐ 34662** | **TypeScript**
+
+这是一个免费的本地开源AI协作工具，支持多种AI模型（如Gemini CLI、Claude Code、Codex等）的Web界面。
+
+标签: `AI协作工具` `多模型Web界面`
+
+**使用场景**: 为开发者和用户提供一个统一的本地Web界面，方便与多种AI模型（如Gemini、Claude Code、Codex等）进行交互和协作，无需依赖云端服务。
 
 ---
 ### [Twigpine/openclaude](https://github.com/Twigpine/openclaude)
@@ -487,18 +497,8 @@ oh-my-pi 是一个面向终端的 AI 编码代理，提供基于哈希锚定的�
 **使用场景**: 开发人员可以通过命令行快速调用多种AI模型（如OpenAI、Gemini、DeepSeek等）来生成代码、解释代码或进行编程问题解答。
 
 ---
-### [iOfficeAI/AionUi](https://github.com/iOfficeAI/AionUi)
-**⭐ 34653** | **TypeScript**
-
-这是一个免费的本地开源AI协作工具，支持多种AI模型（如Gemini CLI、Claude Code、Codex等）的Web界面。
-
-标签: `AI协作工具` `多模型Web界面`
-
-**使用场景**: 为开发者和用户提供一个统一的本地Web界面，方便与多种AI模型（如Gemini、Claude Code、Codex等）进行交互和协作，无需依赖云端服务。
-
----
 ### [trycua/cua](https://github.com/trycua/cua)
-**⭐ 34014** | **Rust**
+**⭐ 34177** | **Rust**
 
 为计算机使用代理提供开源基础设施，包括沙箱、SDK和基准测试，用于训练和评估能控制完整桌面（macOS、Linux、Windows）的AI代理。
 
@@ -508,7 +508,7 @@ oh-my-pi 是一个面向终端的 AI 编码代理，提供基于哈希锚定的�
 
 ---
 ### [zeroclaw-labs/zeroclaw](https://github.com/zeroclaw-labs/zeroclaw)
-**⭐ 33673** | **Rust**
+**⭐ 33679** | **Rust**
 
 这是一个用Rust编写的快速、小巧、全自主的AI个人助理基础设施，支持任何操作系统和平台。
 
@@ -518,7 +518,7 @@ oh-my-pi 是一个面向终端的 AI 编码代理，提供基于哈希锚定的�
 
 ---
 ### [langchain-ai/deepagents](https://github.com/langchain-ai/deepagents)
-**⭐ 31779** | **Python**
+**⭐ 31793** | **Python**
 
 这是一个基于LangChain和LangGraph构建的智能代理框架，具备规划工具、文件系统后端和子代理生成能力，用于处理复杂的自动化任务。
 
@@ -528,7 +528,7 @@ oh-my-pi 是一个面向终端的 AI 编码代理，提供基于哈希锚定的�
 
 ---
 ### [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design)
-**⭐ 31604** | **HTML**
+**⭐ 31642** | **HTML**
 
 这是一个为Claude Code设计的HTML原生设计技能库，提供高保真原型、幻灯片和动画制作能力。
 
@@ -538,7 +538,7 @@ oh-my-pi 是一个面向终端的 AI 编码代理，提供基于哈希锚定的�
 
 ---
 ### [TencentCloud/TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory)
-**⭐ 31330** | **TypeScript**
+**⭐ 31342** | **TypeScript**
 
 TencentDB Agent Memory 是一个为AI代理提供完全本地化长期记忆的4层渐进式流水线，无需任何外部API依赖。
 
@@ -548,7 +548,7 @@ TencentDB Agent Memory 是一个为AI代理提供完全本地化长期记忆的4
 
 ---
 ### [e2b-dev/awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-agents)
-**⭐ 31190** | **None**
+**⭐ 31194** | **None**
 
 这是一个收集AI自主代理相关资源的精选列表仓库。
 
@@ -558,7 +558,7 @@ TencentDB Agent Memory 是一个为AI代理提供完全本地化长期记忆的4
 
 ---
 ### [JaidedAI/EasyOCR](https://github.com/JaidedAI/EasyOCR)
-**⭐ 30190** | **Python**
+**⭐ 30191** | **Python**
 
 一个支持80多种语言的开箱即用光学字符识别（OCR）工具库。
 
@@ -568,7 +568,7 @@ TencentDB Agent Memory 是一个为AI代理提供完全本地化长期记忆的4
 
 ---
 ### [alibaba/page-agent](https://github.com/alibaba/page-agent)
-**⭐ 29795** | **TypeScript**
+**⭐ 29796** | **TypeScript**
 
 这是一个基于JavaScript的页面GUI代理工具，允许用户通过自然语言控制网页界面。
 
@@ -578,7 +578,7 @@ TencentDB Agent Memory 是一个为AI代理提供完全本地化长期记忆的4
 
 ---
 ### [gastownhall/beads](https://github.com/gastownhall/beads)
-**⭐ 29360** | **Go**
+**⭐ 29376** | **Go**
 
 这是一个为AI编程助手提供内存增强功能的Go语言库，旨在提升编码代理的长期记忆能力。
 
@@ -588,7 +588,7 @@ TencentDB Agent Memory 是一个为AI代理提供完全本地化长期记忆的4
 
 ---
 ### [BloopAI/vibe-kanban](https://github.com/BloopAI/vibe-kanban)
-**⭐ 28906** | **Rust**
+**⭐ 28913** | **Rust**
 
 这是一个基于AI的看板工具，旨在提升Claude Code、Codex等编码代理的工作效率。
 
@@ -598,7 +598,7 @@ TencentDB Agent Memory 是一个为AI代理提供完全本地化长期记忆的4
 
 ---
 ### [JimLiu/baoyu-skills](https://github.com/JimLiu/baoyu-skills)
-**⭐ 28188** | **TypeScript**
+**⭐ 28214** | **TypeScript**
 
 这是一个为AI代理（如Claude、Codex、OpenClaw）提供技能插件的TypeScript仓库。
 
@@ -608,7 +608,7 @@ TencentDB Agent Memory 是一个为AI代理提供完全本地化长期记忆的4
 
 ---
 ### [google-research/harness2](https://github.com/google-research/harness2)
-**⭐ 26763** | **Python**
+**⭐ 26917** | **Python**
 
 harness2 是 Google Research 开发的一个用于构建和运行机器学习实验的 Python 框架。
 
@@ -618,7 +618,7 @@ harness2 是 Google Research 开发的一个用于构建和运行机器学习实
 
 ---
 ### [agentsmd/agents.md](https://github.com/agentsmd/agents.md)
-**⭐ 25841** | **TypeScript**
+**⭐ 25850** | **TypeScript**
 
 这是一个定义AGENTS.md开放格式的仓库，用于指导AI编码助手完成项目任务。
 
@@ -628,7 +628,7 @@ harness2 是 Google Research 开发的一个用于构建和运行机器学习实
 
 ---
 ### [google-ai-edge/gallery](https://github.com/google-ai-edge/gallery)
-**⭐ 25573** | **Kotlin**
+**⭐ 25581** | **Kotlin**
 
 这是一个展示设备端机器学习和生成式AI用例的画廊，允许用户在本地尝试和使用模型。
 
@@ -638,7 +638,7 @@ harness2 是 Google Research 开发的一个用于构建和运行机器学习实
 
 ---
 ### [deepseek-ai/dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype)
-**⭐ 25095** | **TypeScript**
+**⭐ 25130** | **TypeScript**
 
 一个探索更自主智能体系统的TypeScript原型项目。
 
@@ -648,7 +648,7 @@ harness2 是 Google Research 开发的一个用于构建和运行机器学习实
 
 ---
 ### [slopus/happy](https://github.com/slopus/happy)
-**⭐ 24967** | **Swift**
+**⭐ 24972** | **Swift**
 
 这是一个为Codex和Claude Code提供移动端和Web端客户端的项目，支持实时语音、加密和全功能特性。
 
@@ -657,18 +657,8 @@ harness2 是 Google Research 开发的一个用于构建和运行机器学习实
 **使用场景**: 用户可通过移动设备或网页与Codex和Claude Code等AI代码助手进行交互，实现实时语音对话、加密通信及代码协作。
 
 ---
-### [different-ai/openwork](https://github.com/different-ai/openwork)
-**⭐ 24664** | **TypeScript**
-
-这是一个基于OpenCode的开源协作平台，可作为Claude Cowork的替代方案。
-
-标签: `协作平台` `开源替代`
-
-**使用场景**: 用于团队协作、代码开发和AI辅助编程的工作空间。
-
----
 ### [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft)
-**⭐ 24615** | **TypeScript**
+**⭐ 24777** | **TypeScript**
 
 一个为 Claude Code 和 Codex 提供 AI 视频制作技能的工具库，基于 Remotion 生成电影级产品视频，包含 152 个镜头配方卡片、209 个动态预览和生产级模板。
 
@@ -677,8 +667,18 @@ harness2 是 Google Research 开发的一个用于构建和运行机器学习实
 **使用场景**: 用于让 AI 代理（如 Claude Code、Codex）自动生成电影级产品宣传视频，适合营销推广、产品展示和动态设计场景。
 
 ---
+### [different-ai/openwork](https://github.com/different-ai/openwork)
+**⭐ 24665** | **TypeScript**
+
+这是一个基于OpenCode的开源协作平台，可作为Claude Cowork的替代方案。
+
+标签: `协作平台` `开源替代`
+
+**使用场景**: 用于团队协作、代码开发和AI辅助编程的工作空间。
+
+---
 ### [coleam00/Archon](https://github.com/coleam00/Archon)
-**⭐ 24056** | **TypeScript**
+**⭐ 24060** | **TypeScript**
 
 这是一个开源的AI编码工具构建器，用于创建确定性和可重复的AI编码工作流。
 
@@ -688,7 +688,7 @@ harness2 是 Google Research 开发的一个用于构建和运行机器学习实
 
 ---
 ### [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills)
-**⭐ 22784** | **Python**
+**⭐ 22793** | **Python**
 
 数字生命卡兹克开源的AI技能合集，包含多种AI相关工具和脚本。
 
@@ -698,7 +698,7 @@ harness2 是 Google Research 开发的一个用于构建和运行机器学习实
 
 ---
 ### [snarktank/ralph](https://github.com/snarktank/ralph)
-**⭐ 22399** | **TypeScript**
+**⭐ 22398** | **TypeScript**
 
 Ralph是一个自主运行的AI代理循环，持续运行直到所有产品需求文档项目完成。
 
@@ -708,7 +708,7 @@ Ralph是一个自主运行的AI代理循环，持续运行直到所有产品需�
 
 ---
 ### [pydantic/pydantic-ai](https://github.com/pydantic/pydantic-ai)
-**⭐ 21528** | **Python**
+**⭐ 21541** | **Python**
 
 基于Pydantic的AI Agent框架，用于构建和编排智能代理应用。
 
@@ -718,7 +718,7 @@ Ralph是一个自主运行的AI代理循环，持续运行直到所有产品需�
 
 ---
 ### [teng-lin/notebooklm-py](https://github.com/teng-lin/notebooklm-py)
-**⭐ 20468** | **Python**
+**⭐ 20475** | **Python**
 
 一个非官方的Python API和智能体技能库，用于以编程方式访问Google NotebookLM的全部功能，包括Web UI未暴露的能力。
 
@@ -728,7 +728,7 @@ Ralph是一个自主运行的AI代理循环，持续运行直到所有产品需�
 
 ---
 ### [open-jarvis/OpenJarvis](https://github.com/open-jarvis/OpenJarvis)
-**⭐ 20055** | **Python**
+**⭐ 20110** | **Python**
 
 OpenJarvis 是一个在个人设备上运行的个人 AI 助手项目。
 
@@ -738,7 +738,7 @@ OpenJarvis 是一个在个人设备上运行的个人 AI 助手项目。
 
 ---
 ### [greensock/gsap-skills](https://github.com/greensock/gsap-skills)
-**⭐ 19496** | **None**
+**⭐ 19525** | **None**
 
 这是GSAP官方为AI编程代理提供的技能库，用于教授如何正确使用GSAP动画平台。
 
@@ -748,7 +748,7 @@ OpenJarvis 是一个在个人设备上运行的个人 AI 助手项目。
 
 ---
 ### [Huanshere/VideoLingo](https://github.com/Huanshere/VideoLingo)
-**⭐ 19481** | **Python**
+**⭐ 19485** | **Python**
 
 这是一个全自动AI视频字幕处理工具，能够一键完成字幕切割、翻译、对齐和配音，实现视频内容的本地化处理。
 
@@ -768,7 +768,7 @@ OpenJarvis 是一个在个人设备上运行的个人 AI 助手项目。
 
 ---
 ### [composio-community/awesome-codex-skills](https://github.com/composio-community/awesome-codex-skills)
-**⭐ 17506** | **Python**
+**⭐ 17510** | **Python**
 
 一个精选的实用Codex技能列表，用于通过Codex CLI和API自动化工作流程。
 
@@ -778,7 +778,7 @@ OpenJarvis 是一个在个人设备上运行的个人 AI 助手项目。
 
 ---
 ### [xpzouying/xiaohongshu-mcp](https://github.com/xpzouying/xiaohongshu-mcp)
-**⭐ 17463** | **Go**
+**⭐ 17472** | **Go**
 
 这是一个为小红书平台提供MCP（模型上下文协议）服务的Go语言服务器。
 
@@ -788,7 +788,7 @@ OpenJarvis 是一个在个人设备上运行的个人 AI 助手项目。
 
 ---
 ### [Anionex/banana-slides](https://github.com/Anionex/banana-slides)
-**⭐ 16128** | **Python**
+**⭐ 16135** | **Python**
 
 这是一个基于nano banana pro的AI原生PPT生成应用，能够通过文字描述自动创建可编辑的演示文稿。
 
@@ -798,7 +798,7 @@ OpenJarvis 是一个在个人设备上运行的个人 AI 助手项目。
 
 ---
 ### [siteboon/claudecodeui](https://github.com/siteboon/claudecodeui)
-**⭐ 14893** | **TypeScript**
+**⭐ 14905** | **TypeScript**
 
 这是一个为Claude Code、Cursor CLI和Codex提供移动端和网页端界面的开源GUI工具，帮助用户远程管理AI编程会话和项目。
 
@@ -808,7 +808,7 @@ OpenJarvis 是一个在个人设备上运行的个人 AI 助手项目。
 
 ---
 ### [TencentCloud/CubeSandbox](https://github.com/TencentCloud/CubeSandbox)
-**⭐ 13546** | **Go**
+**⭐ 13553** | **Go**
 
 这是一个用Rust编写的即时、并发、安全且轻量级的AI Agent沙箱环境。
 
@@ -818,7 +818,7 @@ OpenJarvis 是一个在个人设备上运行的个人 AI 助手项目。
 
 ---
 ### [Piebald-AI/claude-code-system-prompts](https://github.com/Piebald-AI/claude-code-system-prompts)
-**⭐ 13277** | **JavaScript**
+**⭐ 13280** | **JavaScript**
 
 这是一个收集和整理Claude Code系统提示词、工具描述和子代理提示的仓库。
 
@@ -828,7 +828,7 @@ OpenJarvis 是一个在个人设备上运行的个人 AI 助手项目。
 
 ---
 ### [MemTensor/MemOS](https://github.com/MemTensor/MemOS)
-**⭐ 12572** | **TypeScript**
+**⭐ 12575** | **TypeScript**
 
 这是一个为LLM和智能体系统设计的AI记忆操作系统，支持跨任务技能记忆的持久化存储、复用和演进。
 
@@ -838,7 +838,7 @@ OpenJarvis 是一个在个人设备上运行的个人 AI 助手项目。
 
 ---
 ### [ibelick/ui-skills](https://github.com/ibelick/ui-skills)
-**⭐ 11663** | **TypeScript**
+**⭐ 11685** | **TypeScript**
 
 这是一个用于提升AI助手构建的界面质量的技能集合库。
 
@@ -858,7 +858,7 @@ OpenJarvis 是一个在个人设备上运行的个人 AI 助手项目。
 
 ---
 ### [microsoft/UFO](https://github.com/microsoft/UFO)
-**⭐ 10260** | **Python**
+**⭐ 10263** | **Python**
 
 UFO³是一个基于Python的Windows桌面自动化代理框架，利用大语言模型实现智能GUI操作和任务自动化。
 
@@ -868,7 +868,7 @@ UFO³是一个基于Python的Windows桌面自动化代理框架，利用大语�
 
 ---
 ### [droidrun/mobilerun](https://github.com/droidrun/mobilerun)
-**⭐ 10185** | **Python**
+**⭐ 10194** | **Python**
 
 这是一个使用自然语言命令自动化移动设备的AI代理工具。
 
@@ -878,7 +878,7 @@ UFO³是一个基于Python的Windows桌面自动化代理框架，利用大语�
 
 ---
 ### [Fei-Craft/DS-Bot](https://github.com/Fei-Craft/DS-Bot)
-**⭐ 9750** | **JavaScript**
+**⭐ 9797** | **JavaScript**
 
 一个基于 DeepSeek Harness 的多智能体机器人团队，支持主机器人、机器人间消息传递和群聊功能。
 
@@ -898,7 +898,7 @@ UFO³是一个基于Python的Windows桌面自动化代理框架，利用大语�
 
 ---
 ### [larashero3-dotcom/lieflat-less-ai-tone](https://github.com/larashero3-dotcom/lieflat-less-ai-tone)
-**⭐ 9573** | **Python**
+**⭐ 9600** | **Python**
 
 一个基于283万字语料统计的去除AI写作痕迹（去AI味）的Python工具。
 
@@ -907,18 +907,8 @@ UFO³是一个基于Python的Windows桌面自动化代理框架，利用大语�
 **使用场景**: 用于对AI生成的文本进行后处理，降低其AI痕迹，使其更接近人类写作风格，适用于内容创作、学术写作等场景。
 
 ---
-### [revfactory/harness](https://github.com/revfactory/harness)
-**⭐ 9426** | **None**
-
-Harness 是一种元技能，用于设计特定领域的智能体团队、定义专业智能体并生成它们使用的技能。
-
-标签: [`Claude Code`](#tag-claude-code) `claude-code-plugin` `harness` `harness-engineering`
-
-**使用场景**: 用于构建和编排针对特定领域（如软件工程）的AI智能体团队，自动生成智能体所需的技能和工具，提升复杂任务的自动化水平。
-
----
 ### [X-PLUG/MobileAgent](https://github.com/X-PLUG/MobileAgent)
-**⭐ 9426** | **Python**
+**⭐ 9428** | **Python**
 
 这是一个基于多模态大语言模型的移动端GUI智能体，能够自动化操作Android和iOS应用。
 
@@ -927,8 +917,18 @@ Harness 是一种元技能，用于设计特定领域的智能体团队、定义
 **使用场景**: 可用于移动应用自动化测试、智能助手、无障碍辅助操作等场景，通过自然语言指令控制手机完成复杂任务。
 
 ---
+### [revfactory/harness](https://github.com/revfactory/harness)
+**⭐ 9427** | **None**
+
+Harness 是一种元技能，用于设计特定领域的智能体团队、定义专业智能体并生成它们使用的技能。
+
+标签: [`Claude Code`](#tag-claude-code) `claude-code-plugin` `harness` `harness-engineering`
+
+**使用场景**: 用于构建和编排针对特定领域（如软件工程）的AI智能体团队，自动生成智能体所需的技能和工具，提升复杂任务的自动化水平。
+
+---
 ### [zai-org/ZCode](https://github.com/zai-org/ZCode)
-**⭐ 9049** | **TypeScript**
+**⭐ 9055** | **TypeScript**
 
 Z.ai 推出的编码智能体框架，提供强大、智能且可扩展的 AI 编程辅助能力。
 
@@ -938,7 +938,7 @@ Z.ai 推出的编码智能体框架，提供强大、智能且可扩展的 AI �
 
 ---
 ### [google/adk-go](https://github.com/google/adk-go)
-**⭐ 9038** | **Go**
+**⭐ 9043** | **Go**
 
 这是一个用于构建、评估和部署复杂AI代理的开源Go工具包。
 
@@ -948,7 +948,7 @@ Z.ai 推出的编码智能体框架，提供强大、智能且可扩展的 AI �
 
 ---
 ### [Infrasys-AI/AIInfra](https://github.com/Infrasys-AI/AIInfra)
-**⭐ 8710** | **Jupyter Notebook**
+**⭐ 8713** | **Jupyter Notebook**
 
 提供AI系统从底层硬件到上层软件栈支持大模型训练和推理的基础设施资源。
 
@@ -958,7 +958,7 @@ Z.ai 推出的编码智能体框架，提供强大、智能且可扩展的 AI �
 
 ---
 ### [anomalyco/models.dev](https://github.com/anomalyco/models.dev)
-**⭐ 7840** | **TypeScript**
+**⭐ 7843** | **TypeScript**
 
 一个开源的AI模型数据库，用于存储和检索各种AI模型。
 
@@ -968,7 +968,7 @@ Z.ai 推出的编码智能体框架，提供强大、智能且可扩展的 AI �
 
 ---
 ### [xerrors/Yuxi](https://github.com/xerrors/Yuxi)
-**⭐ 7782** | **Python**
+**⭐ 7792** | **Python**
 
 这是一个基于LangChain构建的智能体平台，集成了轻量级RAG知识库和知识图谱功能。
 
@@ -988,7 +988,7 @@ Z.ai 推出的编码智能体框架，提供强大、智能且可扩展的 AI �
 
 ---
 ### [tw93/Waza](https://github.com/tw93/Waza)
-**⭐ 7673** | **Python**
+**⭐ 7674** | **Python**
 
 这是一个用于审计Claude Code配置健康状况的工具。
 
@@ -998,7 +998,7 @@ Z.ai 推出的编码智能体框架，提供强大、智能且可扩展的 AI �
 
 ---
 ### [eternityspring/shuohao-skills](https://github.com/eternityspring/shuohao-skills)
-**⭐ 7464** | **JavaScript**
+**⭐ 7479** | **JavaScript**
 
 为AI短剧制作提供一套技能集合，涵盖角色拆解、大纲编排、场景与道具设定及剧本编写，支持在Claude Code和codex中运行。
 
@@ -1008,7 +1008,7 @@ Z.ai 推出的编码智能体框架，提供强大、智能且可扩展的 AI �
 
 ---
 ### [craft-ai-agents/craft-agents-oss](https://github.com/craft-ai-agents/craft-agents-oss)
-**⭐ 7349** | **TypeScript**
+**⭐ 7352** | **TypeScript**
 
 一个基于TypeScript构建的开源AI代理框架，用于创建和管理智能代理。
 
@@ -1018,7 +1018,7 @@ Z.ai 推出的编码智能体框架，提供强大、智能且可扩展的 AI �
 
 ---
 ### [antvis/Infographic](https://github.com/antvis/Infographic)
-**⭐ 7214** | **TypeScript**
+**⭐ 7217** | **TypeScript**
 
 这是一个基于AI的图表生成和渲染框架，能够将文字描述自动转换为可视化图表。
 
@@ -1038,7 +1038,7 @@ Z.ai 推出的编码智能体框架，提供强大、智能且可扩展的 AI �
 
 ---
 ### [op7418/CodePilot](https://github.com/op7418/CodePilot)
-**⭐ 6540** | **TypeScript**
+**⭐ 6538** | **TypeScript**
 
 这是一个基于Electron和Next.js构建的桌面GUI应用，用于可视化管理和使用Claude Code进行聊天、编程和项目管理。
 
@@ -1048,7 +1048,7 @@ Z.ai 推出的编码智能体框架，提供强大、智能且可扩展的 AI �
 
 ---
 ### [KunAgent/Kun](https://github.com/KunAgent/Kun)
-**⭐ 6387** | **TypeScript**
+**⭐ 6385** | **TypeScript**
 
 Kun是一个将AI代理工作空间（包含代码和写作模式）集成到应用程序中的工具。
 
@@ -1068,7 +1068,7 @@ BibiGPT 是一个音视频内容 AI 一键总结与对话工具，支持 Bilibil
 
 ---
 ### [liuzhao1225/YouDub-Desktop](https://github.com/liuzhao1225/YouDub-Desktop)
-**⭐ 5932** | **TypeScript**
+**⭐ 5937** | **TypeScript**
 
 一个基于Web UI的音频翻译和配音工具
 
@@ -1088,7 +1088,7 @@ BibiGPT 是一个音视频内容 AI 一键总结与对话工具，支持 Bilibil
 
 ---
 ### [HisMax/RedInk](https://github.com/HisMax/RedInk)
-**⭐ 5764** | **Python**
+**⭐ 5767** | **Python**
 
 基于Nano Banana Pro硬件的一站式小红书图文生成工具，能够根据一句话自动生成配图和文案。
 
@@ -1098,7 +1098,7 @@ BibiGPT 是一个音视频内容 AI 一键总结与对话工具，支持 Bilibil
 
 ---
 ### [benjitaylor/agentation](https://github.com/benjitaylor/agentation)
-**⭐ 5539** | **TypeScript**
+**⭐ 5546** | **TypeScript**
 
 这是一个为AI智能体提供可视化反馈的工具。
 
@@ -1107,18 +1107,8 @@ BibiGPT 是一个音视频内容 AI 一键总结与对话工具，支持 Bilibil
 **使用场景**: 开发者在构建或调试AI智能体时，可以使用此工具来直观地观察和分析智能体的决策过程与状态变化。
 
 ---
-### [ZJU-REAL/Easel](https://github.com/ZJU-REAL/Easel)
-**⭐ 5094** | **Python**
-
-一个开源的AI社交媒体智能体，用于发现热点趋势、创作内容、一键发布至各大平台并分析内容效果。
-
-标签: [`AI代理`](#tag-ai代理) [`自动化`](#tag-自动化) `社交媒体` `内容创作` [`Python`](#tag-python)
-
-**使用场景**: 适用于社交媒体运营者或内容创作者，自动发现热点、生成内容并发布到小红书、抖音、知乎、哔哩哔哩等平台，同时分析内容效果以优化策略。
-
----
 ### [Arekejoker/qwen21-nsfw-pose-skill](https://github.com/Arekejoker/qwen21-nsfw-pose-skill)
-**⭐ 4982** | **Python**
+**⭐ 5114** | **Python**
 
 一个为 Qwen-Image 2.1 提供 NSFW/姿势出图能力的 Agent Skill，包含作者级提示词配方、NSFW LoRA 和 136 种姿势的 VNCCS 人偶控制，适用于 Claude Code、Codex、Cursor、OpenClaw 等 AI 编程助手。
 
@@ -1127,8 +1117,18 @@ BibiGPT 是一个音视频内容 AI 一键总结与对话工具，支持 Bilibil
 **使用场景**: 在 Claude Code、Codex、Cursor 等 AI 编程助手或 OpenClaw 中，通过调用该 skill 生成带有指定姿势和 NSFW 内容的 Qwen-Image 2.1 图像。
 
 ---
+### [ZJU-REAL/Easel](https://github.com/ZJU-REAL/Easel)
+**⭐ 5110** | **Python**
+
+一个开源的AI社交媒体智能体，用于发现热点趋势、创作内容、一键发布至各大平台并分析内容效果。
+
+标签: [`AI代理`](#tag-ai代理) [`自动化`](#tag-自动化) `社交媒体` `内容创作` [`Python`](#tag-python)
+
+**使用场景**: 适用于社交媒体运营者或内容创作者，自动发现热点、生成内容并发布到小红书、抖音、知乎、哔哩哔哩等平台，同时分析内容效果以优化策略。
+
+---
 ### [langflow-ai/openrag](https://github.com/langflow-ai/openrag)
-**⭐ 4702** | **Python**
+**⭐ 4703** | **Python**
 
 OpenRAG是一个基于Langflow、Docling和Opensearch构建的综合性检索增强生成平台。
 
@@ -1138,7 +1138,7 @@ OpenRAG是一个基于Langflow、Docling和Opensearch构建的综合性检索增
 
 ---
 ### [ginobefun/BestBlogs](https://github.com/ginobefun/BestBlogs)
-**⭐ 4103** | **TypeScript**
+**⭐ 4104** | **TypeScript**
 
 这是一个聚合顶级编程、人工智能、产品及科技文章并提供AI摘要与评分的博客推荐平台。
 
@@ -1148,7 +1148,7 @@ OpenRAG是一个基于Langflow、Docling和Opensearch构建的综合性检索增
 
 ---
 ### [EverMind-AI/MSA](https://github.com/EverMind-AI/MSA)
-**⭐ 3521** | **Python**
+**⭐ 3520** | **Python**
 
 这是一个实现内存稀疏注意力机制的可扩展框架，用于处理长达1亿个token的超长上下文序列。
 
@@ -1158,7 +1158,7 @@ OpenRAG是一个基于Langflow、Docling和Opensearch构建的综合性检索增
 
 ---
 ### [minitap-ai/mobile-use](https://github.com/minitap-ai/mobile-use)
-**⭐ 3439** | **Python**
+**⭐ 3438** | **Python**
 
 这是一个让AI智能体能够像人类一样操作真实Android和iOS移动应用的Python库。
 
@@ -1178,7 +1178,7 @@ OpenRAG是一个基于Langflow、Docling和Opensearch构建的综合性检索增
 
 ---
 ### [MiniMax-AI/Mini-Agent](https://github.com/MiniMax-AI/Mini-Agent)
-**⭐ 3083** | **Python**
+**⭐ 3084** | **Python**
 
 这是一个展示智能体核心执行流程和生产级特性的最小化专业单智能体演示项目。
 
@@ -1188,7 +1188,7 @@ OpenRAG是一个基于Langflow、Docling和Opensearch构建的综合性检索增
 
 ---
 ### [DIYgod/pinky](https://github.com/DIYgod/pinky)
-**⭐ 3008** | **Go**
+**⭐ 3021** | **Go**
 
 让AI代理在用户监督下操作手机，实现人机协同的移动端自动化。
 
@@ -1208,7 +1208,7 @@ OpenRAG是一个基于Langflow、Docling和Opensearch构建的综合性检索增
 
 ---
 ### [codeany-ai/open-agent-sdk-typescript](https://github.com/codeany-ai/open-agent-sdk-typescript)
-**⭐ 2744** | **TypeScript**
+**⭐ 2743** | **TypeScript**
 
 这是一个用于构建AI代理的TypeScript SDK，作为claude-agent-sdk的替代方案，不依赖CLI工具。
 
@@ -1228,7 +1228,7 @@ OpenRAG是一个基于Langflow、Docling和Opensearch构建的综合性检索增
 
 ---
 ### [1sdv/TripStar](https://github.com/1sdv/TripStar)
-**⭐ 2619** | **Vue**
+**⭐ 2618** | **Vue**
 
 这是一个基于AI的旅行规划智能体应用，帮助用户解决旅行信息过载和决策疲劳问题。
 
@@ -1238,7 +1238,7 @@ OpenRAG是一个基于Langflow、Docling和Opensearch构建的综合性检索增
 
 ---
 ### [yyjeqhc/webcodex](https://github.com/yyjeqhc/webcodex)
-**⭐ 2554** | **Rust**
+**⭐ 2557** | **Rust**
 
 为云端AI代理（如ChatGPT、Claude等）提供在用户自己机器上运行的真实开发环境。
 
@@ -1268,7 +1268,7 @@ OpenRAG是一个基于Langflow、Docling和Opensearch构建的综合性检索增
 
 ---
 ### [Lynpoint/CyberVerse](https://github.com/Lynpoint/CyberVerse)
-**⭐ 2125** | **Python**
+**⭐ 2126** | **Python**
 
 一个开源的实时数字人智能体平台，用于构建支持语音优先的AI代理，集成WebRTC、记忆、工具、RAG和可选的数字人视频功能。
 
@@ -1288,7 +1288,7 @@ OpenRAG是一个基于Langflow、Docling和Opensearch构建的综合性检索增
 
 ---
 ### [fengyiqicoder/awesome-fable-5.2](https://github.com/fengyiqicoder/awesome-fable-5.2)
-**⭐ 1882** | **None**
+**⭐ 1917** | **None**
 
 一个收录用 Claude Fable 5.2 构建的游戏、3D 世界和网页的精选列表，包含可实际打开的在线作品和视频演示。
 
@@ -1298,7 +1298,7 @@ OpenRAG是一个基于Langflow、Docling和Opensearch构建的综合性检索增
 
 ---
 ### [awdr74100/figwright](https://github.com/awdr74100/figwright)
-**⭐ 1641** | **TypeScript**
+**⭐ 1651** | **TypeScript**
 
 一个免费的双向Figma MCP服务器，可将设计稿转换为框架感知的代码，并支持将代码推回画布，兼容Claude Code、Cursor、Codex等MCP客户端。
 
@@ -1348,7 +1348,7 @@ OpenRAG是一个基于Langflow、Docling和Opensearch构建的综合性检索增
 
 ---
 ### [Innei/artideck](https://github.com/Innei/artideck)
-**⭐ 1143** | **JavaScript**
+**⭐ 1150** | **JavaScript**
 
 Ryugi 是一个为编码代理提供交互式视觉工件（如原型图、设计文档、白板、HTML 测试台和验证报告）的工具，用户可在工件上评论，评论会反馈给代理。
 
@@ -1387,6 +1387,16 @@ Ryugi 是一个为编码代理提供交互式视觉工件（如原型图、设�
 **使用场景**: 用于构建和管理多智能体协作系统，适用于自动化工作流、智能客服、研究助手等场景。
 
 ---
+### [flyhero/antumi](https://github.com/flyhero/antumi)
+**⭐ 871** | **TypeScript**
+
+一个多Agent工作台，支持Claude Code、Codex、Cursor等AI编程助手，可查看额度、断档续用、多任务并行和Agent协作。
+
+标签: [`AI代理`](#tag-ai代理) [`开发工具`](#tag-开发工具) [`Claude Code`](#tag-claude-code) [`MCP`](#tag-mcp) [`桌面应用`](#tag-桌面应用) [`TypeScript`](#tag-typescript) [`agent`](#tag-agent)
+
+**使用场景**: 开发者使用多个AI编程助手进行并行开发时，统一管理工作台，监控额度使用，在额度耗尽时保持任务连续，并让不同Agent协作完成复杂开发任务。
+
+---
 ### [ZeroZ-lab/cc-design](https://github.com/ZeroZ-lab/cc-design)
 **⭐ 830** | **JavaScript**
 
@@ -1417,16 +1427,6 @@ Ryugi 是一个为编码代理提供交互式视觉工件（如原型图、设�
 **使用场景**: 用户可以通过此桌面客户端方便地调用DeepSeek的OCR服务，实时识别图片或截图中的文字，适用于需要快速提取图像中文本的场景。
 
 ---
-### [flyhero/antumi](https://github.com/flyhero/antumi)
-**⭐ 755** | **TypeScript**
-
-一个多Agent工作台，支持Claude Code、Codex、Cursor等AI编程助手，可查看额度、断档续用、多任务并行和Agent协作。
-
-标签: [`AI代理`](#tag-ai代理) [`开发工具`](#tag-开发工具) [`Claude Code`](#tag-claude-code) [`MCP`](#tag-mcp) [`桌面应用`](#tag-桌面应用) [`TypeScript`](#tag-typescript) [`agent`](#tag-agent)
-
-**使用场景**: 开发者使用多个AI编程助手进行并行开发时，统一管理工作台，监控额度使用，在额度耗尽时保持任务连续，并让不同Agent协作完成复杂开发任务。
-
----
 ### [AlexAnys/openclaw-feishu](https://github.com/AlexAnys/openclaw-feishu)
 **⭐ 686** | **TypeScript**
 
@@ -1448,7 +1448,7 @@ Ryugi 是一个为编码代理提供交互式视觉工件（如原型图、设�
 
 ---
 ### [Tongyi-MAI/OpenGCUA](https://github.com/Tongyi-MAI/OpenGCUA)
-**⭐ 636** | **HTML**
+**⭐ 639** | **HTML**
 
 一个开源技术栈，用于构建通用计算机使用智能体，结合代码执行、GUI交互和跨设备控制能力。
 
@@ -1488,7 +1488,7 @@ Ryugi 是一个为编码代理提供交互式视觉工件（如原型图、设�
 
 ---
 ### [VanGong1999/screen-creative-skills](https://github.com/VanGong1999/screen-creative-skills)
-**⭐ 538** | **Python**
+**⭐ 540** | **Python**
 
 提供31个影视创作评估与策划的AI Agent技能，支持竖屏短剧和长剧IP改编的自动化工作流。
 
@@ -1498,7 +1498,7 @@ Ryugi 是一个为编码代理提供交互式视觉工件（如原型图、设�
 
 ---
 ### [physiclaw/PhysiClaw](https://github.com/physiclaw/PhysiClaw)
-**⭐ 437** | **Python**
+**⭐ 438** | **Python**
 
 一个与真实世界交互的AI代理，可能涉及物理世界感知与操作。
 
@@ -1538,7 +1538,7 @@ Ryugi 是一个为编码代理提供交互式视觉工件（如原型图、设�
 
 ---
 ### [frontier-harness-eval/eval](https://github.com/frontier-harness-eval/eval)
-**⭐ 406** | **Python**
+**⭐ 407** | **Python**
 
 FrontierHarness Eval 是一个公开的评估结果和任务定义仓库，用于测试和比较多种AI编码代理工具（如Claude Code、Codex等）的性能。
 
@@ -1548,7 +1548,7 @@ FrontierHarness Eval 是一个公开的评估结果和任务定义仓库，用�
 
 ---
 ### [joeseesun/qiaomu-meta-skill](https://github.com/joeseesun/qiaomu-meta-skill)
-**⭐ 393** | **Python**
+**⭐ 392** | **Python**
 
 将工作流转化为可研究、可评测、可发布的Agent技能（Skill）的框架，支持技能创建、评估与发布。
 
@@ -1578,7 +1578,7 @@ FrontierHarness Eval 是一个公开的评估结果和任务定义仓库，用�
 
 ---
 ### [nexus-research-lab/nexus](https://github.com/nexus-research-lab/nexus)
-**⭐ 166** | **Go**
+**⭐ 167** | **Go**
 
 一个用于持久化、主动式AI智能体的多智能体协作平台，支持房间、工作区、技能和外部服务。
 
@@ -1613,7 +1613,7 @@ FrontierHarness Eval 是一个公开的评估结果和任务定义仓库，用�
 **44** 个仓库
 
 ### [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)
-**⭐ 132138** | **None**
+**⭐ 132411** | **None**
 
 收集各大流行网站的DESIGN.md文件，这些文件记录了设计系统，可用于帮助AI编程助手构建匹配的UI。
 
@@ -1623,7 +1623,7 @@ FrontierHarness Eval 是一个公开的评估结果和任务定义仓库，用�
 
 ---
 ### [shadcn-ui/ui](https://github.com/shadcn-ui/ui)
-**⭐ 129902** | **TypeScript**
+**⭐ 129951** | **TypeScript**
 
 这是一个基于React的UI组件库，提供美观、可访问的组件，支持多种前端框架。
 
@@ -1633,7 +1633,7 @@ FrontierHarness Eval 是一个公开的评估结果和任务定义仓库，用�
 
 ---
 ### [DavidHDev/react-bits](https://github.com/DavidHDev/react-bits)
-**⭐ 53375** | **JavaScript**
+**⭐ 53424** | **JavaScript**
 
 一个开源的React组件集合，提供动画、交互式和完全可定制的组件，用于构建令人难忘的网站。
 
@@ -1643,7 +1643,7 @@ FrontierHarness Eval 是一个公开的评估结果和任务定义仓库，用�
 
 ---
 ### [slab/quill](https://github.com/slab/quill)
-**⭐ 47380** | **TypeScript**
+**⭐ 47379** | **TypeScript**
 
 Quill是一个现代化的所见即所得富文本编辑器，专注于兼容性和可扩展性。
 
@@ -1653,7 +1653,7 @@ Quill是一个现代化的所见即所得富文本编辑器，专注于兼容性
 
 ---
 ### [fastapi/full-stack-fastapi-template](https://github.com/fastapi/full-stack-fastapi-template)
-**⭐ 46405** | **TypeScript**
+**⭐ 46409** | **TypeScript**
 
 一个全栈现代Web应用模板，集成了FastAPI、React、SQLModel、PostgreSQL、Docker和GitHub Actions等工具。
 
@@ -1663,7 +1663,7 @@ Quill是一个现代化的所见即所得富文本编辑器，专注于兼容性
 
 ---
 ### [ueberdosis/tiptap](https://github.com/ueberdosis/tiptap)
-**⭐ 39212** | **TypeScript**
+**⭐ 39216** | **TypeScript**
 
 一个无头富文本编辑器框架，专为网页开发者设计，基于ProseMirror构建，支持Vue和React。
 
@@ -1673,7 +1673,7 @@ Quill是一个现代化的所见即所得富文本编辑器，专注于兼容性
 
 ---
 ### [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides)
-**⭐ 33660** | **JavaScript**
+**⭐ 33730** | **JavaScript**
 
 这是一个使用Claude前端技能创建精美网页幻灯片的仓库。
 
@@ -1693,7 +1693,7 @@ Quill是一个现代化的所见即所得富文本编辑器，专注于兼容性
 
 ---
 ### [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance)
-**⭐ 28923** | **None**
+**⭐ 29027** | **None**
 
 为编码代理提供最新Web最佳实践的指南仓库，帮助AI编程助手保持对现代Web开发规范的了解。
 
@@ -1703,7 +1703,7 @@ Quill是一个现代化的所见即所得富文本编辑器，专注于兼容性
 
 ---
 ### [vueuse/vueuse](https://github.com/vueuse/vueuse)
-**⭐ 22403** | **TypeScript**
+**⭐ 22400** | **TypeScript**
 
 VueUse是一个为Vue 3提供一系列核心组合式API实用工具的集合库。
 
@@ -1713,7 +1713,7 @@ VueUse是一个为Vue 3提供一系列核心组合式API实用工具的集合库
 
 ---
 ### [vercel-labs/json-render](https://github.com/vercel-labs/json-render)
-**⭐ 19964** | **TypeScript**
+**⭐ 19969** | **TypeScript**
 
 这是一个将AI生成的JSON数据转换为用户界面的工具库。
 
@@ -1723,7 +1723,7 @@ VueUse是一个为Vue 3提供一系列核心组合式API实用工具的集合库
 
 ---
 ### [ustbhuangyi/better-scroll](https://github.com/ustbhuangyi/better-scroll)
-**⭐ 16422** | **TypeScript**
+**⭐ 16421** | **TypeScript**
 
 Better-scroll是一个用于移动端Web的滚动解决方案，提供流畅的滚动体验和丰富的功能。
 
@@ -1733,7 +1733,7 @@ Better-scroll是一个用于移动端Web的滚动解决方案，提供流畅的�
 
 ---
 ### [chthollyphile/folia-major](https://github.com/chthollyphile/folia-major)
-**⭐ 13966** | **TypeScript**
+**⭐ 13991** | **TypeScript**
 
 一个支持本地音乐、Navidrome和第三方网易云音乐的播放器，专注于绚丽的歌词动画效果。
 
@@ -1743,7 +1743,7 @@ Better-scroll是一个用于移动端Web的滚动解决方案，提供流畅的�
 
 ---
 ### [assistant-ui/assistant-ui](https://github.com/assistant-ui/assistant-ui)
-**⭐ 13526** | **TypeScript**
+**⭐ 13530** | **TypeScript**
 
 一个基于TypeScript/React的AI聊天UI组件库，用于快速构建聊天机器人界面。
 
@@ -1763,7 +1763,7 @@ Better-scroll是一个用于移动端Web的滚动解决方案，提供流畅的�
 
 ---
 ### [HeyPuter/everything](https://github.com/HeyPuter/everything)
-**⭐ 10402** | **JavaScript**
+**⭐ 10455** | **JavaScript**
 
 一个从零开始重建并开源全球软件（如Photoshop、CAD、Office等）的Web应用项目。
 
@@ -1783,7 +1783,7 @@ Better-scroll是一个用于移动端Web的滚动解决方案，提供流畅的�
 
 ---
 ### [bcakmakoglu/vue-flow](https://github.com/bcakmakoglu/vue-flow)
-**⭐ 6933** | **TypeScript**
+**⭐ 6932** | **TypeScript**
 
 这是一个用于Vue 3的高度可定制的流程图组件库。
 
@@ -1793,7 +1793,7 @@ Better-scroll是一个用于移动端Web的滚动解决方案，提供流畅的�
 
 ---
 ### [voidzero-dev/vite-plus](https://github.com/voidzero-dev/vite-plus)
-**⭐ 6739** | **TypeScript**
+**⭐ 6743** | **TypeScript**
 
 Vite+ 是一个集成了运行时、包管理和前端工具链的统一Web开发工具链
 
@@ -1803,7 +1803,7 @@ Vite+ 是一个集成了运行时、包管理和前端工具链的统一Web开�
 
 ---
 ### [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev)
-**⭐ 6684** | **HTML**
+**⭐ 6694** | **HTML**
 
 一个提供43+精心设计的UI过渡动画的动效代理库，可作为技能集成到你的工作流中。
 
@@ -1813,7 +1813,7 @@ Vite+ 是一个集成了运行时、包管理和前端工具链的统一Web开�
 
 ---
 ### [vercel/streamdown](https://github.com/vercel/streamdown)
-**⭐ 5799** | **TypeScript**
+**⭐ 5801** | **TypeScript**
 
 一个用于AI驱动流式渲染的react-markdown替代方案。
 
@@ -1823,7 +1823,7 @@ Vite+ 是一个集成了运行时、包管理和前端工具链的统一Web开�
 
 ---
 ### [mediacms-io/mediacms](https://github.com/mediacms-io/mediacms)
-**⭐ 5207** | **Python**
+**⭐ 5206** | **Python**
 
 MediaCMS是一个基于Python/Django和React开发的开源视频和媒体内容管理系统，提供REST API支持。
 
@@ -1833,7 +1833,7 @@ MediaCMS是一个基于Python/Django和React开发的开源视频和媒体内容
 
 ---
 ### [unovue/inspira-ui](https://github.com/unovue/inspira-ui)
-**⭐ 5131** | **Vue**
+**⭐ 5132** | **Vue**
 
 一个基于Vue和Nuxt的UI组件库，用于快速构建美观的网站。
 
@@ -1853,7 +1853,7 @@ MediaCMS是一个基于Python/Django和React开发的开源视频和媒体内容
 
 ---
 ### [ui-layouts/uilayouts](https://github.com/ui-layouts/uilayouts)
-**⭐ 3892** | **TypeScript**
+**⭐ 3893** | **TypeScript**
 
 这是一个提供100多个免费、美观且交互式的React/Next.js UI组件的开源库，基于Tailwind CSS等现代技术构建。
 
@@ -1873,7 +1873,7 @@ MediaCMS是一个基于Python/Django和React开发的开源视频和媒体内容
 
 ---
 ### [chuspeeism/dashi-taskboard](https://github.com/chuspeeism/dashi-taskboard)
-**⭐ 3573** | **JavaScript**
+**⭐ 3579** | **JavaScript**
 
 一个基于JavaScript的任务看板项目，用于管理任务和项目进度。
 
@@ -1893,7 +1893,7 @@ MediaCMS是一个基于Python/Django和React开发的开源视频和媒体内容
 
 ---
 ### [Simon-He95/markstream-vue](https://github.com/Simon-He95/markstream-vue)
-**⭐ 3065** | **Vue**
+**⭐ 3066** | **Vue**
 
 这是一个专为AI驱动的流式Markdown渲染设计的Vue 3渲染器，支持Monaco编辑器增量更新、Mermaid图表渐进渲染和KaTeX公式快速显示，提供实时无卡顿的渲染体验。
 
@@ -1913,7 +1913,7 @@ MediaCMS是一个基于Python/Django和React开发的开源视频和媒体内容
 
 ---
 ### [vercel/ai-elements](https://github.com/vercel/ai-elements)
-**⭐ 2541** | **TypeScript**
+**⭐ 2542** | **TypeScript**
 
 基于shadcn/ui构建的组件库和自定义注册表，用于快速开发AI原生应用。
 
@@ -1933,7 +1933,7 @@ MediaCMS是一个基于Python/Django和React开发的开源视频和媒体内容
 
 ---
 ### [Caho1/open-claude-ui](https://github.com/Caho1/open-claude-ui)
-**⭐ 1814** | **TypeScript**
+**⭐ 1816** | **TypeScript**
 
 基于逆向工程高保真还原 Claude 官方桌面端 UI 的 React 组件库，包含 30 个组件和 8 项交互物理算法。
 
@@ -2058,7 +2058,7 @@ MediaCMS是一个基于Python/Django和React开发的开源视频和媒体内容
 **39** 个仓库
 
 ### [termux/termux-app](https://github.com/termux/termux-app)
-**⭐ 66261** | **Java**
+**⭐ 66295** | **Java**
 
 Termux是一个为Android系统设计的终端模拟器应用，可通过多种软件包扩展功能。
 
@@ -2068,7 +2068,7 @@ Termux是一个为Android系统设计的终端模拟器应用，可通过多种�
 
 ---
 ### [matteocrippa/awesome-swift](https://github.com/matteocrippa/awesome-swift)
-**⭐ 26410** | **Ruby**
+**⭐ 26411** | **Ruby**
 
 这是一个收集和整理Swift编程语言优秀库、框架和资源的协作列表。
 
@@ -2078,7 +2078,7 @@ Termux是一个为Android系统设计的终端模拟器应用，可通过多种�
 
 ---
 ### [Droid-Deck/DroidDeck](https://github.com/Droid-Deck/DroidDeck)
-**⭐ 23335** | **Kotlin**
+**⭐ 23410** | **Kotlin**
 
 DroidDeck 将 SteamOS 的游戏体验带到 Android 设备上。
 
@@ -2088,7 +2088,7 @@ DroidDeck 将 SteamOS 的游戏体验带到 Android 设备上。
 
 ---
 ### [appium/appium](https://github.com/appium/appium)
-**⭐ 22294** | **TypeScript**
+**⭐ 22298** | **TypeScript**
 
 Appium是一个基于W3C WebDriver协议的跨平台移动应用自动化测试框架。
 
@@ -2098,7 +2098,7 @@ Appium是一个基于W3C WebDriver协议的跨平台移动应用自动化测试�
 
 ---
 ### [0x192/universal-android-debloater](https://github.com/0x192/universal-android-debloater)
-**⭐ 20521** | **Rust**
+**⭐ 20524** | **Rust**
 
 这是一个用Rust编写的跨平台GUI工具，通过ADB为无root权限的安卓设备卸载预装软件，以提升隐私、安全和电池续航。
 
@@ -2108,7 +2108,7 @@ Appium是一个基于W3C WebDriver协议的跨平台移动应用自动化测试�
 
 ---
 ### [xiaye13579/BBLL](https://github.com/xiaye13579/BBLL)
-**⭐ 17520** | **None**
+**⭐ 17522** | **None**
 
 这是一个为Android TV设备开发的第三方哔哩哔哩客户端应用。
 
@@ -2118,7 +2118,7 @@ Appium是一个基于W3C WebDriver协议的跨平台移动应用自动化测试�
 
 ---
 ### [xiaoyaocz/dart_simple_live](https://github.com/xiaoyaocz/dart_simple_live)
-**⭐ 16288** | **Dart**
+**⭐ 16289** | **Dart**
 
 一个用Dart编写的简单直播观看应用
 
@@ -2128,7 +2128,7 @@ Appium是一个基于W3C WebDriver协议的跨平台移动应用自动化测试�
 
 ---
 ### [shihabal3amri/DiPlay](https://github.com/shihabal3amri/DiPlay)
-**⭐ 14453** | **Kotlin**
+**⭐ 14467** | **Kotlin**
 
 DiPlay 是一个为兼容的 Android 车机提供独立 CarPlay 接收功能的开源项目，支持有线和无线连接。
 
@@ -2138,7 +2138,7 @@ DiPlay 是一个为兼容的 Android 车机提供独立 CarPlay 接收功能的�
 
 ---
 ### [clearw5/Auto.js](https://github.com/clearw5/Auto.js)
-**⭐ 12848** | **None**
+**⭐ 12847** | **None**
 
 这是一个在安卓平台上运行的JavaScript自动化脚本IDE，用于实现自动化操作和工作流程。
 
@@ -2148,7 +2148,7 @@ DiPlay 是一个为兼容的 Android 车机提供独立 CarPlay 接收功能的�
 
 ---
 ### [wangzan101/Mika](https://github.com/wangzan101/Mika)
-**⭐ 10716** | **Kotlin**
+**⭐ 10757** | **Kotlin**
 
 一个运行在Android设备上的AI代理，通过操作应用和网页来自动完成用户任务。
 
@@ -2168,7 +2168,7 @@ DiPlay 是一个为兼容的 Android 车机提供独立 CarPlay 接收功能的�
 
 ---
 ### [kean/Pulse](https://github.com/kean/Pulse)
-**⭐ 7267** | **Swift**
+**⭐ 7266** | **Swift**
 
 Pulse 是一个用于 Apple 平台（iOS、macOS 等）的网络日志记录器，帮助开发者调试和监控网络请求。
 
@@ -2178,7 +2178,7 @@ Pulse 是一个用于 Apple 平台（iOS、macOS 等）的网络日志记录器�
 
 ---
 ### [alipay/SoloPi](https://github.com/alipay/SoloPi)
-**⭐ 6784** | **Kotlin**
+**⭐ 6788** | **Kotlin**
 
 SoloPi是一个面向Android和HarmonyOS的移动端自动化测试工具
 
@@ -2188,7 +2188,7 @@ SoloPi是一个面向Android和HarmonyOS的移动端自动化测试工具
 
 ---
 ### [OpenMinis/OpenMinis](https://github.com/OpenMinis/OpenMinis)
-**⭐ 6447** | **Swift**
+**⭐ 6462** | **Swift**
 
 OpenMinis是一个跨平台的AI Agent应用，完全免费且开源。
 
@@ -2198,7 +2198,7 @@ OpenMinis是一个跨平台的AI Agent应用，完全免费且开源。
 
 ---
 ### [nab138/iloader](https://github.com/nab138/iloader)
-**⭐ 5601** | **TypeScript**
+**⭐ 5619** | **TypeScript**
 
 一个用户友好的iOS侧载工具，用于将应用安装到iPhone或iPad上。
 
@@ -2208,7 +2208,7 @@ OpenMinis是一个跨平台的AI Agent应用，完全免费且开源。
 
 ---
 ### [tiann/hapi](https://github.com/tiann/hapi)
-**⭐ 5527** | **TypeScript**
+**⭐ 5531** | **TypeScript**
 
 这是一个支持多种AI代码助手（Claude Code/Codex/Gemini/OpenCode）的移动应用，让开发者可以随时随地通过AI辅助进行编程。
 
@@ -2218,7 +2218,7 @@ OpenMinis是一个跨平台的AI Agent应用，完全免费且开源。
 
 ---
 ### [hxh19950701/WebViewTvLive](https://github.com/hxh19950701/WebViewTvLive)
-**⭐ 5454** | **Kotlin**
+**⭐ 5459** | **Kotlin**
 
 这是一个使用腾讯X5 WebView开发的Android电视直播应用。
 
@@ -2248,7 +2248,7 @@ OpenMinis是一个跨平台的AI Agent应用，完全免费且开源。
 
 ---
 ### [yanzhenjie/AndServer](https://github.com/yanzhenjie/AndServer)
-**⭐ 3861** | **Java**
+**⭐ 3860** | **Java**
 
 这是一个为Android平台开发的Web服务器和Web框架。
 
@@ -2258,7 +2258,7 @@ OpenMinis是一个跨平台的AI Agent应用，完全免费且开源。
 
 ---
 ### [Nain57/Smart-AutoClicker](https://github.com/Nain57/Smart-AutoClicker)
-**⭐ 3825** | **Kotlin**
+**⭐ 3827** | **Kotlin**
 
 这是一个用于Android的开源图像识别自动点击器
 
@@ -2288,7 +2288,7 @@ OpenMinis是一个跨平台的AI Agent应用，完全免费且开源。
 
 ---
 ### [appium/WebDriverAgent](https://github.com/appium/WebDriverAgent)
-**⭐ 2003** | **Objective-C**
+**⭐ 2002** | **Objective-C**
 
 这是一个用于iOS和tvOS平台的WebDriver服务器，用于自动化移动应用测试。
 
@@ -2358,7 +2358,7 @@ OpenMinis是一个跨平台的AI Agent应用，完全免费且开源。
 
 ---
 ### [leeguooooo/iphone-use](https://github.com/leeguooooo/iphone-use)
-**⭐ 537** | **Rust**
+**⭐ 539** | **Rust**
 
 一个基于 Rust 的开源工具，让 AI agent（如 Claude Code、Codex 等 MCP 客户端）通过 USB 或 Wi-Fi 操作真实 iPhone，实现读屏、点击、输入、滑动等自动化控制。
 
@@ -2408,7 +2408,7 @@ Sonic云真机平台的Android插件，用于在云端管理和测试Android设�
 
 ---
 ### [icodesign/remote-installer](https://github.com/icodesign/remote-installer)
-**⭐ 165** | **Rust**
+**⭐ 168** | **Rust**
 
 一个通过互联网快速在真实设备上安装已签名iOS和Android构建的工具，无需等待TestFlight或Play Beta。
 
@@ -2453,7 +2453,7 @@ Sonic云真机平台的Android插件，用于在云端管理和测试Android设�
 **15** 个仓库
 
 ### [obra/superpowers](https://github.com/obra/superpowers)
-**⭐ 332226** | **Shell**
+**⭐ 332587** | **Shell**
 
 这是一个基于代理技能的框架和软件开发方法论，旨在提升开发效率和系统智能化水平。
 
@@ -2463,7 +2463,7 @@ Sonic云真机平台的Android插件，用于在云端管理和测试Android设�
 
 ---
 ### [openai/openai-agents-python](https://github.com/openai/openai-agents-python)
-**⭐ 31018** | **Python**
+**⭐ 31031** | **Python**
 
 这是一个用于构建多智能体工作流程的轻量级Python框架。
 
@@ -2473,7 +2473,7 @@ Sonic云真机平台的Android插件，用于在云端管理和测试Android设�
 
 ---
 ### [meta/lexical](https://github.com/meta/lexical)
-**⭐ 24074** | **TypeScript**
+**⭐ 24073** | **TypeScript**
 
 Lexical是一个可扩展的文本编辑器框架，专注于提供出色的可靠性、可访问性和性能。
 
@@ -2483,7 +2483,7 @@ Lexical是一个可扩展的文本编辑器框架，专注于提供出色的可�
 
 ---
 ### [livekit/livekit](https://github.com/livekit/livekit)
-**⭐ 22503** | **Go**
+**⭐ 22517** | **Go**
 
 LiveKit是一个端到端的实时通信堆栈，用于连接人类与AI，支持语音、视频和WebRTC传输。
 
@@ -2493,7 +2493,7 @@ LiveKit是一个端到端的实时通信堆栈，用于连接人类与AI，支�
 
 ---
 ### [didi/LogicFlow](https://github.com/didi/LogicFlow)
-**⭐ 11799** | **TypeScript**
+**⭐ 11797** | **TypeScript**
 
 LogicFlow是一个专注于业务自定义的流程图编辑框架，支持实现脑图、ER图、UML、工作流等各种图编辑场景。
 
@@ -2503,7 +2503,7 @@ LogicFlow是一个专注于业务自定义的流程图编辑框架，支持实�
 
 ---
 ### [wxt-dev/wxt](https://github.com/wxt-dev/wxt)
-**⭐ 10825** | **TypeScript**
+**⭐ 10828** | **TypeScript**
 
 这是一个用于开发浏览器扩展的下一代框架，支持TypeScript、热重载和现代化开发工具链。
 
@@ -2513,7 +2513,7 @@ LogicFlow是一个专注于业务自定义的流程图编辑框架，支持实�
 
 ---
 ### [cordiverse/cordis](https://github.com/cordiverse/cordis)
-**⭐ 10140** | **TypeScript**
+**⭐ 10145** | **TypeScript**
 
 Cordis是一个基于TypeScript的元框架，旨在提供时空组合性（Spatiotemporal Composability）的插件化开发能力。
 
@@ -2523,7 +2523,7 @@ Cordis是一个基于TypeScript的元框架，旨在提供时空组合性（Spat
 
 ---
 ### [open-slide/open-slide](https://github.com/open-slide/open-slide)
-**⭐ 9990** | **TypeScript**
+**⭐ 10014** | **TypeScript**
 
 一个为AI代理构建的幻灯片框架，支持React和TypeScript。
 
@@ -2533,7 +2533,7 @@ Cordis是一个基于TypeScript的元框架，旨在提供时空组合性（Spat
 
 ---
 ### [lepoco/wpfui](https://github.com/lepoco/wpfui)
-**⭐ 9790** | **C#**
+**⭐ 9792** | **C#**
 
 这是一个为WPF应用程序提供现代化Fluent Design界面组件和主题的UI库。
 
@@ -2543,7 +2543,7 @@ Cordis是一个基于TypeScript的元框架，旨在提供时空组合性（Spat
 
 ---
 ### [egoist/mygo](https://github.com/egoist/mygo)
-**⭐ 7476** | **Go**
+**⭐ 7526** | **Go**
 
 一个用Go语言开发桌面应用的框架，支持使用Web前端或原生UI。
 
@@ -2553,7 +2553,7 @@ Cordis是一个基于TypeScript的元框架，旨在提供时空组合性（Spat
 
 ---
 ### [MaaXYZ/MaaFramework](https://github.com/MaaXYZ/MaaFramework)
-**⭐ 5289** | **C++**
+**⭐ 5295** | **C++**
 
 基于图像识别的自动化黑盒测试框架，用于模拟用户操作和验证应用行为。
 
@@ -2608,7 +2608,7 @@ Monibuca是一个模块化、可扩展的流媒体服务器框架，用于构建
 **8** 个仓库
 
 ### [nocodb/nocodb](https://github.com/nocodb/nocodb)
-**⭐ 65683** | **TypeScript**
+**⭐ 65687** | **TypeScript**
 
 NocoDB是一个开源的Airtable替代品，可将任何数据库转换为智能电子表格界面。
 
@@ -2618,7 +2618,7 @@ NocoDB是一个开源的Airtable替代品，可将任何数据库转换为智能
 
 ---
 ### [milvus-io/milvus](https://github.com/milvus-io/milvus)
-**⭐ 46802** | **Go**
+**⭐ 46810** | **Go**
 
 Milvus是一个专为可扩展向量相似性搜索设计的高性能云原生向量数据库。
 
@@ -2628,7 +2628,7 @@ Milvus是一个专为可扩展向量相似性搜索设计的高性能云原生�
 
 ---
 ### [duckdb/duckdb](https://github.com/duckdb/duckdb)
-**⭐ 43690** | **C++**
+**⭐ 43728** | **C++**
 
 DuckDB是一个用于分析处理的内存SQL数据库管理系统。
 
@@ -2638,7 +2638,7 @@ DuckDB是一个用于分析处理的内存SQL数据库管理系统。
 
 ---
 ### [t8y2/dbx](https://github.com/t8y2/dbx)
-**⭐ 32337** | **Rust**
+**⭐ 32420** | **Rust**
 
 一个轻量级跨平台数据库客户端，支持70多种数据库，并提供桌面端、Docker、CLI、AI助手和MCP Server。
 
@@ -2648,7 +2648,7 @@ DuckDB是一个用于分析处理的内存SQL数据库管理系统。
 
 ---
 ### [chroma-core/chroma](https://github.com/chroma-core/chroma)
-**⭐ 29830** | **Rust**
+**⭐ 29831** | **Rust**
 
 这是一个用于AI应用的开源向量搜索和检索数据库。
 
@@ -2668,7 +2668,7 @@ DuckDB是一个用于分析处理的内存SQL数据库管理系统。
 
 ---
 ### [alibaba/zvec](https://github.com/alibaba/zvec)
-**⭐ 16322** | **C++**
+**⭐ 16321** | **C++**
 
 这是一个轻量级、极速的进程内向量数据库，专门用于向量相似性搜索。
 
@@ -2693,7 +2693,7 @@ DuckDB是一个用于分析处理的内存SQL数据库管理系统。
 **269** 个仓库
 
 ### [mattpocock/skills](https://github.com/mattpocock/skills)
-**⭐ 338578** | **Shell**
+**⭐ 338941** | **Shell**
 
 一个包含真实工程师技能配置的仓库，源自作者个人的.claude目录。
 
@@ -2703,7 +2703,7 @@ DuckDB是一个用于分析处理的内存SQL数据库管理系统。
 
 ---
 ### [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)
-**⭐ 204279** | **JavaScript**
+**⭐ 204575** | **JavaScript**
 
 一个让AI代理像最懒的高级开发人员一样思考的提示工程工具，强调不写代码才是最好的代码。
 
@@ -2713,7 +2713,7 @@ DuckDB是一个用于分析处理的内存SQL数据库管理系统。
 
 ---
 ### [microsoft/markitdown](https://github.com/microsoft/markitdown)
-**⭐ 199666** | **Python**
+**⭐ 199741** | **Python**
 
 这是一个Python工具，用于将文件和Office文档转换为Markdown格式。
 
@@ -2723,7 +2723,7 @@ DuckDB是一个用于分析处理的内存SQL数据库管理系统。
 
 ---
 ### [farion1231/cc-switch](https://github.com/farion1231/cc-switch)
-**⭐ 158990** | **Rust**
+**⭐ 159127** | **Rust**
 
 这是一个跨平台桌面应用，用于管理多个AI代码助手（如Claude Code、Codex、Gemini等）的集成工具。
 
@@ -2733,7 +2733,7 @@ DuckDB是一个用于分析处理的内存SQL数据库管理系统。
 
 ---
 ### [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy)
-**⭐ 156490** | **C**
+**⭐ 156546** | **C**
 
 这是一个用于在电脑上显示和控制Android设备的开源工具。
 
@@ -2743,7 +2743,7 @@ DuckDB是一个用于分析处理的内存SQL数据库管理系统。
 
 ---
 ### [github/spec-kit](https://github.com/github/spec-kit)
-**⭐ 153681** | **Python**
+**⭐ 153756** | **Python**
 
 这是一个用于规范驱动开发（Spec-Driven Development）的工具包，帮助开发者基于规范进行软件开发。
 
@@ -2753,7 +2753,7 @@ DuckDB是一个用于分析处理的内存SQL数据库管理系统。
 
 ---
 ### [garrytan/gstack](https://github.com/garrytan/gstack)
-**⭐ 143382** | **TypeScript**
+**⭐ 142474** | **TypeScript**
 
 这是一个基于Claude Code的开发者工具集，包含15个经过精心挑选的工具，旨在模拟CEO、设计师、工程经理、发布经理、文档工程师和QA等角色的功能，提升开发效率。
 
@@ -2763,7 +2763,7 @@ DuckDB是一个用于分析处理的内存SQL数据库管理系统。
 
 ---
 ### [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk)
-**⭐ 133039** | **Rust**
+**⭐ 133160** | **Rust**
 
 一个开源自托管的远程桌面应用程序，可作为TeamViewer的替代品。
 
@@ -2773,7 +2773,7 @@ DuckDB是一个用于分析处理的内存SQL数据库管理系统。
 
 ---
 ### [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills)
-**⭐ 122431** | **JavaScript**
+**⭐ 122546** | **JavaScript**
 
 为AI编码代理提供生产级工程技能的仓库。
 
@@ -2783,7 +2783,7 @@ DuckDB是一个用于分析处理的内存SQL数据库管理系统。
 
 ---
 ### [immich-app/immich](https://github.com/immich-app/immich)
-**⭐ 120806** | **TypeScript**
+**⭐ 120852** | **TypeScript**
 
 Immich是一个高性能的自托管照片和视频管理解决方案，旨在替代Google Photos。
 
@@ -2793,7 +2793,7 @@ Immich是一个高性能的自托管照片和视频管理解决方案，旨在�
 
 ---
 ### [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)
-**⭐ 116943** | **Python**
+**⭐ 117095** | **Python**
 
 这是一个为AI智能体提供互联网内容访问能力的命令行工具，支持从多个社交媒体平台免费抓取数据。
 
@@ -2803,7 +2803,7 @@ Immich是一个高性能的自托管照片和视频管理解决方案，旨在�
 
 ---
 ### [nexu-io/open-design](https://github.com/nexu-io/open-design)
-**⭐ 110880** | **TypeScript**
+**⭐ 110990** | **TypeScript**
 
 一个本地优先、开源的替代Anthropic Claude Design的设计工具，支持多种AI代理和设计系统，可生成网页、桌面、移动原型、幻灯片、图片、视频等。
 
@@ -2813,7 +2813,7 @@ Immich是一个高性能的自托管照片和视频管理解决方案，旨在�
 
 ---
 ### [OpenCut-app/OpenCut](https://github.com/OpenCut-app/OpenCut)
-**⭐ 99832** | **TypeScript**
+**⭐ 99854** | **TypeScript**
 
 这是一个开源的视频编辑软件，是剪映的替代品。
 
@@ -2823,7 +2823,7 @@ Immich是一个高性能的自托管照片和视频管理解决方案，旨在�
 
 ---
 ### [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything)
-**⭐ 95328** | **TypeScript**
+**⭐ 95432** | **TypeScript**
 
 这是一个将任何代码库转换为可交互知识图谱的工具，支持探索、搜索和提问。
 
@@ -2833,7 +2833,7 @@ Immich是一个高性能的自托管照片和视频管理解决方案，旨在�
 
 ---
 ### [rtk-ai/rtk](https://github.com/rtk-ai/rtk)
-**⭐ 88707** | **Rust**
+**⭐ 88761** | **Rust**
 
 这是一个用于减少LLM（大语言模型）在常见开发命令中token消耗的CLI代理工具，可将token使用量降低60-90%。
 
@@ -2843,7 +2843,7 @@ Immich是一个高性能的自托管照片和视频管理解决方案，旨在�
 
 ---
 ### [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph)
-**⭐ 79500** | **TypeScript**
+**⭐ 79537** | **TypeScript**
 
 为Claude Code、Codex、Cursor和OpenCode等AI编程助手提供预索引的代码知识图谱，以减少token消耗和工具调用，完全本地运行。
 
@@ -2853,7 +2853,7 @@ Immich是一个高性能的自托管照片和视频管理解决方案，旨在�
 
 ---
 ### [remotion-dev/remotion](https://github.com/remotion-dev/remotion)
-**⭐ 77470** | **TypeScript**
+**⭐ 77576** | **TypeScript**
 
 这是一个使用React以编程方式创建视频的库。
 
@@ -2863,7 +2863,7 @@ Immich是一个高性能的自托管照片和视频管理解决方案，旨在�
 
 ---
 ### [ocornut/imgui](https://github.com/ocornut/imgui)
-**⭐ 77354** | **C++**
+**⭐ 77363** | **C++**
 
 一个无冗余、依赖极少的C++即时模式图形用户界面库。
 
@@ -2873,7 +2873,7 @@ Immich是一个高性能的自托管照片和视频管理解决方案，旨在�
 
 ---
 ### [tw93/Mole](https://github.com/tw93/Mole)
-**⭐ 77086** | **Shell**
+**⭐ 77135** | **Shell**
 
 这是一个用于深度清理和优化Mac系统的Shell脚本工具。
 
@@ -2883,7 +2883,7 @@ Immich是一个高性能的自托管照片和视频管理解决方案，旨在�
 
 ---
 ### [Eugeny/tabby](https://github.com/Eugeny/tabby)
-**⭐ 75698** | **TypeScript**
+**⭐ 75707** | **TypeScript**
 
 Tabby是一个现代化的跨平台终端模拟器，支持SSH、串口和Telnet连接。
 
@@ -2893,7 +2893,7 @@ Tabby是一个现代化的跨平台终端模拟器，支持SSH、串口和Telnet
 
 ---
 ### [juliangarnier/anime](https://github.com/juliangarnier/anime)
-**⭐ 75479** | **JavaScript**
+**⭐ 75492** | **JavaScript**
 
 一个轻量级的JavaScript动画引擎，用于创建流畅的动画效果。
 
@@ -2902,18 +2902,8 @@ Tabby是一个现代化的跨平台终端模拟器，支持SSH、串口和Telnet
 **使用场景**: 用于Web开发中创建高性能的动画效果，如UI动画、SVG动画、Canvas动画等。
 
 ---
-### [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep)
-**⭐ 70728** | **Rust**
-
-ripgrep是一个用Rust编写的命令行搜索工具，能够递归搜索目录中的正则表达式模式，并自动遵守gitignore规则。
-
-标签: [`命令行工具`](#tag-命令行工具) `文本搜索`
-
-**使用场景**: 开发者在代码库中快速搜索特定模式或关键词，替代传统grep工具，提供更快的搜索速度和更好的默认配置（如忽略.gitignore中的文件）。
-
----
 ### [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)
-**⭐ 70500** | **Python**
+**⭐ 70828** | **Python**
 
 CLI-Anything 旨在将任何软件转化为可通过命令行接口（CLI）与AI代理原生交互的工具，使所有软件都能被AI代理直接调用和操作。
 
@@ -2922,8 +2912,18 @@ CLI-Anything 旨在将任何软件转化为可通过命令行接口（CLI）与A
 **使用场景**: 开发者或AI系统通过统一的命令行接口，让AI代理能够自动调用和控制各种软件，实现自动化工作流和智能任务执行。
 
 ---
+### [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep)
+**⭐ 70761** | **Rust**
+
+ripgrep是一个用Rust编写的命令行搜索工具，能够递归搜索目录中的正则表达式模式，并自动遵守gitignore规则。
+
+标签: [`命令行工具`](#tag-命令行工具) `文本搜索`
+
+**使用场景**: 开发者在代码库中快速搜索特定模式或关键词，替代传统grep工具，提供更快的搜索速度和更好的默认配置（如忽略.gitignore中的文件）。
+
+---
 ### [Nutlope/hallmark](https://github.com/Nutlope/hallmark)
-**⭐ 66179** | **CSS**
+**⭐ 66633** | **CSS**
 
 一个为Claude Code、Cursor和Codex等AI编程工具提供反AI风格设计技能的仓库，旨在提升AI生成代码的设计质量。
 
@@ -2933,7 +2933,7 @@ CLI-Anything 旨在将任何软件转化为可通过命令行接口（CLI）与A
 
 ---
 ### [tw93/Pake](https://github.com/tw93/Pake)
-**⭐ 64213** | **Rust**
+**⭐ 64227** | **Rust**
 
 这是一个用Rust编写的命令行工具，可以将任何网页快速打包成轻量级桌面应用程序。
 
@@ -2943,7 +2943,7 @@ CLI-Anything 旨在将任何软件转化为可通过命令行接口（CLI）与A
 
 ---
 ### [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv)
-**⭐ 62778** | **Python**
+**⭐ 62870** | **Python**
 
 通过Wi-Fi对Android TV或Google TV进行去臃肿处理，并提供类似Apple TV风格的桌面启动器。
 
@@ -2953,7 +2953,7 @@ CLI-Anything 旨在将任何软件转化为可通过命令行接口（CLI）与A
 
 ---
 ### [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)
-**⭐ 60357** | **TypeScript**
+**⭐ 60444** | **TypeScript**
 
 这是一个为AI编码助手提供Chrome DevTools功能的MCP服务器，使其能够通过浏览器自动化进行网页调试和操作。
 
@@ -2962,18 +2962,8 @@ CLI-Anything 旨在将任何软件转化为可通过命令行接口（CLI）与A
 **使用场景**: 集成到Claude等AI助手或自动化工具中，使其能够远程控制Chrome浏览器、检查网页元素、执行JavaScript代码以及进行网络调试。
 
 ---
-### [WerWolv/ImHex](https://github.com/WerWolv/ImHex)
-**⭐ 56171** | **C++**
-
-ImHex是一款专为逆向工程师和程序员设计的现代化十六进制编辑器，支持多种二进制分析功能。
-
-标签: [`逆向工程`](#tag-逆向工程) `二进制分析`
-
-**使用场景**: 用于逆向工程、二进制文件分析、固件解析、漏洞研究、数字取证以及需要查看或编辑二进制文件的开发场景。
-
----
 ### [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills)
-**⭐ 56080** | **Shell**
+**⭐ 56210** | **Shell**
 
 这是一个为Obsidian笔记软件提供AI助手技能插件的仓库。
 
@@ -2982,8 +2972,18 @@ ImHex是一款专为逆向工程师和程序员设计的现代化十六进制编
 **使用场景**: 用于扩展Obsidian笔记软件的功能，使其能够集成Claude或Codex等AI助手，以辅助用户进行笔记整理、内容生成等智能操作。
 
 ---
+### [WerWolv/ImHex](https://github.com/WerWolv/ImHex)
+**⭐ 56184** | **C++**
+
+ImHex是一款专为逆向工程师和程序员设计的现代化十六进制编辑器，支持多种二进制分析功能。
+
+标签: [`逆向工程`](#tag-逆向工程) `二进制分析`
+
+**使用场景**: 用于逆向工程、二进制文件分析、固件解析、漏洞研究、数字取证以及需要查看或编辑二进制文件的开发场景。
+
+---
 ### [herdrdev/herdr](https://github.com/herdrdev/herdr)
-**⭐ 54098** | **Rust**
+**⭐ 54184** | **Rust**
 
 Herdr 是一个用 Rust 编写的终端多路复用器与工作区管理器，为编码智能体（如 Claude Code、Codex）提供运行时环境，支持智能体编排。
 
@@ -2993,7 +2993,7 @@ Herdr 是一个用 Rust 编写的终端多路复用器与工作区管理器，�
 
 ---
 ### [astral-sh/ruff](https://github.com/astral-sh/ruff)
-**⭐ 51769** | **Rust**
+**⭐ 51781** | **Rust**
 
 一个用Rust编写的极速Python代码检查器和格式化工具。
 
@@ -3003,7 +3003,7 @@ Herdr 是一个用 Rust 编写的终端多路复用器与工作区管理器，�
 
 ---
 ### [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
-**⭐ 50795** | **Python**
+**⭐ 50820** | **Python**
 
 一个包含1400多个可安装的AI代理技能的GitHub库，支持Claude Code、Cursor、Codex CLI、Gemini CLI等工具，并提供CLI安装器、工作流和官方/社区技能集合。
 
@@ -3013,7 +3013,7 @@ Herdr 是一个用 Rust 编写的终端多路复用器与工作区管理器，�
 
 ---
 ### [HKUDS/nanobot](https://github.com/HKUDS/nanobot)
-**⭐ 50532** | **Python**
+**⭐ 50547** | **Python**
 
 一个超轻量级的OpenClaw实现，用于数据抓取或自动化任务。
 
@@ -3023,7 +3023,7 @@ Herdr 是一个用 Rust 编写的终端多路复用器与工作区管理器，�
 
 ---
 ### [nvm-windows/nvm](https://github.com/nvm-windows/nvm)
-**⭐ 48294** | **Inno Setup**
+**⭐ 48300** | **Inno Setup**
 
 这是一个用于Windows系统的Node.js版本管理工具，允许用户在同一台机器上安装和切换不同版本的Node.js。
 
@@ -3033,7 +3033,7 @@ Herdr 是一个用 Rust 编写的终端多路复用器与工作区管理器，�
 
 ---
 ### [mitmproxy/mitmproxy](https://github.com/mitmproxy/mitmproxy)
-**⭐ 47317** | **Python**
+**⭐ 47325** | **Python**
 
 mitmproxy是一个交互式的TLS拦截HTTP代理工具，主要用于渗透测试和软件开发调试。
 
@@ -3043,7 +3043,7 @@ mitmproxy是一个交互式的TLS拦截HTTP代理工具，主要用于渗透测�
 
 ---
 ### [zhongyang219/TrafficMonitor](https://github.com/zhongyang219/TrafficMonitor)
-**⭐ 47196** | **C++**
+**⭐ 47207** | **C++**
 
 一个用于显示当前网速、CPU及内存利用率的桌面悬浮窗软件，支持任务栏显示和更换皮肤。
 
@@ -3053,7 +3053,7 @@ mitmproxy是一个交互式的TLS拦截HTTP代理工具，主要用于渗透测�
 
 ---
 ### [microsoft/monaco-editor](https://github.com/microsoft/monaco-editor)
-**⭐ 47040** | **JavaScript**
+**⭐ 47043** | **JavaScript**
 
 Monaco Editor 是一个基于浏览器的代码编辑器，为 Visual Studio Code 提供了核心编辑功能。
 
@@ -3063,7 +3063,7 @@ Monaco Editor 是一个基于浏览器的代码编辑器，为 Visual Studio Cod
 
 ---
 ### [Wei-Shaw/sub2api](https://github.com/Wei-Shaw/sub2api)
-**⭐ 46971** | **Go**
+**⭐ 47004** | **Go**
 
 这是一个开源的中转服务，用于统一接入多个AI服务商的API订阅，支持拼车共享以分摊成本。
 
@@ -3073,7 +3073,7 @@ Monaco Editor 是一个基于浏览器的代码编辑器，为 Visual Studio Cod
 
 ---
 ### [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill)
-**⭐ 45701** | **PowerShell**
+**⭐ 45739** | **PowerShell**
 
 这是一个为AI编程客户端提供逆向工程、渗透测试和安全研究技能路由、工具链自举和知识库自动进化的PowerShell工具包。
 
@@ -3083,7 +3083,7 @@ Monaco Editor 是一个基于浏览器的代码编辑器，为 Visual Studio Cod
 
 ---
 ### [GyulyVGC/sniffnet](https://github.com/GyulyVGC/sniffnet)
-**⭐ 43484** | **Rust**
+**⭐ 43501** | **Rust**
 
 一个用Rust编写的跨平台网络流量监控工具，提供图形化界面实时分析网络数据包。
 
@@ -3093,7 +3093,7 @@ Monaco Editor 是一个基于浏览器的代码编辑器，为 Visual Studio Cod
 
 ---
 ### [JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template)
-**⭐ 40506** | **TypeScript**
+**⭐ 40575** | **TypeScript**
 
 一个通过AI编码代理一键克隆任何网站的模板工具。
 
@@ -3113,7 +3113,7 @@ Monaco Editor 是一个基于浏览器的代码编辑器，为 Visual Studio Cod
 
 ---
 ### [musistudio/claude-code-router](https://github.com/musistudio/claude-code-router)
-**⭐ 38471** | **TypeScript**
+**⭐ 38478** | **TypeScript**
 
 基于Claude Code构建编码基础设施，允许用户自定义与模型交互方式的同时享受Anthropic的更新。
 
@@ -3123,7 +3123,7 @@ Monaco Editor 是一个基于浏览器的代码编辑器，为 Visual Studio Cod
 
 ---
 ### [webadderallorg/Recordly](https://github.com/webadderallorg/Recordly)
-**⭐ 37878** | **TypeScript**
+**⭐ 37909** | **TypeScript**
 
 这是一个免费开源的屏幕录制工具，提供自动缩放、光标动画等功能，可作为Screen Studio的替代品。
 
@@ -3133,7 +3133,7 @@ Monaco Editor 是一个基于浏览器的代码编辑器，为 Visual Studio Cod
 
 ---
 ### [jdx/mise](https://github.com/jdx/mise)
-**⭐ 36769** | **Rust**
+**⭐ 36789** | **Rust**
 
 一个用于管理开发工具、环境变量和任务运行的多语言版本管理器
 
@@ -3143,7 +3143,7 @@ Monaco Editor 是一个基于浏览器的代码编辑器，为 Visual Studio Cod
 
 ---
 ### [filebrowser/filebrowser](https://github.com/filebrowser/filebrowser)
-**⭐ 35819** | **Go**
+**⭐ 35820** | **Go**
 
 这是一个基于Web的自托管文件浏览器和管理工具。
 
@@ -3153,7 +3153,7 @@ Monaco Editor 是一个基于浏览器的代码编辑器，为 Visual Studio Cod
 
 ---
 ### [lbjlaq/Antigravity-Manager](https://github.com/lbjlaq/Antigravity-Manager)
-**⭐ 34853** | **Rust**
+**⭐ 34908** | **Rust**
 
 这是一个为Antigravity工具提供专业账号管理和一键无缝切换功能的桌面应用程序。
 
@@ -3163,7 +3163,7 @@ Monaco Editor 是一个基于浏览器的代码编辑器，为 Visual Studio Cod
 
 ---
 ### [BigPizzaV3/CodexPlusPlus](https://github.com/BigPizzaV3/CodexPlusPlus)
-**⭐ 33506** | **Rust**
+**⭐ 33524** | **Rust**
 
 一个用Rust编写的CodexApp增强工具，旨在提升Codex的使用体验和舒适度。
 
@@ -3173,7 +3173,7 @@ Monaco Editor 是一个基于浏览器的代码编辑器，为 Visual Studio Cod
 
 ---
 ### [barry-ran/QtScrcpy](https://github.com/barry-ran/QtScrcpy)
-**⭐ 33149** | **C++**
+**⭐ 33162** | **C++**
 
 这是一个基于Qt框架开发的Android设备实时投屏与控制软件。
 
@@ -3183,7 +3183,7 @@ Monaco Editor 是一个基于浏览器的代码编辑器，为 Visual Studio Cod
 
 ---
 ### [kingToolbox/WindTerm](https://github.com/kingToolbox/WindTerm)
-**⭐ 32812** | **C**
+**⭐ 32816** | **C**
 
 这是一个专业的跨平台SSH/Sftp/Shell/Telnet/Tmux/串口终端工具。
 
@@ -3193,7 +3193,7 @@ Monaco Editor 是一个基于浏览器的代码编辑器，为 Visual Studio Cod
 
 ---
 ### [browser-use/video-use](https://github.com/browser-use/video-use)
-**⭐ 31896** | **Python**
+**⭐ 31920** | **Python**
 
 使用编码代理编辑视频的仓库
 
@@ -3203,7 +3203,7 @@ Monaco Editor 是一个基于浏览器的代码编辑器，为 Visual Studio Cod
 
 ---
 ### [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI)
-**⭐ 31582** | **JavaScript**
+**⭐ 31601** | **JavaScript**
 
 这是一个AI驱动的浏览器自动化工具，可将任何网站转换为命令行界面，实现动态网页数据提取和自动化操作。
 
@@ -3213,7 +3213,7 @@ Monaco Editor 是一个基于浏览器的代码编辑器，为 Visual Studio Cod
 
 ---
 ### [sipeed/picoclaw](https://github.com/sipeed/picoclaw)
-**⭐ 30184** | **Go**
+**⭐ 30187** | **Go**
 
 一个轻量级、高性能的Go语言自动化工具，用于简化重复性任务和部署流程。
 
@@ -3233,7 +3233,7 @@ dnSpy是一个用于.NET程序的反编译、调试和编辑的工具。
 
 ---
 ### [fanmingming/live](https://github.com/fanmingming/live)
-**⭐ 29062** | **JavaScript**
+**⭐ 29074** | **JavaScript**
 
 这是一个提供可直连访问的电视/广播图标库及相关IPTV工具的开源项目。
 
@@ -3243,7 +3243,7 @@ dnSpy是一个用于.NET程序的反编译、调试和编辑的工具。
 
 ---
 ### [TanStack/table](https://github.com/TanStack/table)
-**⭐ 28706** | **TypeScript**
+**⭐ 28712** | **TypeScript**
 
 这是一个用于构建强大表格和数据网格的无头UI库，支持React、Vue、Solid和Svelte等多种前端框架。
 
@@ -3253,7 +3253,7 @@ dnSpy是一个用于.NET程序的反编译、调试和编辑的工具。
 
 ---
 ### [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop)
-**⭐ 27947** | **Rust**
+**⭐ 28044** | **Rust**
 
 Agent Desktop 是一个基于 Rust 构建的桌面自动化工具，通过操作系统无障碍树让 AI 代理可靠地感知和操作任意应用的界面。
 
@@ -3263,7 +3263,7 @@ Agent Desktop 是一个基于 Rust 构建的桌面自动化工具，通过操作
 
 ---
 ### [readest/readest](https://github.com/readest/readest)
-**⭐ 26951** | **TypeScript**
+**⭐ 26973** | **TypeScript**
 
 Readest是一个现代化的跨平台电子书阅读器，支持多种格式并提供丰富的阅读功能。
 
@@ -3273,7 +3273,7 @@ Readest是一个现代化的跨平台电子书阅读器，支持多种格式并�
 
 ---
 ### [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite)
-**⭐ 26102** | **JavaScript**
+**⭐ 26247** | **JavaScript**
 
 一个专为AI代理设计的最快浏览器自动化工具，可共享已登录的浏览器状态给Codex或Claude Code等AI代理，且不干扰用户。
 
@@ -3283,7 +3283,7 @@ Readest是一个现代化的跨平台电子书阅读器，支持多种格式并�
 
 ---
 ### [docmirror/dev-sidecar](https://github.com/docmirror/dev-sidecar)
-**⭐ 25317** | **Vue**
+**⭐ 25327** | **Vue**
 
 这是一个帮助开发者加速访问GitHub、Stack Overflow等国外开发资源的代理工具。
 
@@ -3293,7 +3293,7 @@ Readest是一个现代化的跨平台电子书阅读器，支持多种格式并�
 
 ---
 ### [ayangweb/BongoCat](https://github.com/ayangweb/BongoCat)
-**⭐ 25034** | **Rust**
+**⭐ 25041** | **Rust**
 
 这是一个跨平台的互动桌宠应用，可以在桌面上显示一只可爱的Bongo猫，为用户增添桌面乐趣。
 
@@ -3303,7 +3303,7 @@ Readest是一个现代化的跨平台电子书阅读器，支持多种格式并�
 
 ---
 ### [browser-use/jev-ultrafast](https://github.com/browser-use/jev-ultrafast)
-**⭐ 24848** | **Python**
+**⭐ 24853** | **Python**
 
 jev-ultrafast 是一个追求极致速度的 Python 项目，可能用于高性能计算或网络请求优化。
 
@@ -3313,7 +3313,7 @@ jev-ultrafast 是一个追求极致速度的 Python 项目，可能用于高性�
 
 ---
 ### [winstonjs/winston](https://github.com/winstonjs/winston)
-**⭐ 24528** | **JavaScript**
+**⭐ 24530** | **JavaScript**
 
 Winston是一个功能丰富的Node.js日志记录库，支持多种传输方式和自定义格式。
 
@@ -3323,7 +3323,7 @@ Winston是一个功能丰富的Node.js日志记录库，支持多种传输方式
 
 ---
 ### [op7418/Humanizer-zh](https://github.com/op7418/Humanizer-zh)
-**⭐ 24312** | **Python**
+**⭐ 24361** | **Python**
 
 Humanizer 的汉化版本，用于消除文本中 AI 生成的痕迹，适配 Claude Code Skills。
 
@@ -3333,7 +3333,7 @@ Humanizer 的汉化版本，用于消除文本中 AI 生成的痕迹，适配 Cl
 
 ---
 ### [air-verse/air](https://github.com/air-verse/air)
-**⭐ 24171** | **Go**
+**⭐ 24172** | **Go**
 
 这是一个为Go应用程序提供实时重载功能的工具
 
@@ -3353,7 +3353,7 @@ BCC是一个用于基于BPF的Linux系统性能分析、网络监控和追踪的
 
 ---
 ### [1jehuang/jcode](https://github.com/1jehuang/jcode)
-**⭐ 22283** | **Rust**
+**⭐ 22297** | **Rust**
 
 一个用Rust编写的编码代理工具集，支持AI驱动的命令行界面和MCP协议。
 
@@ -3363,7 +3363,7 @@ BCC是一个用于基于BPF的Linux系统性能分析、网络监控和追踪的
 
 ---
 ### [refactoringhq/tolaria](https://github.com/refactoringhq/tolaria)
-**⭐ 20663** | **TypeScript**
+**⭐ 20667** | **TypeScript**
 
 一个用于管理Markdown知识库的桌面应用程序
 
@@ -3373,7 +3373,7 @@ BCC是一个用于基于BPF的Linux系统性能分析、网络监控和追踪的
 
 ---
 ### [rrweb-io/rrweb](https://github.com/rrweb-io/rrweb)
-**⭐ 20527** | **TypeScript**
+**⭐ 20528** | **TypeScript**
 
 rrweb 是一个用于录制和回放网页用户操作的库。
 
@@ -3383,7 +3383,7 @@ rrweb 是一个用于录制和回放网页用户操作的库。
 
 ---
 ### [C4illin/ConvertX](https://github.com/C4illin/ConvertX)
-**⭐ 19823** | **TypeScript**
+**⭐ 19826** | **TypeScript**
 
 这是一个自托管的在线文件转换工具，支持超过1000种文件格式的相互转换。
 
@@ -3393,7 +3393,7 @@ rrweb 是一个用于录制和回放网页用户操作的库。
 
 ---
 ### [alyssaxuu/screenity](https://github.com/alyssaxuu/screenity)
-**⭐ 19029** | **JavaScript**
+**⭐ 19033** | **JavaScript**
 
 这是一个免费的隐私友好型屏幕录制Chrome扩展，支持屏幕录制、摄像头录制、音频录制和屏幕标注功能。
 
@@ -3403,7 +3403,7 @@ rrweb 是一个用于录制和回放网页用户操作的库。
 
 ---
 ### [lidge-jun/opencodex](https://github.com/lidge-jun/opencodex)
-**⭐ 18870** | **TypeScript**
+**⭐ 18879** | **TypeScript**
 
 一个通用提供商代理，允许OpenAI Codex和Claude Code使用任何LLM（如Claude、Gemini、Grok、DeepSeek、Ollama等）。
 
@@ -3413,7 +3413,7 @@ rrweb 是一个用于录制和回放网页用户操作的库。
 
 ---
 ### [nexu-io/openmotion](https://github.com/nexu-io/openmotion)
-**⭐ 18567** | **TypeScript**
+**⭐ 18677** | **TypeScript**
 
 一个基于AI代理的HTML编辑器，支持多种输出格式和平台，无需API密钥即可使用。
 
@@ -3423,7 +3423,7 @@ rrweb 是一个用于录制和回放网页用户操作的库。
 
 ---
 ### [larksuite/cli](https://github.com/larksuite/cli)
-**⭐ 18290** | **Go**
+**⭐ 18303** | **Go**
 
 这是Lark/飞书官方团队维护的命令行工具，提供访问Lark/飞书平台核心业务功能的接口。
 
@@ -3433,7 +3433,7 @@ rrweb 是一个用于录制和回放网页用户操作的库。
 
 ---
 ### [Lakr233/vphone-cli](https://github.com/Lakr233/vphone-cli)
-**⭐ 17229** | **Swift**
+**⭐ 17240** | **Swift**
 
 这是一个用于在命令行中模拟虚拟手机的Python工具
 
@@ -3443,7 +3443,7 @@ rrweb 是一个用于录制和回放网页用户操作的库。
 
 ---
 ### [mobile-dev-inc/Maestro](https://github.com/mobile-dev-inc/Maestro)
-**⭐ 16595** | **Kotlin**
+**⭐ 16601** | **Kotlin**
 
 这是一个用于移动端和Web端无痛E2E自动化测试的工具
 
@@ -3453,7 +3453,7 @@ rrweb 是一个用于录制和回放网页用户操作的库。
 
 ---
 ### [chenhg5/cc-connect](https://github.com/chenhg5/cc-connect)
-**⭐ 16562** | **Go**
+**⭐ 16571** | **Go**
 
 这是一个连接本地AI编程助手与主流通讯平台的桥接工具，让开发者可以在聊天软件中与AI助手对话。
 
@@ -3463,7 +3463,7 @@ rrweb 是一个用于录制和回放网页用户操作的库。
 
 ---
 ### [VERT-sh/VERT](https://github.com/VERT-sh/VERT)
-**⭐ 16388** | **TypeScript**
+**⭐ 16389** | **TypeScript**
 
 这是一个基于Web的下一代开源文件转换工具，支持多种格式转换且完全本地运行。
 
@@ -3473,7 +3473,7 @@ rrweb 是一个用于录制和回放网页用户操作的库。
 
 ---
 ### [YishenTu/claudian](https://github.com/YishenTu/claudian)
-**⭐ 16171** | **TypeScript**
+**⭐ 16175** | **TypeScript**
 
 这是一个Obsidian插件，将Claude Code作为侧边栏聊天界面嵌入到Obsidian笔记应用中。
 
@@ -3483,7 +3483,7 @@ rrweb 是一个用于录制和回放网页用户操作的库。
 
 ---
 ### [web-infra-dev/midscene](https://github.com/web-infra-dev/midscene)
-**⭐ 15852** | **TypeScript**
+**⭐ 15864** | **TypeScript**
 
 这是一个基于AI和视觉驱动的跨平台UI自动化测试工具。
 
@@ -3493,7 +3493,7 @@ rrweb 是一个用于录制和回放网页用户操作的库。
 
 ---
 ### [benfred/py-spy](https://github.com/benfred/py-spy)
-**⭐ 15677** | **Rust**
+**⭐ 15678** | **Rust**
 
 这是一个用于Python程序的采样性能分析器，可以无需修改代码或重启程序来分析Python程序的性能瓶颈。
 
@@ -3503,7 +3503,7 @@ rrweb 是一个用于录制和回放网页用户操作的库。
 
 ---
 ### [peach-mitao/peach](https://github.com/peach-mitao/peach)
-**⭐ 15605** | **Python**
+**⭐ 15618** | **Python**
 
 Peach 蜜桃是一个单用户、本地优先的个人媒体系统，用于管理和播放本地媒体库。
 
@@ -3513,7 +3513,7 @@ Peach 蜜桃是一个单用户、本地优先的个人媒体系统，用于管�
 
 ---
 ### [bloomberg/memray](https://github.com/bloomberg/memray)
-**⭐ 15434** | **Python**
+**⭐ 15435** | **Python**
 
 Memray是一个用于Python的内存分析器，能够检测内存泄漏和进行内存分析。
 
@@ -3523,7 +3523,7 @@ Memray是一个用于Python的内存分析器，能够检测内存泄漏和进�
 
 ---
 ### [nelvko/clashctl](https://github.com/nelvko/clashctl)
-**⭐ 15251** | **Shell**
+**⭐ 15254** | **Shell**
 
 这是一个用于在Linux系统上优雅安装和配置clash/mihomo代理环境的Shell脚本工具。
 
@@ -3533,7 +3533,7 @@ Memray是一个用于Python的内存分析器，能够检测内存泄漏和进�
 
 ---
 ### [plait-board/drawnix](https://github.com/plait-board/drawnix)
-**⭐ 15136** | **TypeScript**
+**⭐ 15143** | **TypeScript**
 
 这是一个开源的All-in-One白板工具，支持思维导图、流程图和自由绘图等多种功能。
 
@@ -3543,7 +3543,7 @@ Memray是一个用于Python的内存分析器，能够检测内存泄漏和进�
 
 ---
 ### [AlexxIT/go2rtc](https://github.com/AlexxIT/go2rtc)
-**⭐ 14798** | **Go**
+**⭐ 14808** | **Go**
 
 这是一个功能强大的摄像头流媒体服务器，支持多种流媒体协议和格式转换。
 
@@ -3553,7 +3553,7 @@ Memray是一个用于Python的内存分析器，能够检测内存泄漏和进�
 
 ---
 ### [openai/codex-security](https://github.com/openai/codex-security)
-**⭐ 14561** | **TypeScript**
+**⭐ 14567** | **TypeScript**
 
 OpenAI 的 Codex Security CLI 和 TypeScript SDK，用于查找、验证和修复安全漏洞。
 
@@ -3563,7 +3563,7 @@ OpenAI 的 Codex Security CLI 和 TypeScript SDK，用于查找、验证和修�
 
 ---
 ### [originalankur/maptoposter](https://github.com/originalankur/maptoposter)
-**⭐ 14366** | **Python**
+**⭐ 14367** | **Python**
 
 这是一个使用Python代码将城市地图转换为简约风格海报的工具
 
@@ -3583,7 +3583,7 @@ Shiki是一个美观且功能强大的语法高亮器，基于TextMate语法，�
 
 ---
 ### [run-llama/liteparse](https://github.com/run-llama/liteparse)
-**⭐ 13595** | **Rust**
+**⭐ 13604** | **Rust**
 
 一个快速、实用且开源的文件解析器，支持OCR和文本提取。
 
@@ -3593,7 +3593,7 @@ Shiki是一个美观且功能强大的语法高亮器，基于TextMate语法，�
 
 ---
 ### [wanglin2/mind-map](https://github.com/wanglin2/mind-map)
-**⭐ 13145** | **JavaScript**
+**⭐ 13150** | **JavaScript**
 
 这是一个基于Web的思维导图工具，提供强大的可视化思维整理功能。
 
@@ -3603,7 +3603,7 @@ Shiki是一个美观且功能强大的语法高亮器，基于TextMate语法，�
 
 ---
 ### [vrtmrz/obsidian-livesync](https://github.com/vrtmrz/obsidian-livesync)
-**⭐ 13137** | **TypeScript**
+**⭐ 13142** | **TypeScript**
 
 这是一个为Obsidian笔记软件提供实时同步功能的插件。
 
@@ -3613,7 +3613,7 @@ Shiki是一个美观且功能强大的语法高亮器，基于TextMate语法，�
 
 ---
 ### [asweigart/pyautogui](https://github.com/asweigart/pyautogui)
-**⭐ 12777** | **Python**
+**⭐ 12776** | **Python**
 
 一个跨平台的Python GUI自动化模块，用于编程控制鼠标和键盘。
 
@@ -3623,7 +3623,7 @@ Shiki是一个美观且功能强大的语法高亮器，基于TextMate语法，�
 
 ---
 ### [viarotel-org/escrcpy](https://github.com/viarotel-org/escrcpy)
-**⭐ 12543** | **JavaScript**
+**⭐ 12547** | **JavaScript**
 
 这是一个基于scrcpy的图形化Android设备屏幕镜像与控制工具，使用JavaScript开发。
 
@@ -3633,7 +3633,7 @@ Shiki是一个美观且功能强大的语法高亮器，基于TextMate语法，�
 
 ---
 ### [CursorTouch/Windows-MCP](https://github.com/CursorTouch/Windows-MCP)
-**⭐ 12454** | **Python**
+**⭐ 12477** | **Python**
 
 这是一个为Windows系统提供计算机使用功能的MCP服务器，通过AI实现桌面自动化操作。
 
@@ -3643,7 +3643,7 @@ Shiki是一个美观且功能强大的语法高亮器，基于TextMate语法，�
 
 ---
 ### [tailscale/tailcat](https://github.com/tailscale/tailcat)
-**⭐ 11896** | **Go**
+**⭐ 11950** | **Go**
 
 tailcat 是一个类似 netcat 的网络工具，但通过 Tailscale 的数据平面（而非控制平面）进行通信，用于在 Tailscale 网络中的设备之间建立直接的 TCP/UDP 连接。
 
@@ -3653,7 +3653,7 @@ tailcat 是一个类似 netcat 的网络工具，但通过 Tailscale 的数据�
 
 ---
 ### [chuspeeism/dashi-ppt-skill](https://github.com/chuspeeism/dashi-ppt-skill)
-**⭐ 11490** | **JavaScript**
+**⭐ 11514** | **JavaScript**
 
 这是一个AI代理技能，用于从多种视觉主题生成可在浏览器中编辑的演示文稿，并支持导出为HTML、PDF和PPTX格式。
 
@@ -3663,7 +3663,7 @@ tailcat 是一个类似 netcat 的网络工具，但通过 Tailscale 的数据�
 
 ---
 ### [CyberTimon/RapidRAW](https://github.com/CyberTimon/RapidRAW)
-**⭐ 11386** | **TypeScript**
+**⭐ 11395** | **TypeScript**
 
 这是一个基于GPU加速的非破坏性RAW图像编辑器，专注于高性能图像处理。
 
@@ -3673,7 +3673,7 @@ tailcat 是一个类似 netcat 的网络工具，但通过 Tailscale 的数据�
 
 ---
 ### [FluentRead/FluentRead](https://github.com/FluentRead/FluentRead)
-**⭐ 11303** | **TypeScript**
+**⭐ 11307** | **TypeScript**
 
 一款开源的浏览器双语翻译插件，用于网页内容的双语对照翻译。
 
@@ -3683,7 +3683,7 @@ tailcat 是一个类似 netcat 的网络工具，但通过 Tailscale 的数据�
 
 ---
 ### [lukilabs/beautiful-mermaid](https://github.com/lukilabs/beautiful-mermaid)
-**⭐ 11299** | **TypeScript**
+**⭐ 11300** | **TypeScript**
 
 一个用于创建美观Mermaid图表和流程图的TypeScript工具库。
 
@@ -3703,7 +3703,7 @@ tailcat 是一个类似 netcat 的网络工具，但通过 Tailscale 的数据�
 
 ---
 ### [iib0011/omni-tools](https://github.com/iib0011/omni-tools)
-**⭐ 10843** | **TypeScript**
+**⭐ 10848** | **TypeScript**
 
 这是一个自托管的、基于网页的多功能工具集合，提供图像、PDF、视频处理等日常任务工具。
 
@@ -3713,7 +3713,7 @@ tailcat 是一个类似 netcat 的网络工具，但通过 Tailscale 的数据�
 
 ---
 ### [mengxi-ream/read-frog](https://github.com/mengxi-ream/read-frog)
-**⭐ 10621** | **TypeScript**
+**⭐ 10620** | **TypeScript**
 
 一个开源的沉浸式翻译浏览器扩展，支持多种语言和LLM翻译引擎，帮助用户阅读外文网页。
 
@@ -3723,7 +3723,7 @@ tailcat 是一个类似 netcat 的网络工具，但通过 Tailscale 的数据�
 
 ---
 ### [jnsahaj/tweakcn](https://github.com/jnsahaj/tweakcn)
-**⭐ 10603** | **TypeScript**
+**⭐ 10606** | **TypeScript**
 
 这是一个为shadcn/ui组件提供可视化无代码主题编辑器的工具
 
@@ -3733,7 +3733,7 @@ tailcat 是一个类似 netcat 的网络工具，但通过 Tailscale 的数据�
 
 ---
 ### [Mrs4s/go-cqhttp](https://github.com/Mrs4s/go-cqhttp)
-**⭐ 10585** | **Go**
+**⭐ 10586** | **Go**
 
 这是一个用Go语言实现的QQ机器人框架，基于CoolQ HTTP API协议。
 
@@ -3753,7 +3753,7 @@ tailcat 是一个类似 netcat 的网络工具，但通过 Tailscale 的数据�
 
 ---
 ### [eze-is/web-access](https://github.com/eze-is/web-access)
-**⭐ 9511** | **JavaScript**
+**⭐ 9519** | **JavaScript**
 
 这是一个为Claude Code提供完整联网能力的技能插件，通过三层通道调度、浏览器CDP和并行分治技术实现网络访问。
 
@@ -3772,24 +3772,24 @@ POCO是一个用于构建跨平台网络和互联网应用的C++库集合。
 **使用场景**: 用于开发需要在桌面、服务器、移动设备、IoT和嵌入式系统上运行的网络服务、HTTP客户端/服务器、数据库访问、日志记录等应用程序。
 
 ---
-### [darrylmorley/whatcable](https://github.com/darrylmorley/whatcable)
-**⭐ 9485** | **Swift**
-
-一个macOS菜单栏应用，用通俗语言告诉你插入Mac的每个USB-C线缆的实际功能。
-
-标签: [`macOS`](#tag-macos) `USB-C` `硬件信息` `菜单栏应用` [`Swift`](#tag-swift)
-
-**使用场景**: 帮助Mac用户识别不同USB-C线缆的传输速度、充电能力等规格，避免混淆。
-
----
 ### [gtsteffaniak/filebrowser](https://github.com/gtsteffaniak/filebrowser)
-**⭐ 9482** | **Go**
+**⭐ 9498** | **Go**
 
 这是一个基于Web的文件浏览器，允许用户通过浏览器界面管理服务器上的文件。
 
 标签: `文件管理` `Web界面`
 
 **使用场景**: 适用于需要远程管理服务器文件、提供简单文件共享或替代FTP的Web管理界面场景。
+
+---
+### [darrylmorley/whatcable](https://github.com/darrylmorley/whatcable)
+**⭐ 9488** | **Swift**
+
+一个macOS菜单栏应用，用通俗语言告诉你插入Mac的每个USB-C线缆的实际功能。
+
+标签: [`macOS`](#tag-macos) `USB-C` `硬件信息` `菜单栏应用` [`Swift`](#tag-swift)
+
+**使用场景**: 帮助Mac用户识别不同USB-C线缆的传输速度、充电能力等规格，避免混淆。
 
 ---
 ### [kelektiv/node-cron](https://github.com/kelektiv/node-cron)
@@ -3803,7 +3803,7 @@ POCO是一个用于构建跨平台网络和互联网应用的C++库集合。
 
 ---
 ### [BewlyBewly/BewlyBewly](https://github.com/BewlyBewly/BewlyBewly)
-**⭐ 8749** | **Vue**
+**⭐ 8748** | **Vue**
 
 这是一个用于美化Bilibili首页的浏览器扩展，支持深色模式等自定义功能。
 
@@ -3823,7 +3823,7 @@ POCO是一个用于构建跨平台网络和互联网应用的C++库集合。
 
 ---
 ### [xixu-me/xget](https://github.com/xixu-me/xget)
-**⭐ 8219** | **JavaScript**
+**⭐ 8215** | **JavaScript**
 
 一个面向开发者资源的高性能、安全的一体化加速引擎。
 
@@ -3833,7 +3833,7 @@ POCO是一个用于构建跨平台网络和互联网应用的C++库集合。
 
 ---
 ### [expr-lang/expr](https://github.com/expr-lang/expr)
-**⭐ 8095** | **Go**
+**⭐ 8097** | **Go**
 
 这是一个用于Go语言的表达式语言和表达式求值库。
 
@@ -3843,7 +3843,7 @@ POCO是一个用于构建跨平台网络和互联网应用的C++库集合。
 
 ---
 ### [joerick/pyinstrument](https://github.com/joerick/pyinstrument)
-**⭐ 8040** | **Python**
+**⭐ 8039** | **Python**
 
 Pyinstrument是一个Python调用栈分析器，用于帮助开发者找出代码运行缓慢的原因。
 
@@ -3853,7 +3853,7 @@ Pyinstrument是一个Python调用栈分析器，用于帮助开发者找出代�
 
 ---
 ### [zhukunpenglinyutong/jetbrains-cc-gui](https://github.com/zhukunpenglinyutong/jetbrains-cc-gui)
-**⭐ 7884** | **Java**
+**⭐ 7892** | **Java**
 
 这是一个为JetBrains IDE开发的插件，提供Claude Code和Codex的图形用户界面。
 
@@ -3863,7 +3863,7 @@ Pyinstrument是一个Python调用栈分析器，用于帮助开发者找出代�
 
 ---
 ### [LibraHp/GetQzonehistory](https://github.com/LibraHp/GetQzonehistory)
-**⭐ 7685** | **None**
+**⭐ 7684** | **None**
 
 获取QQ空间用户发布的历史说说内容的Python工具。
 
@@ -3873,7 +3873,7 @@ Pyinstrument是一个Python调用栈分析器，用于帮助开发者找出代�
 
 ---
 ### [AgentDeskAI/browser-tools-mcp](https://github.com/AgentDeskAI/browser-tools-mcp)
-**⭐ 7348** | **TypeScript**
+**⭐ 7349** | **TypeScript**
 
 这是一个MCP服务器工具，用于在Cursor等支持MCP的IDE中直接监控浏览器日志。
 
@@ -3883,7 +3883,7 @@ Pyinstrument是一个Python调用栈分析器，用于帮助开发者找出代�
 
 ---
 ### [Done-0/fuck-u-code](https://github.com/Done-0/fuck-u-code)
-**⭐ 7312** | **TypeScript**
+**⭐ 7311** | **TypeScript**
 
 这是一个用于评估代码质量并生成美观报告的屎山代码检测工具。
 
@@ -3903,7 +3903,7 @@ Pyinstrument是一个Python调用栈分析器，用于帮助开发者找出代�
 
 ---
 ### [Diorser/LiteMonitor](https://github.com/Diorser/LiteMonitor)
-**⭐ 7063** | **C#**
+**⭐ 7064** | **C#**
 
 一款轻量、可定制的开源桌面硬件监控软件，用于实时监测CPU、GPU、内存、磁盘和网络等系统性能。
 
@@ -3923,7 +3923,7 @@ Pyinstrument是一个Python调用栈分析器，用于帮助开发者找出代�
 
 ---
 ### [moudey/Shell](https://github.com/moudey/Shell)
-**⭐ 6998** | **C++**
+**⭐ 7000** | **C++**
 
 这是一个用于增强Windows文件管理器右键菜单功能的强大上下文菜单管理器。
 
@@ -3933,7 +3933,7 @@ Pyinstrument是一个Python调用栈分析器，用于帮助开发者找出代�
 
 ---
 ### [piotrkulpinski/open-source-alternatives](https://github.com/piotrkulpinski/open-source-alternatives)
-**⭐ 6953** | **None**
+**⭐ 6955** | **None**
 
 这是一个社区驱动的开源软件替代品列表，帮助用户找到专有软件的开源替代方案。
 
@@ -3943,7 +3943,7 @@ Pyinstrument是一个Python调用栈分析器，用于帮助开发者找出代�
 
 ---
 ### [RubyMetric/chsrc](https://github.com/RubyMetric/chsrc)
-**⭐ 6925** | **C**
+**⭐ 6926** | **C**
 
 这是一个全平台通用的软件包管理器换源工具与框架，支持多种操作系统和包管理器。
 
@@ -3953,7 +3953,7 @@ Pyinstrument是一个Python调用栈分析器，用于帮助开发者找出代�
 
 ---
 ### [DetachHead/rebased](https://github.com/DetachHead/rebased)
-**⭐ 6699** | **Java**
+**⭐ 6705** | **Java**
 
 这是一个开源的JetBrains Git客户端重制项目。
 
@@ -3963,7 +3963,7 @@ Pyinstrument是一个Python调用栈分析器，用于帮助开发者找出代�
 
 ---
 ### [Augani/openreel-video](https://github.com/Augani/openreel-video)
-**⭐ 6690** | **TypeScript**
+**⭐ 6697** | **TypeScript**
 
 一个基于浏览器的专业视频编辑器，开源替代CapCut，无需安装、无需云上传、无水印。
 
@@ -3973,7 +3973,7 @@ Pyinstrument是一个Python调用栈分析器，用于帮助开发者找出代�
 
 ---
 ### [kenn-io/agentsview](https://github.com/kenn-io/agentsview)
-**⭐ 6603** | **Go**
+**⭐ 6611** | **Go**
 
 一个本地优先的会话智能和分析工具，用于编码代理，支持Claude Code、Codex等20多种代理，并且是ccusage的100倍替代品。
 
@@ -3983,7 +3983,7 @@ Pyinstrument是一个Python调用栈分析器，用于帮助开发者找出代�
 
 ---
 ### [Fokkyp/SoftwareCopyright-Skill](https://github.com/Fokkyp/SoftwareCopyright-Skill)
-**⭐ 6575** | **Python**
+**⭐ 6594** | **Python**
 
 一个通过读取本地项目自动生成全套.docx格式中国软件著作权申请材料的开源工具。
 
@@ -3993,7 +3993,7 @@ Pyinstrument是一个Python调用栈分析器，用于帮助开发者找出代�
 
 ---
 ### [androguard/androguard](https://github.com/androguard/androguard)
-**⭐ 6477** | **Python**
+**⭐ 6478** | **Python**
 
 这是一个用于Android应用程序逆向工程和安全测试的Python工具集。
 
@@ -4003,7 +4003,7 @@ Pyinstrument是一个Python调用栈分析器，用于帮助开发者找出代�
 
 ---
 ### [oomol-lab/open-connector](https://github.com/oomol-lab/open-connector)
-**⭐ 6336** | **TypeScript**
+**⭐ 6338** | **TypeScript**
 
 一个开源的身份验证网关，通过SDK、CLI、MCP、HTTP和OpenAPI将1000多个SaaS提供商连接到AI代理。
 
@@ -4013,7 +4013,7 @@ Pyinstrument是一个Python调用栈分析器，用于帮助开发者找出代�
 
 ---
 ### [jagt/clumsy](https://github.com/jagt/clumsy)
-**⭐ 6326** | **C**
+**⭐ 6327** | **C**
 
 clumsy是一个在Windows上可控地模拟恶劣网络条件的工具。
 
@@ -4023,7 +4023,7 @@ clumsy是一个在Windows上可控地模拟恶劣网络条件的工具。
 
 ---
 ### [shuding/cobe](https://github.com/shuding/cobe)
-**⭐ 6106** | **TypeScript**
+**⭐ 6107** | **TypeScript**
 
 这是一个轻量级的WebGL地球可视化库，大小仅5KB。
 
@@ -4033,7 +4033,7 @@ clumsy是一个在Windows上可控地模拟恶劣网络条件的工具。
 
 ---
 ### [vikiboss/60s](https://github.com/vikiboss/60s)
-**⭐ 5987** | **TypeScript**
+**⭐ 5991** | **TypeScript**
 
 这是一个提供多种免费API服务的开源项目，包括每日新闻摘要、社交媒体热搜、实用工具等。
 
@@ -4043,7 +4043,7 @@ clumsy是一个在Windows上可控地模拟恶劣网络条件的工具。
 
 ---
 ### [microsoft/skill-recorder](https://github.com/microsoft/skill-recorder)
-**⭐ 5968** | **TypeScript**
+**⭐ 5971** | **TypeScript**
 
 一个桌面应用，记录屏幕工作会话，并利用GitHub Copilot CLI将其重构为意图和有序步骤，进而为Microsoft Scout、Copilot Cowork或Copilot Studio构建可复用的技能或自动化。
 
@@ -4053,7 +4053,7 @@ clumsy是一个在Windows上可控地模拟恶劣网络条件的工具。
 
 ---
 ### [junhoyeo/tokscale](https://github.com/junhoyeo/tokscale)
-**⭐ 5948** | **Rust**
+**⭐ 5950** | **Rust**
 
 一个用于追踪OpenCode、Claude Code、OpenClaw、Pi、Codex、Gemini、Cursor、AmpCode、Factory Droid、Kimi等多种AI工具Token使用量的CLI工具，并提供全球排行榜和2D/3D贡献图。
 
@@ -4063,7 +4063,7 @@ clumsy是一个在Windows上可控地模拟恶劣网络条件的工具。
 
 ---
 ### [diffusionstudio/lottie](https://github.com/diffusionstudio/lottie)
-**⭐ 5866** | **TypeScript**
+**⭐ 5869** | **TypeScript**
 
 一个开源工具和技能集，用于通过Codex/Claude代码生成生产就绪的Lottie动画。
 
@@ -4083,7 +4083,7 @@ clumsy是一个在Windows上可控地模拟恶劣网络条件的工具。
 
 ---
 ### [liriliri/aya](https://github.com/liriliri/aya)
-**⭐ 5607** | **TypeScript**
+**⭐ 5609** | **TypeScript**
 
 这是一个基于Electron的桌面应用程序，用于通过ADB（Android Debug Bridge）管理Android设备。
 
@@ -4133,7 +4133,7 @@ clumsy是一个在Windows上可控地模拟恶劣网络条件的工具。
 
 ---
 ### [link1st/go-stress-testing](https://github.com/link1st/go-stress-testing)
-**⭐ 4411** | **Go**
+**⭐ 4412** | **Go**
 
 这是一个用Go语言实现的压力测试工具，支持高并发连接压测。
 
@@ -4153,7 +4153,7 @@ clumsy是一个在Windows上可控地模拟恶劣网络条件的工具。
 
 ---
 ### [Open-Less/openless](https://github.com/Open-Less/openless)
-**⭐ 4225** | **Rust**
+**⭐ 4230** | **Rust**
 
 一个开源的语音输入工具，按住快捷键说话，松开后AI自动润色文本并输出到光标位置，支持macOS和Windows。
 
@@ -4183,7 +4183,7 @@ clumsy是一个在Windows上可控地模拟恶劣网络条件的工具。
 
 ---
 ### [AloneMonkey/frida-ios-dump](https://github.com/AloneMonkey/frida-ios-dump)
-**⭐ 4026** | **Python**
+**⭐ 4027** | **Python**
 
 这是一个用于从越狱iOS设备中提取解密IPA文件的工具。
 
@@ -4193,7 +4193,7 @@ clumsy是一个在Windows上可控地模拟恶劣网络条件的工具。
 
 ---
 ### [AmintaCCCP/GithubStarsManager](https://github.com/AmintaCCCP/GithubStarsManager)
-**⭐ 4000** | **TypeScript**
+**⭐ 4005** | **TypeScript**
 
 这是一个用于管理GitHub星标仓库的应用程序。
 
@@ -4203,7 +4203,7 @@ clumsy是一个在Windows上可控地模拟恶劣网络条件的工具。
 
 ---
 ### [TianyiDataScience/openclaw-control-center](https://github.com/TianyiDataScience/openclaw-control-center)
-**⭐ 3993** | **TypeScript**
+**⭐ 3991** | **TypeScript**
 
 这是一个基于TypeScript开发的控制中心项目，用于管理和监控OpenClaw相关服务。
 
@@ -4213,7 +4213,7 @@ clumsy是一个在Windows上可控地模拟恶劣网络条件的工具。
 
 ---
 ### [DavidXanatos/TaskExplorer](https://github.com/DavidXanatos/TaskExplorer)
-**⭐ 3868** | **C**
+**⭐ 3870** | **C**
 
 这是一个功能强大的任务管理器，用于深入分析Windows系统中的进程和任务。
 
@@ -4233,7 +4233,7 @@ clumsy是一个在Windows上可控地模拟恶劣网络条件的工具。
 
 ---
 ### [AIEraDev/Clypra](https://github.com/AIEraDev/Clypra)
-**⭐ 3414** | **TypeScript**
+**⭐ 3415** | **TypeScript**
 
 一个基于Tauri、React和TypeScript构建的现代视频编辑器，专注于免费实现CapCut高级功能。
 
@@ -4273,7 +4273,7 @@ clumsy是一个在Windows上可控地模拟恶劣网络条件的工具。
 
 ---
 ### [pasky/chrome-cdp-skill](https://github.com/pasky/chrome-cdp-skill)
-**⭐ 3289** | **JavaScript**
+**⭐ 3288** | **JavaScript**
 
 这是一个让AI智能体能够连接并控制用户当前已打开的Chrome浏览器会话的JavaScript工具。
 
@@ -4293,7 +4293,7 @@ clumsy是一个在Windows上可控地模拟恶劣网络条件的工具。
 
 ---
 ### [SSShooter/mind-elixir-core](https://github.com/SSShooter/mind-elixir-core)
-**⭐ 3216** | **TypeScript**
+**⭐ 3217** | **TypeScript**
 
 Mind Elixir是一个与框架无关的JavaScript思维导图核心库。
 
@@ -4303,7 +4303,7 @@ Mind Elixir是一个与框架无关的JavaScript思维导图核心库。
 
 ---
 ### [iFurySt/open-computer-use](https://github.com/iFurySt/open-computer-use)
-**⭐ 3156** | **Swift**
+**⭐ 3161** | **Swift**
 
 一个开源的计算机使用代理，作为Codex Computer Use的替代方案，支持跨平台桌面自动化。
 
@@ -4313,7 +4313,7 @@ Mind Elixir是一个与框架无关的JavaScript思维导图核心库。
 
 ---
 ### [doronz88/pymobiledevice3](https://github.com/doronz88/pymobiledevice3)
-**⭐ 3146** | **Python**
+**⭐ 3152** | **Python**
 
 这是一个纯Python 3实现的库，用于与iOS设备（如iPhone）进行通信和交互。
 
@@ -4323,7 +4323,7 @@ Mind Elixir是一个与框架无关的JavaScript思维导图核心库。
 
 ---
 ### [leigest519/ScreenCoder](https://github.com/leigest519/ScreenCoder)
-**⭐ 3019** | **Python**
+**⭐ 3020** | **Python**
 
 将UI截图转换为可编辑的HTML/CSS代码的工具
 
@@ -4333,7 +4333,7 @@ Mind Elixir是一个与框架无关的JavaScript思维导图核心库。
 
 ---
 ### [MrGeDiao/shuorenhua](https://github.com/MrGeDiao/shuorenhua)
-**⭐ 2910** | **Python**
+**⭐ 2925** | **Python**
 
 这是一个中文优先的去AI味改写技能仓库，帮助用户在Codex、Claude Code、Cursor、ChatGPT等工具中去除AI写作痕迹，保留事实并分场景改写，使文本更自然、可直接发布。
 
@@ -4343,7 +4343,7 @@ Mind Elixir是一个与框架无关的JavaScript思维导图核心库。
 
 ---
 ### [op7418/Claude-to-IM-skill](https://github.com/op7418/Claude-to-IM-skill)
-**⭐ 2903** | **TypeScript**
+**⭐ 2901** | **TypeScript**
 
 这是一个将Claude AI编程助手连接到即时通讯平台的桥接工具。
 
@@ -4353,7 +4353,7 @@ Mind Elixir是一个与框架无关的JavaScript思维导图核心库。
 
 ---
 ### [modstart-lib/linkandroid](https://github.com/modstart-lib/linkandroid)
-**⭐ 2868** | **TypeScript**
+**⭐ 2869** | **TypeScript**
 
 这是一个通过ADB和Scrcpy技术实现Android设备与PC便捷连接的工具
 
@@ -4403,7 +4403,7 @@ Mind Elixir是一个与框架无关的JavaScript思维导图核心库。
 
 ---
 ### [drl990114/MarkFlowy](https://github.com/drl990114/MarkFlowy)
-**⭐ 2450** | **TypeScript**
+**⭐ 2452** | **TypeScript**
 
 一个基于AI的Markdown编辑器，支持多种AI模型和跨平台桌面应用。
 
@@ -4433,7 +4433,7 @@ Mind Elixir是一个与框架无关的JavaScript思维导图核心库。
 
 ---
 ### [danielpaulus/go-ios](https://github.com/danielpaulus/go-ios)
-**⭐ 2364** | **Go**
+**⭐ 2365** | **Go**
 
 这是一个用Go语言实现的跨平台iOS设备管理工具，支持UI测试、应用管理等功能。
 
@@ -4453,7 +4453,7 @@ Mind Elixir是一个与框架无关的JavaScript思维导图核心库。
 
 ---
 ### [RayrenSX/iPhoneMirror](https://github.com/RayrenSX/iPhoneMirror)
-**⭐ 2326** | **C#**
+**⭐ 2345** | **C#**
 
 一个在Windows上通过USB和AirPlay实现iPhone/iPad本地屏幕镜像的工具，支持D3D11预览、多设备会话、OBS输出和独立驱动管理。
 
@@ -4473,7 +4473,7 @@ Mind Elixir是一个与框架无关的JavaScript思维导图核心库。
 
 ---
 ### [P403n1x87/austin](https://github.com/P403n1x87/austin)
-**⭐ 2217** | **C**
+**⭐ 2218** | **C**
 
 这是一个用于CPython的Python帧栈采样器，用于性能分析和调试。
 
@@ -4483,7 +4483,7 @@ Mind Elixir是一个与框架无关的JavaScript思维导图核心库。
 
 ---
 ### [injaneity/pi-computer-use](https://github.com/injaneity/pi-computer-use)
-**⭐ 2176** | **TypeScript**
+**⭐ 2177** | **TypeScript**
 
 让Pi（可能指Raspberry Pi或其他AI助手）控制你的MacOS和Windows电脑上的应用程序。
 
@@ -4493,7 +4493,7 @@ Mind Elixir是一个与框架无关的JavaScript思维导图核心库。
 
 ---
 ### [Hello-Mr-Crab/pywechat](https://github.com/Hello-Mr-Crab/pywechat)
-**⭐ 2158** | **Python**
+**⭐ 2161** | **Python**
 
 基于pywinauto实现的Windows桌面微信自动化操作工具，支持微信4.0系列版本，可模拟用户操作实现RPA功能。
 
@@ -4513,7 +4513,7 @@ Mind Elixir是一个与框架无关的JavaScript思维导图核心库。
 
 ---
 ### [ELY-Open-Source/ElyOffice](https://github.com/ELY-Open-Source/ElyOffice)
-**⭐ 1921** | **Rust**
+**⭐ 1925** | **Rust**
 
 Ely Office 是一个基于 Rust 和 GPUI 构建的离线优先桌面办公应用套件。
 
@@ -4523,7 +4523,7 @@ Ely Office 是一个基于 Rust 和 GPUI 构建的离线优先桌面办公应用
 
 ---
 ### [DangJin/awesome-social-media-downloader](https://github.com/DangJin/awesome-social-media-downloader)
-**⭐ 1916** | **None**
+**⭐ 1918** | **None**
 
 这是一个收集了多个免费下载YouTube、B站、抖音等社交媒体平台视频工具的仓库。
 
@@ -4563,7 +4563,7 @@ Lody是一个让团队在手机和桌面上共享编码代理（AI编程助手�
 
 ---
 ### [lorryjovens-hub/claude-code-rust](https://github.com/lorryjovens-hub/claude-code-rust)
-**⭐ 1670** | **TypeScript**
+**⭐ 1667** | **TypeScript**
 
 这是一个用Rust语言重构的Claude Code高性能实现，显著提升了启动速度和减少了二进制文件体积。
 
@@ -4593,7 +4593,7 @@ Lody是一个让团队在手机和桌面上共享编码代理（AI编程助手�
 
 ---
 ### [haydenbleasel/files-sdk](https://github.com/haydenbleasel/files-sdk)
-**⭐ 1618** | **TypeScript**
+**⭐ 1619** | **TypeScript**
 
 一个统一的存储SDK，为对象和blob后端提供简洁、标准化的Web I/O接口。
 
@@ -4603,7 +4603,7 @@ Lody是一个让团队在手机和桌面上共享编码代理（AI编程助手�
 
 ---
 ### [iAmCorey/Wake](https://github.com/iAmCorey/Wake)
-**⭐ 1605** | **Rust**
+**⭐ 1606** | **Rust**
 
 一个用Rust和GPUI构建的桌面应用，用于集中浏览、搜索和恢复所有AI代理会话。
 
@@ -4613,7 +4613,7 @@ Lody是一个让团队在手机和桌面上共享编码代理（AI编程助手�
 
 ---
 ### [better-auth/better-icons](https://github.com/better-auth/better-icons)
-**⭐ 1508** | **TypeScript**
+**⭐ 1511** | **TypeScript**
 
 这是一个用于搜索和获取图标的技能和MCP服务器
 
@@ -4663,7 +4663,7 @@ PyMpler是一个用于测量、监控和分析Python应用程序中对象内存�
 
 ---
 ### [nilbuild/claude-statusline](https://github.com/nilbuild/claude-statusline)
-**⭐ 1403** | **Shell**
+**⭐ 1404** | **Shell**
 
 这是一个为Claude Code编辑器配置的极简状态栏设置
 
@@ -4703,7 +4703,7 @@ ColaMD 是一个面向 AI 代理的原生 Markdown 编辑器。
 
 ---
 ### [renezander030/capcut-cli](https://github.com/renezander030/capcut-cli)
-**⭐ 1288** | **JavaScript**
+**⭐ 1294** | **JavaScript**
 
 一个独立的非官方CLI工具，用于直接编辑CapCut和剪映项目的草稿文件，实现字幕、时间、速度、音量、模板等视频编辑操作。
 
@@ -4713,7 +4713,7 @@ ColaMD 是一个面向 AI 代理的原生 Markdown 编辑器。
 
 ---
 ### [smart-test-ti/SoloX](https://github.com/smart-test-ti/SoloX)
-**⭐ 1272** | **HTML**
+**⭐ 1273** | **HTML**
 
 SoloX是一个用于实时收集Android和iOS设备性能数据的工具。
 
@@ -4733,7 +4733,7 @@ SoloX是一个用于实时收集Android和iOS设备性能数据的工具。
 
 ---
 ### [Alan-CRL/Inkeys](https://github.com/Alan-CRL/Inkeys)
-**⭐ 1234** | **C++**
+**⭐ 1235** | **C++**
 
 Inkeys是一款高性能的屏幕手写和标注工具，允许用户在屏幕任意位置自由书写和绘图。
 
@@ -4753,7 +4753,7 @@ Inkeys是一款高性能的屏幕手写和标注工具，允许用户在屏幕�
 
 ---
 ### [amiaoapp/PicLite](https://github.com/amiaoapp/PicLite)
-**⭐ 1216** | **TypeScript**
+**⭐ 1222** | **TypeScript**
 
 PicLite 是一个注重隐私的图片和 GIF 压缩工具，支持 Web、Windows、macOS 和 Linux 平台。
 
@@ -4763,7 +4763,7 @@ PicLite 是一个注重隐私的图片和 GIF 压缩工具，支持 Web、Window
 
 ---
 ### [jackwener/bilibili-cli](https://github.com/jackwener/bilibili-cli)
-**⭐ 1177** | **Python**
+**⭐ 1178** | **Python**
 
 这是一个用于在终端中浏览B站视频、用户和收藏的Python命令行工具。
 
@@ -4803,7 +4803,7 @@ PicLite 是一个注重隐私的图片和 GIF 压缩工具，支持 Web、Window
 
 ---
 ### [jianshuo/ccglass](https://github.com/jianshuo/ccglass)
-**⭐ 1006** | **JavaScript**
+**⭐ 1007** | **JavaScript**
 
 一个本地代理和Web仪表盘，用于查看Claude Code、Codex、Kimi等编码代理发送给模型的数据。
 
@@ -4813,7 +4813,7 @@ PicLite 是一个注重隐私的图片和 GIF 压缩工具，支持 Web、Window
 
 ---
 ### [JimLiu/open-artifact](https://github.com/JimLiu/open-artifact)
-**⭐ 963** | **TypeScript**
+**⭐ 989** | **TypeScript**
 
 一个开放、与代理和模型无关的本地优先工件工具，支持编辑、评论和导出幻灯片、UI设计、设计系统、白板、表格、仪表盘、文档和动效等。
 
@@ -5033,7 +5033,7 @@ PicLite 是一个注重隐私的图片和 GIF 压缩工具，支持 Web、Window
 
 ---
 ### [yetone/rewind-for-x](https://github.com/yetone/rewind-for-x)
-**⭐ 457** | **JavaScript**
+**⭐ 458** | **JavaScript**
 
 一个Chrome扩展，用于回看X（Twitter）主页时间线上已滑过的帖子。
 
@@ -5093,7 +5093,7 @@ atv-core 是一个用 Rust 编写的核心库，从命名和语言推测可能�
 
 ---
 ### [kubai087/lumno-extension](https://github.com/kubai087/lumno-extension)
-**⭐ 374** | **TypeScript**
+**⭐ 375** | **TypeScript**
 
 一个开源的Chrome扩展，提供Spotlight风格命令面板、即时标签页/书签/历史搜索以及可自定义的新标签页。
 
@@ -5142,6 +5142,16 @@ LuaCov是一个用于Lua代码的简单覆盖率分析工具。
 **使用场景**: 开发者可以将其作为后端服务，统一管理多个AI提供商的调用，简化集成和切换流程。
 
 ---
+### [codeskyblue/tidevice3](https://github.com/codeskyblue/tidevice3)
+**⭐ 286** | **Python**
+
+这是一个Python库，封装了pymobiledevice3，使其更易于使用，主要用于iOS设备管理。
+
+标签: [`iOS`](#tag-ios) [`Python`](#tag-python) `设备管理`
+
+**使用场景**: 用于自动化测试、设备调试、日志收集等iOS设备管理任务。
+
+---
 ### [ARM-software/libGPUCounters](https://github.com/ARM-software/libGPUCounters)
 **⭐ 286** | **C++**
 
@@ -5150,16 +5160,6 @@ LuaCov是一个用于Lua代码的简单覆盖率分析工具。
 标签: `GPU` [`性能分析`](#tag-性能分析) `Arm`
 
 **使用场景**: 帮助应用程序开发者监控和分析Arm GPU的性能指标，用于性能优化和调试。
-
----
-### [codeskyblue/tidevice3](https://github.com/codeskyblue/tidevice3)
-**⭐ 285** | **Python**
-
-这是一个Python库，封装了pymobiledevice3，使其更易于使用，主要用于iOS设备管理。
-
-标签: [`iOS`](#tag-ios) [`Python`](#tag-python) `设备管理`
-
-**使用场景**: 用于自动化测试、设备调试、日志收集等iOS设备管理任务。
 
 ---
 ### [anghunk/video-transcript](https://github.com/anghunk/video-transcript)
@@ -5388,7 +5388,7 @@ LuaCov是一个用于Lua代码的简单覆盖率分析工具。
 **17** 个仓库
 
 ### [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev)
-**⭐ 144748** | **HTML**
+**⭐ 144774** | **HTML**
 
 这是一个收集了各种提供免费套餐的SaaS、PaaS和IaaS服务的列表，对DevOps和基础设施开发者非常有用。
 
@@ -5398,7 +5398,7 @@ LuaCov是一个用于Lua代码的简单覆盖率分析工具。
 
 ---
 ### [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma)
-**⭐ 95171** | **JavaScript**
+**⭐ 95197** | **JavaScript**
 
 Uptime Kuma 是一个自托管的监控工具，用于监控网站、服务等的可用性。
 
@@ -5408,7 +5408,7 @@ Uptime Kuma 是一个自托管的监控工具，用于监控网站、服务等�
 
 ---
 ### [nektos/act](https://github.com/nektos/act)
-**⭐ 72873** | **Go**
+**⭐ 72875** | **Go**
 
 这是一个允许在本地运行GitHub Actions的工具
 
@@ -5418,7 +5418,7 @@ Uptime Kuma 是一个自托管的监控工具，用于监控网站、服务等�
 
 ---
 ### [1Panel-dev/1Panel](https://github.com/1Panel-dev/1Panel)
-**⭐ 37588** | **Go**
+**⭐ 37593** | **Go**
 
 1Panel是一个基于Web的Linux服务器管理面板，提供直观的界面来管理网站、文件、容器、数据库和LLM服务。
 
@@ -5428,7 +5428,7 @@ Uptime Kuma 是一个自托管的监控工具，用于监控网站、服务等�
 
 ---
 ### [rustfs/rustfs](https://github.com/rustfs/rustfs)
-**⭐ 36879** | **Rust**
+**⭐ 36911** | **Rust**
 
 RustFS 是一个开源、兼容 S3 的高性能对象存储系统，支持与其他 S3 兼容平台（如 MinIO 和 Ceph）迁移和共存。
 
@@ -5438,7 +5438,7 @@ RustFS 是一个开源、兼容 S3 的高性能对象存储系统，支持与其
 
 ---
 ### [envoyproxy/envoy](https://github.com/envoyproxy/envoy)
-**⭐ 29348** | **C++**
+**⭐ 29350** | **C++**
 
 Envoy是一个云原生高性能边缘/中间/服务代理，用于处理服务间通信。
 
@@ -5448,7 +5448,7 @@ Envoy是一个云原生高性能边缘/中间/服务代理，用于处理服务�
 
 ---
 ### [vernesong/OpenClash](https://github.com/vernesong/OpenClash)
-**⭐ 28446** | **JavaScript**
+**⭐ 28455** | **JavaScript**
 
 这是一个为OpenWrt路由器系统开发的Clash客户端，提供图形化配置界面。
 
@@ -5458,7 +5458,7 @@ Envoy是一个云原生高性能边缘/中间/服务代理，用于处理服务�
 
 ---
 ### [HQarroum/docker-android](https://github.com/HQarroum/docker-android)
-**⭐ 7845** | **Shell**
+**⭐ 7852** | **Shell**
 
 这是一个运行Android模拟器作为服务的可定制Docker镜像。
 
@@ -5498,7 +5498,7 @@ Envoy是一个云原生高性能边缘/中间/服务代理，用于处理服务�
 
 ---
 ### [allinssl/allinssl](https://github.com/allinssl/allinssl)
-**⭐ 3636** | **TypeScript**
+**⭐ 3635** | **TypeScript**
 
 这是一个集证书申请、管理、部署和监控于一体的SSL证书全生命周期管理工具。
 
@@ -5563,7 +5563,7 @@ OpenScion 是一个面向超大型 monorepo 的开源、以服务器为中心的
 **36** 个仓库
 
 ### [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios)
-**⭐ 41888** | **Shell**
+**⭐ 41948** | **Shell**
 
 这是一个基于Claude Code的AI游戏开发工作室系统，通过49个AI代理和72个工作流技能模拟真实游戏工作室的完整协作体系。
 
@@ -5573,7 +5573,7 @@ OpenScion 是一个面向超大型 monorepo 的开源、以服务器为中心的
 
 ---
 ### [game1024/OpenSpeedy](https://github.com/game1024/OpenSpeedy)
-**⭐ 21470** | **TypeScript**
+**⭐ 21479** | **TypeScript**
 
 这是一个基于Qt框架开发的Windows平台开源游戏变速工具。
 
@@ -5583,7 +5583,7 @@ OpenScion 是一个面向超大型 monorepo 的开源、以服务器为中心的
 
 ---
 ### [playcanvas/engine](https://github.com/playcanvas/engine)
-**⭐ 17424** | **JavaScript**
+**⭐ 17426** | **JavaScript**
 
 这是一个基于WebGL、WebGPU、WebXR和glTF构建的强大Web图形运行时引擎。
 
@@ -5593,7 +5593,7 @@ OpenScion 是一个面向超大型 monorepo 的开源、以服务器为中心的
 
 ---
 ### [seedds/nxnative](https://github.com/seedds/nxnative)
-**⭐ 17217** | **Objective-C**
+**⭐ 17259** | **Objective-C**
 
 一个让Switch游戏在iPhone、iPad和Mac上原生运行的工具，通过将NSP文件夹转换为未签名的IPA，并实现NSO重写、Horizon HLE宿主和NVN到Metal的转换。
 
@@ -5603,7 +5603,7 @@ OpenScion 是一个面向超大型 monorepo 的开源、以服务器为中心的
 
 ---
 ### [CoplayDev/unity-mcp](https://github.com/CoplayDev/unity-mcp)
-**⭐ 16400** | **C#**
+**⭐ 16408** | **C#**
 
 这是一个Unity插件，通过Model Context Protocol（MCP）让AI助手（如Claude、Cursor）能够直接与Unity编辑器交互。
 
@@ -5613,7 +5613,7 @@ OpenScion 是一个面向超大型 monorepo 的开源、以服务器为中心的
 
 ---
 ### [Perfare/Il2CppDumper](https://github.com/Perfare/Il2CppDumper)
-**⭐ 9717** | **C#**
+**⭐ 9719** | **C#**
 
 这是一个用于反编译Unity游戏IL2CPP代码的工具
 
@@ -5633,7 +5633,7 @@ OpenScion 是一个面向超大型 monorepo 的开源、以服务器为中心的
 
 ---
 ### [AssetRipper/AssetRipper](https://github.com/AssetRipper/AssetRipper)
-**⭐ 9068** | **C#**
+**⭐ 9074** | **C#**
 
 这是一个用于提取和反编译Unity引擎资源、资产包和序列化文件的GUI应用程序。
 
@@ -5643,7 +5643,7 @@ OpenScion 是一个面向超大型 monorepo 的开源、以服务器为中心的
 
 ---
 ### [ok-oldking/ok-wuthering-waves](https://github.com/ok-oldking/ok-wuthering-waves)
-**⭐ 8759** | **Python**
+**⭐ 8762** | **Python**
 
 这是一个用于游戏《鸣潮》的自动化脚本，提供后台自动战斗、刷声骸和一键日常等功能。
 
@@ -5653,7 +5653,7 @@ OpenScion 是一个面向超大型 monorepo 的开源、以服务器为中心的
 
 ---
 ### [Coding-Solo/godot-mcp](https://github.com/Coding-Solo/godot-mcp)
-**⭐ 6874** | **JavaScript**
+**⭐ 6880** | **JavaScript**
 
 一个MCP服务器，用于与Godot游戏引擎交互，提供启动编辑器、运行项目和捕获调试输出的工具。
 
@@ -5663,7 +5663,7 @@ OpenScion 是一个面向超大型 monorepo 的开源、以服务器为中心的
 
 ---
 ### [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)
-**⭐ 6343** | **Python**
+**⭐ 6365** | **Python**
 
 一个基于AI提示生成2D精灵图、透明PNG帧和动画GIF的工具。
 
@@ -5673,7 +5673,7 @@ OpenScion 是一个面向超大型 monorepo 的开源、以服务器为中心的
 
 ---
 ### [tomlooman/ActionRoguelike](https://github.com/tomlooman/ActionRoguelike)
-**⭐ 4682** | **C++**
+**⭐ 4683** | **C++**
 
 这是一个使用虚幻引擎5开发的C++动作类Roguelike游戏项目。
 
@@ -5683,7 +5683,7 @@ OpenScion 是一个面向超大型 monorepo 的开源、以服务器为中心的
 
 ---
 ### [jhaizhou-ops/S2Arm](https://github.com/jhaizhou-ops/S2Arm)
-**⭐ 4286** | **C#**
+**⭐ 4315** | **C#**
 
 S2Arm 是一个将 Switch 游戏代码静态重编译为 ARM64 并直接使用 Metal 图形 API 的项目，让用户能在 iPhone、iPad 和 Mac 上原生运行自己的 Switch 游戏。
 
@@ -5703,7 +5703,7 @@ S2Arm 是一个将 Switch 游戏代码静态重编译为 ARM64 并直接使用 M
 
 ---
 ### [leigest519/OpenGame](https://github.com/leigest519/OpenGame)
-**⭐ 3554** | **TypeScript**
+**⭐ 3578** | **TypeScript**
 
 一个基于TypeScript的开源游戏编码代理框架，用于自动化游戏开发流程。
 
@@ -5723,7 +5723,7 @@ S2Arm 是一个将 Switch 游戏代码静态重编译为 ARM64 并直接使用 M
 
 ---
 ### [chongdashu/unreal-mcp](https://github.com/chongdashu/unreal-mcp)
-**⭐ 2142** | **C++**
+**⭐ 2143** | **C++**
 
 这是一个通过Model Context Protocol（MCP）让AI助手（如Cursor、Windsurf、Claude Desktop）能够用自然语言控制Unreal Engine的服务器。
 
@@ -5743,7 +5743,7 @@ S2Arm 是一个将 Switch 游戏代码静态重编译为 ARM64 并直接使用 M
 
 ---
 ### [XINCGer/UnityToolchainsTrick](https://github.com/XINCGer/UnityToolchainsTrick)
-**⭐ 1893** | **C#**
+**⭐ 1894** | **C#**
 
 这是一个收集和展示Unity编辑器工具链开发技巧与示例的代码仓库。
 
@@ -5763,7 +5763,7 @@ S2Arm 是一个将 Switch 游戏代码静态重编译为 ARM64 并直接使用 M
 
 ---
 ### [jasonkneen/tiny-world-builder](https://github.com/jasonkneen/tiny-world-builder)
-**⭐ 1650** | **JavaScript**
+**⭐ 1653** | **JavaScript**
 
 一个基于体素（voxel）的迷你世界构建工具，用于创建类似Minecraft风格的3D场景。
 
@@ -5803,7 +5803,7 @@ S2Arm 是一个将 Switch 游戏代码静态重编译为 ARM64 并直接使用 M
 
 ---
 ### [zenstory-ai/novel-to-game](https://github.com/zenstory-ai/novel-to-game)
-**⭐ 1332** | **Markdown**
+**⭐ 1337** | **Markdown**
 
 一个将任何小说或故事转化为可玩游戏的工具，提供7技能适配管道，支持Claude Code、Codex和Kimi Code。
 
@@ -5823,7 +5823,7 @@ S2Arm 是一个将 Switch 游戏代码静态重编译为 ARM64 并直接使用 M
 
 ---
 ### [flutter/games](https://github.com/flutter/games)
-**⭐ 1051** | **Dart**
+**⭐ 1052** | **Dart**
 
 Flutter 休闲游戏工具包及其他 Flutter 游戏模板的官方仓库。
 
@@ -5928,7 +5928,7 @@ Flutter 休闲游戏工具包及其他 Flutter 游戏模板的官方仓库。
 **18** 个仓库
 
 ### [521xueweihan/HelloGitHub](https://github.com/521xueweihan/HelloGitHub)
-**⭐ 192773** | **Python**
+**⭐ 192888** | **Python**
 
 这是一个分享GitHub上有趣且适合入门级开发者的开源项目的仓库。
 
@@ -5938,7 +5938,7 @@ Flutter 休闲游戏工具包及其他 Flutter 游戏模板的官方仓库。
 
 ---
 ### [TapXWorld/ChinaTextbook](https://github.com/TapXWorld/ChinaTextbook)
-**⭐ 85484** | **None**
+**⭐ 85502** | **None**
 
 该仓库收集并分享了从小学到大学的各类PDF教材资源。
 
@@ -5948,7 +5948,7 @@ Flutter 休闲游戏工具包及其他 Flutter 游戏模板的官方仓库。
 
 ---
 ### [shareAI-lab/learn-claude-code](https://github.com/shareAI-lab/learn-claude-code)
-**⭐ 81288** | **Python**
+**⭐ 81313** | **Python**
 
 这是一个从零开始构建的类Claude Code AI代理的教育项目，使用Bash脚本实现核心功能。
 
@@ -5958,7 +5958,7 @@ Flutter 休闲游戏工具包及其他 Flutter 游戏模板的官方仓库。
 
 ---
 ### [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor)
-**⭐ 65408** | **Python**
+**⭐ 65549** | **Python**
 
 DeepTutor是一个基于多智能体系统的个性化AI学习助手，利用大语言模型和RAG技术提供交互式学习体验。
 
@@ -5968,7 +5968,7 @@ DeepTutor是一个基于多智能体系统的个性化AI学习助手，利用大
 
 ---
 ### [luongnv89/claude-howto](https://github.com/luongnv89/claude-howto)
-**⭐ 47808** | **Python**
+**⭐ 47819** | **Python**
 
 这是一个关于Claude Code的视觉化、示例驱动的教程仓库，提供从基础概念到高级代理的指南和可直接复用的代码模板。
 
@@ -5978,7 +5978,7 @@ DeepTutor是一个基于多智能体系统的个性化AI学习助手，利用大
 
 ---
 ### [LeCoupa/awesome-cheatsheets](https://github.com/LeCoupa/awesome-cheatsheets)
-**⭐ 46738** | **JavaScript**
+**⭐ 46740** | **JavaScript**
 
 这是一个收集流行编程语言、框架和开发工具的速查表（cheatsheets）的仓库，所有内容都整理在单个文件中。
 
@@ -5988,7 +5988,7 @@ DeepTutor是一个基于多智能体系统的个性化AI学习助手，利用大
 
 ---
 ### [CyberCommy/geektime-books](https://github.com/CyberCommy/geektime-books)
-**⭐ 13487** | **None**
+**⭐ 13488** | **None**
 
 这是一个收集和分享极客时间平台电子书的仓库。
 
@@ -5998,7 +5998,7 @@ DeepTutor是一个基于多智能体系统的个性化AI学习助手，利用大
 
 ---
 ### [xiaoyang111222/cn-math-taxonomy](https://github.com/xiaoyang111222/cn-math-taxonomy)
-**⭐ 9899** | **Python**
+**⭐ 9939** | **Python**
 
 一个面向中小学的数学和英语知识图谱与自适应诊断系统，包含1244个知识点和5123道题目，对齐课标和人教版教材。
 
@@ -6008,7 +6008,7 @@ DeepTutor是一个基于多智能体系统的个性化AI学习助手，利用大
 
 ---
 ### [xindoo/agentic-design-patterns](https://github.com/xindoo/agentic-design-patterns)
-**⭐ 8607** | **HTML**
+**⭐ 8610** | **HTML**
 
 这是谷歌新书《Agent设计模式》的中文翻译版本，提供在线阅读和电子书下载。
 
@@ -6038,7 +6038,7 @@ DeepTutor是一个基于多智能体系统的个性化AI学习助手，利用大
 
 ---
 ### [xianyu110/awesome-openclaw-tutorial](https://github.com/xianyu110/awesome-openclaw-tutorial)
-**⭐ 4587** | **Shell**
+**⭐ 4589** | **Shell**
 
 这是一个从零开始学习OpenClaw的中文教程仓库，提供安装、配置、实战案例和避坑指南。
 
@@ -6113,7 +6113,7 @@ DeepTutor是一个基于多智能体系统的个性化AI学习助手，利用大
 **14** 个仓库
 
 ### [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted)
-**⭐ 342907** | **None**
+**⭐ 343051** | **None**
 
 这是一个收集可自托管网络服务和Web应用程序的精选列表，专注于自由软件和隐私保护。
 
@@ -6123,7 +6123,7 @@ DeepTutor是一个基于多智能体系统的个性化AI学习助手，利用大
 
 ---
 ### [1c7/chinese-independent-developer](https://github.com/1c7/chinese-independent-developer)
-**⭐ 62492** | **Python**
+**⭐ 62500** | **Python**
 
 这是一个收集和展示中国独立开发者项目的列表，旨在分享和发现国内独立开发者的作品与动态。
 
@@ -6133,7 +6133,7 @@ DeepTutor是一个基于多智能体系统的个性化AI学习助手，利用大
 
 ---
 ### [NandhaKishorM/laya](https://github.com/NandhaKishorM/laya)
-**⭐ 36168** | **Python**
+**⭐ 36173** | **Python**
 
 一个名为 laya 的 Python 项目，但缺乏描述和标签，无法确定具体功能。
 
@@ -6153,7 +6153,7 @@ DeepTutor是一个基于多智能体系统的个性化AI学习助手，利用大
 
 ---
 ### [hesamsheikh/awesome-openclaw-usecases](https://github.com/hesamsheikh/awesome-openclaw-usecases)
-**⭐ 31638** | **None**
+**⭐ 31637** | **None**
 
 这是一个收集OpenClaw使用案例的社区仓库，旨在帮助用户更便捷地应用OpenClaw工具。
 
@@ -6163,7 +6163,7 @@ DeepTutor是一个基于多智能体系统的个性化AI学习助手，利用大
 
 ---
 ### [Fei-Away/Codex-Dream-Skin](https://github.com/Fei-Away/Codex-Dream-Skin)
-**⭐ 15527** | **JavaScript**
+**⭐ 15531** | **JavaScript**
 
 一个基于JavaScript的皮肤或主题定制工具，可能用于游戏或应用界面美化。
 
@@ -6173,7 +6173,7 @@ DeepTutor是一个基于多智能体系统的个性化AI学习助手，利用大
 
 ---
 ### [jakubkrehel/skills](https://github.com/jakubkrehel/skills)
-**⭐ 13424** | **Markdown**
+**⭐ 13498** | **Markdown**
 
 一个收集了各种有助于构建优秀界面的代理技能的仓库，涵盖动画、UI打磨、可访问性和产品写作等方面。
 
@@ -6183,7 +6183,7 @@ DeepTutor是一个基于多智能体系统的个性化AI学习助手，利用大
 
 ---
 ### [itgoyo/TelegramGroup](https://github.com/itgoyo/TelegramGroup)
-**⭐ 6773** | **None**
+**⭐ 6779** | **None**
 
 这是一个收集了超过10000个Telegram群组和频道链接以及实用机器人BOT的资源仓库。
 
@@ -6193,7 +6193,7 @@ DeepTutor是一个基于多智能体系统的个性化AI学习助手，利用大
 
 ---
 ### [pierrecomputer/pierre](https://github.com/pierrecomputer/pierre)
-**⭐ 6723** | **TypeScript**
+**⭐ 6725** | **TypeScript**
 
 Pierre的个人开源代码仓库，包含与diffs和memescale相关的项目。
 
@@ -6203,7 +6203,7 @@ Pierre的个人开源代码仓库，包含与diffs和memescale相关的项目。
 
 ---
 ### [mtvpls/MoonTVPlus](https://github.com/mtvpls/MoonTVPlus)
-**⭐ 3847** | **TypeScript**
+**⭐ 3850** | **TypeScript**
 
 MoonTVPlus 是基于 MoonTV v100 二次开发的增强版影视聚合播放器，支持外部播放器、视频超分、弹幕系统和评论抓取等功能。
 
@@ -6223,7 +6223,7 @@ MoonTVPlus 是基于 MoonTV v100 二次开发的增强版影视聚合播放器�
 
 ---
 ### [agentplugins/agent-plugins-spec](https://github.com/agentplugins/agent-plugins-spec)
-**⭐ 1499** | **None**
+**⭐ 1500** | **None**
 
 定义了一个将AI代理扩展打包为可分发包的最小标准规范，版本为v1.0.0。
 
@@ -6259,194 +6259,194 @@ MoonTVPlus 是基于 MoonTV v100 二次开发的增强版影视聚合播放器�
 
 #### `AI代理`
 <a name="tag-ai代理"></a>
-- [morluto/rea](https://github.com/morluto/rea) (488481 :star:)
-- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) (204279 :star:)
-- [anthropics/skills](https://github.com/anthropics/skills) (204021 :star:)
-- [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) (172969 :star:)
-- [stablyai/orca](https://github.com/stablyai/orca) (154128 :star:)
-- [earendil-works/pi](https://github.com/earendil-works/pi) (125475 :star:)
-- [shareAI-lab/learn-claude-code](https://github.com/shareAI-lab/learn-claude-code) (81288 :star:)
-- [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) (70500 :star:)
-- [aaif-goose/goose](https://github.com/aaif-goose/goose) (57282 :star:)
-- [yetone/magpie](https://github.com/yetone/magpie) (45330 :star:)
+- [morluto/rea](https://github.com/morluto/rea) (489071 :star:)
+- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) (204575 :star:)
+- [anthropics/skills](https://github.com/anthropics/skills) (204236 :star:)
+- [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) (173063 :star:)
+- [stablyai/orca](https://github.com/stablyai/orca) (155582 :star:)
+- [earendil-works/pi](https://github.com/earendil-works/pi) (125576 :star:)
+- [shareAI-lab/learn-claude-code](https://github.com/shareAI-lab/learn-claude-code) (81313 :star:)
+- [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) (70828 :star:)
+- [aaif-goose/goose](https://github.com/aaif-goose/goose) (57297 :star:)
+- [yetone/magpie](https://github.com/yetone/magpie) (45612 :star:)
 
 #### `TypeScript`
 <a name="tag-typescript"></a>
-- [stablyai/orca](https://github.com/stablyai/orca) (154128 :star:)
-- [pingdotgg/t3code](https://github.com/pingdotgg/t3code) (88470 :star:)
-- [fastapi/full-stack-fastapi-template](https://github.com/fastapi/full-stack-fastapi-template) (46405 :star:)
+- [stablyai/orca](https://github.com/stablyai/orca) (155582 :star:)
+- [pingdotgg/t3code](https://github.com/pingdotgg/t3code) (89042 :star:)
+- [fastapi/full-stack-fastapi-template](https://github.com/fastapi/full-stack-fastapi-template) (46409 :star:)
 - [codex-team/editor.js](https://github.com/codex-team/editor.js) (32013 :star:)
-- [deepseek-ai/dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype) (25095 :star:)
-- [didi/LogicFlow](https://github.com/didi/LogicFlow) (11799 :star:)
-- [FluentRead/FluentRead](https://github.com/FluentRead/FluentRead) (11303 :star:)
+- [deepseek-ai/dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype) (25130 :star:)
+- [didi/LogicFlow](https://github.com/didi/LogicFlow) (11797 :star:)
+- [FluentRead/FluentRead](https://github.com/FluentRead/FluentRead) (11307 :star:)
 - [antfu-collective/vitesse](https://github.com/antfu-collective/vitesse) (9436 :star:)
-- [zai-org/ZCode](https://github.com/zai-org/ZCode) (9049 :star:)
-- [zhukunpenglinyutong/jetbrains-cc-gui](https://github.com/zhukunpenglinyutong/jetbrains-cc-gui) (7884 :star:)
+- [zai-org/ZCode](https://github.com/zai-org/ZCode) (9055 :star:)
+- [zhukunpenglinyutong/jetbrains-cc-gui](https://github.com/zhukunpenglinyutong/jetbrains-cc-gui) (7892 :star:)
 
 #### `自动化`
 <a name="tag-自动化"></a>
-- [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) (172969 :star:)
-- [stablyai/orca](https://github.com/stablyai/orca) (154128 :star:)
-- [HKUDS/nanobot](https://github.com/HKUDS/nanobot) (50532 :star:)
-- [JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template) (40506 :star:)
-- [browser-use/video-use](https://github.com/browser-use/video-use) (31896 :star:)
-- [sipeed/picoclaw](https://github.com/sipeed/picoclaw) (30184 :star:)
-- [snarktank/ralph](https://github.com/snarktank/ralph) (22399 :star:)
-- [composio-community/awesome-codex-skills](https://github.com/composio-community/awesome-codex-skills) (17506 :star:)
-- [clearw5/Auto.js](https://github.com/clearw5/Auto.js) (12848 :star:)
-- [asweigart/pyautogui](https://github.com/asweigart/pyautogui) (12777 :star:)
+- [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) (173063 :star:)
+- [stablyai/orca](https://github.com/stablyai/orca) (155582 :star:)
+- [HKUDS/nanobot](https://github.com/HKUDS/nanobot) (50547 :star:)
+- [JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template) (40575 :star:)
+- [browser-use/video-use](https://github.com/browser-use/video-use) (31920 :star:)
+- [sipeed/picoclaw](https://github.com/sipeed/picoclaw) (30187 :star:)
+- [snarktank/ralph](https://github.com/snarktank/ralph) (22398 :star:)
+- [composio-community/awesome-codex-skills](https://github.com/composio-community/awesome-codex-skills) (17510 :star:)
+- [clearw5/Auto.js](https://github.com/clearw5/Auto.js) (12847 :star:)
+- [asweigart/pyautogui](https://github.com/asweigart/pyautogui) (12776 :star:)
 
 #### `AI助手`
 <a name="tag-ai助手"></a>
-- [openclaw/openclaw](https://github.com/openclaw/openclaw) (395623 :star:)
-- [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) (158178 :star:)
-- [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) (75844 :star:)
-- [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) (56080 :star:)
-- [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) (37583 :star:)
-- [openai/codex-plugin-cc](https://github.com/openai/codex-plugin-cc) (35673 :star:)
-- [agentsmd/agents.md](https://github.com/agentsmd/agents.md) (25841 :star:)
-- [slopus/happy](https://github.com/slopus/happy) (24967 :star:)
-- [chenhg5/cc-connect](https://github.com/chenhg5/cc-connect) (16562 :star:)
-- [YishenTu/claudian](https://github.com/YishenTu/claudian) (16171 :star:)
+- [openclaw/openclaw](https://github.com/openclaw/openclaw) (395640 :star:)
+- [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) (158538 :star:)
+- [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) (75917 :star:)
+- [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) (56210 :star:)
+- [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) (37602 :star:)
+- [openai/codex-plugin-cc](https://github.com/openai/codex-plugin-cc) (35686 :star:)
+- [agentsmd/agents.md](https://github.com/agentsmd/agents.md) (25850 :star:)
+- [slopus/happy](https://github.com/slopus/happy) (24972 :star:)
+- [chenhg5/cc-connect](https://github.com/chenhg5/cc-connect) (16571 :star:)
+- [YishenTu/claudian](https://github.com/YishenTu/claudian) (16175 :star:)
 
 #### `Rust`
 <a name="tag-rust"></a>
-- [herdrdev/herdr](https://github.com/herdrdev/herdr) (54098 :star:)
-- [rustfs/rustfs](https://github.com/rustfs/rustfs) (36879 :star:)
-- [BigPizzaV3/CodexPlusPlus](https://github.com/BigPizzaV3/CodexPlusPlus) (33506 :star:)
-- [t8y2/dbx](https://github.com/t8y2/dbx) (32337 :star:)
-- [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) (27947 :star:)
-- [1jehuang/jcode](https://github.com/1jehuang/jcode) (22283 :star:)
-- [yyjeqhc/webcodex](https://github.com/yyjeqhc/webcodex) (2554 :star:)
+- [herdrdev/herdr](https://github.com/herdrdev/herdr) (54184 :star:)
+- [rustfs/rustfs](https://github.com/rustfs/rustfs) (36911 :star:)
+- [BigPizzaV3/CodexPlusPlus](https://github.com/BigPizzaV3/CodexPlusPlus) (33524 :star:)
+- [t8y2/dbx](https://github.com/t8y2/dbx) (32420 :star:)
+- [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) (28044 :star:)
+- [1jehuang/jcode](https://github.com/1jehuang/jcode) (22297 :star:)
+- [yyjeqhc/webcodex](https://github.com/yyjeqhc/webcodex) (2557 :star:)
 - [sheprd-labs/sheprd](https://github.com/sheprd-labs/sheprd) (2412 :star:)
-- [ELY-Open-Source/ElyOffice](https://github.com/ELY-Open-Source/ElyOffice) (1921 :star:)
-- [iAmCorey/Wake](https://github.com/iAmCorey/Wake) (1605 :star:)
+- [ELY-Open-Source/ElyOffice](https://github.com/ELY-Open-Source/ElyOffice) (1925 :star:)
+- [iAmCorey/Wake](https://github.com/iAmCorey/Wake) (1606 :star:)
 
 #### `自动化测试`
 <a name="tag-自动化测试"></a>
-- [appium/appium](https://github.com/appium/appium) (22294 :star:)
-- [mobile-dev-inc/Maestro](https://github.com/mobile-dev-inc/Maestro) (16595 :star:)
+- [appium/appium](https://github.com/appium/appium) (22298 :star:)
+- [mobile-dev-inc/Maestro](https://github.com/mobile-dev-inc/Maestro) (16601 :star:)
 - [openatx/uiautomator2](https://github.com/openatx/uiautomator2) (8565 :star:)
-- [alipay/SoloPi](https://github.com/alipay/SoloPi) (6784 :star:)
+- [alipay/SoloPi](https://github.com/alipay/SoloPi) (6788 :star:)
 - [meta/idb](https://github.com/meta/idb) (5440 :star:)
 - [httprunner/httprunner](https://github.com/httprunner/httprunner) (4305 :star:)
 - [microsoft/WinAppDriver](https://github.com/microsoft/WinAppDriver) (4052 :star:)
-- [danielpaulus/go-ios](https://github.com/danielpaulus/go-ios) (2364 :star:)
+- [danielpaulus/go-ios](https://github.com/danielpaulus/go-ios) (2365 :star:)
 - [senzhk/ADBKeyBoard](https://github.com/senzhk/ADBKeyBoard) (2006 :star:)
-- [appium/WebDriverAgent](https://github.com/appium/WebDriverAgent) (2003 :star:)
+- [appium/WebDriverAgent](https://github.com/appium/WebDriverAgent) (2002 :star:)
 
 #### `桌面应用`
 <a name="tag-桌面应用"></a>
-- [farion1231/cc-switch](https://github.com/farion1231/cc-switch) (158990 :star:)
-- [tw93/Pake](https://github.com/tw93/Pake) (64213 :star:)
-- [lbjlaq/Antigravity-Manager](https://github.com/lbjlaq/Antigravity-Manager) (34853 :star:)
-- [ayangweb/BongoCat](https://github.com/ayangweb/BongoCat) (25034 :star:)
-- [refactoringhq/tolaria](https://github.com/refactoringhq/tolaria) (20663 :star:)
-- [egoist/mygo](https://github.com/egoist/mygo) (7476 :star:)
-- [Diorser/LiteMonitor](https://github.com/Diorser/LiteMonitor) (7063 :star:)
-- [op7418/CodePilot](https://github.com/op7418/CodePilot) (6540 :star:)
-- [AIEraDev/Clypra](https://github.com/AIEraDev/Clypra) (3414 :star:)
+- [farion1231/cc-switch](https://github.com/farion1231/cc-switch) (159127 :star:)
+- [tw93/Pake](https://github.com/tw93/Pake) (64227 :star:)
+- [lbjlaq/Antigravity-Manager](https://github.com/lbjlaq/Antigravity-Manager) (34908 :star:)
+- [ayangweb/BongoCat](https://github.com/ayangweb/BongoCat) (25041 :star:)
+- [refactoringhq/tolaria](https://github.com/refactoringhq/tolaria) (20667 :star:)
+- [egoist/mygo](https://github.com/egoist/mygo) (7526 :star:)
+- [Diorser/LiteMonitor](https://github.com/Diorser/LiteMonitor) (7064 :star:)
+- [op7418/CodePilot](https://github.com/op7418/CodePilot) (6538 :star:)
+- [AIEraDev/Clypra](https://github.com/AIEraDev/Clypra) (3415 :star:)
 - [sheprd-labs/sheprd](https://github.com/sheprd-labs/sheprd) (2412 :star:)
 
 #### `开发工具`
 <a name="tag-开发工具"></a>
-- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) (204279 :star:)
-- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) (122431 :star:)
-- [nektos/act](https://github.com/nektos/act) (72873 :star:)
-- [nvm-windows/nvm](https://github.com/nvm-windows/nvm) (48294 :star:)
-- [LeCoupa/awesome-cheatsheets](https://github.com/LeCoupa/awesome-cheatsheets) (46738 :star:)
-- [jdx/mise](https://github.com/jdx/mise) (36769 :star:)
-- [agentsmd/agents.md](https://github.com/agentsmd/agents.md) (25841 :star:)
-- [air-verse/air](https://github.com/air-verse/air) (24171 :star:)
-- [Piebald-AI/claude-code-system-prompts](https://github.com/Piebald-AI/claude-code-system-prompts) (13277 :star:)
-- [wxt-dev/wxt](https://github.com/wxt-dev/wxt) (10825 :star:)
+- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) (204575 :star:)
+- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) (122546 :star:)
+- [nektos/act](https://github.com/nektos/act) (72875 :star:)
+- [nvm-windows/nvm](https://github.com/nvm-windows/nvm) (48300 :star:)
+- [LeCoupa/awesome-cheatsheets](https://github.com/LeCoupa/awesome-cheatsheets) (46740 :star:)
+- [jdx/mise](https://github.com/jdx/mise) (36789 :star:)
+- [agentsmd/agents.md](https://github.com/agentsmd/agents.md) (25850 :star:)
+- [air-verse/air](https://github.com/air-verse/air) (24172 :star:)
+- [Piebald-AI/claude-code-system-prompts](https://github.com/Piebald-AI/claude-code-system-prompts) (13280 :star:)
+- [wxt-dev/wxt](https://github.com/wxt-dev/wxt) (10828 :star:)
 
 #### `逆向工程`
 <a name="tag-逆向工程"></a>
-- [morluto/rea](https://github.com/morluto/rea) (488481 :star:)
-- [WerWolv/ImHex](https://github.com/WerWolv/ImHex) (56171 :star:)
-- [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) (45701 :star:)
-- [JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template) (40506 :star:)
-- [Perfare/Il2CppDumper](https://github.com/Perfare/Il2CppDumper) (9717 :star:)
-- [AssetRipper/AssetRipper](https://github.com/AssetRipper/AssetRipper) (9068 :star:)
-- [androguard/androguard](https://github.com/androguard/androguard) (6477 :star:)
-- [jhaizhou-ops/S2Arm](https://github.com/jhaizhou-ops/S2Arm) (4286 :star:)
+- [morluto/rea](https://github.com/morluto/rea) (489071 :star:)
+- [WerWolv/ImHex](https://github.com/WerWolv/ImHex) (56184 :star:)
+- [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) (45739 :star:)
+- [JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template) (40575 :star:)
+- [Perfare/Il2CppDumper](https://github.com/Perfare/Il2CppDumper) (9719 :star:)
+- [AssetRipper/AssetRipper](https://github.com/AssetRipper/AssetRipper) (9074 :star:)
+- [androguard/androguard](https://github.com/androguard/androguard) (6478 :star:)
+- [jhaizhou-ops/S2Arm](https://github.com/jhaizhou-ops/S2Arm) (4315 :star:)
 - [dqzg12300/fridaUiTools](https://github.com/dqzg12300/fridaUiTools) (2023 :star:)
-- [Caho1/open-claude-ui](https://github.com/Caho1/open-claude-ui) (1814 :star:)
+- [Caho1/open-claude-ui](https://github.com/Caho1/open-claude-ui) (1816 :star:)
 
 #### `Android`
 <a name="tag-android"></a>
-- [Droid-Deck/DroidDeck](https://github.com/Droid-Deck/DroidDeck) (23335 :star:)
-- [xiaye13579/BBLL](https://github.com/xiaye13579/BBLL) (17520 :star:)
-- [shihabal3amri/DiPlay](https://github.com/shihabal3amri/DiPlay) (14453 :star:)
-- [viarotel-org/escrcpy](https://github.com/viarotel-org/escrcpy) (12543 :star:)
+- [Droid-Deck/DroidDeck](https://github.com/Droid-Deck/DroidDeck) (23410 :star:)
+- [xiaye13579/BBLL](https://github.com/xiaye13579/BBLL) (17522 :star:)
+- [shihabal3amri/DiPlay](https://github.com/shihabal3amri/DiPlay) (14467 :star:)
+- [viarotel-org/escrcpy](https://github.com/viarotel-org/escrcpy) (12547 :star:)
 - [openatx/uiautomator2](https://github.com/openatx/uiautomator2) (8565 :star:)
-- [liriliri/aya](https://github.com/liriliri/aya) (5607 :star:)
-- [hxh19950701/WebViewTvLive](https://github.com/hxh19950701/WebViewTvLive) (5454 :star:)
-- [yanzhenjie/AndServer](https://github.com/yanzhenjie/AndServer) (3861 :star:)
-- [DIYgod/pinky](https://github.com/DIYgod/pinky) (3008 :star:)
+- [liriliri/aya](https://github.com/liriliri/aya) (5609 :star:)
+- [hxh19950701/WebViewTvLive](https://github.com/hxh19950701/WebViewTvLive) (5459 :star:)
+- [yanzhenjie/AndServer](https://github.com/yanzhenjie/AndServer) (3860 :star:)
+- [DIYgod/pinky](https://github.com/DIYgod/pinky) (3021 :star:)
 - [senzhk/ADBKeyBoard](https://github.com/senzhk/ADBKeyBoard) (2006 :star:)
 
 #### `AI编程助手`
 <a name="tag-ai编程助手"></a>
-- [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) (156683 :star:)
-- [stablyai/orca](https://github.com/stablyai/orca) (154128 :star:)
-- [pingdotgg/t3code](https://github.com/pingdotgg/t3code) (88470 :star:)
-- [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph) (79500 :star:)
-- [Nutlope/hallmark](https://github.com/Nutlope/hallmark) (66179 :star:)
+- [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) (156895 :star:)
+- [stablyai/orca](https://github.com/stablyai/orca) (155582 :star:)
+- [pingdotgg/t3code](https://github.com/pingdotgg/t3code) (89042 :star:)
+- [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph) (79537 :star:)
+- [Nutlope/hallmark](https://github.com/Nutlope/hallmark) (66633 :star:)
 - [Twigpine/openclaude](https://github.com/Twigpine/openclaude) (34654 :star:)
-- [gastownhall/beads](https://github.com/gastownhall/beads) (29360 :star:)
-- [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) (28923 :star:)
-- [siteboon/claudecodeui](https://github.com/siteboon/claudecodeui) (14893 :star:)
+- [gastownhall/beads](https://github.com/gastownhall/beads) (29376 :star:)
+- [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) (29027 :star:)
+- [siteboon/claudecodeui](https://github.com/siteboon/claudecodeui) (14905 :star:)
 - [ykdojo/claude-code-tips](https://github.com/ykdojo/claude-code-tips) (10420 :star:)
 
 #### `React`
 <a name="tag-react"></a>
-- [shadcn-ui/ui](https://github.com/shadcn-ui/ui) (129902 :star:)
-- [remotion-dev/remotion](https://github.com/remotion-dev/remotion) (77470 :star:)
-- [DavidHDev/react-bits](https://github.com/DavidHDev/react-bits) (53375 :star:)
-- [fastapi/full-stack-fastapi-template](https://github.com/fastapi/full-stack-fastapi-template) (46405 :star:)
-- [ueberdosis/tiptap](https://github.com/ueberdosis/tiptap) (39212 :star:)
-- [meta/lexical](https://github.com/meta/lexical) (24074 :star:)
-- [peach-mitao/peach](https://github.com/peach-mitao/peach) (15605 :star:)
-- [chthollyphile/folia-major](https://github.com/chthollyphile/folia-major) (13966 :star:)
-- [open-slide/open-slide](https://github.com/open-slide/open-slide) (9990 :star:)
-- [AIEraDev/Clypra](https://github.com/AIEraDev/Clypra) (3414 :star:)
+- [shadcn-ui/ui](https://github.com/shadcn-ui/ui) (129951 :star:)
+- [remotion-dev/remotion](https://github.com/remotion-dev/remotion) (77576 :star:)
+- [DavidHDev/react-bits](https://github.com/DavidHDev/react-bits) (53424 :star:)
+- [fastapi/full-stack-fastapi-template](https://github.com/fastapi/full-stack-fastapi-template) (46409 :star:)
+- [ueberdosis/tiptap](https://github.com/ueberdosis/tiptap) (39216 :star:)
+- [meta/lexical](https://github.com/meta/lexical) (24073 :star:)
+- [peach-mitao/peach](https://github.com/peach-mitao/peach) (15618 :star:)
+- [chthollyphile/folia-major](https://github.com/chthollyphile/folia-major) (13991 :star:)
+- [open-slide/open-slide](https://github.com/open-slide/open-slide) (10014 :star:)
+- [AIEraDev/Clypra](https://github.com/AIEraDev/Clypra) (3415 :star:)
 
 #### `MCP`
 <a name="tag-mcp"></a>
-- [t8y2/dbx](https://github.com/t8y2/dbx) (32337 :star:)
-- [xpzouying/xiaohongshu-mcp](https://github.com/xpzouying/xiaohongshu-mcp) (17463 :star:)
-- [Coding-Solo/godot-mcp](https://github.com/Coding-Solo/godot-mcp) (6874 :star:)
-- [oomol-lab/open-connector](https://github.com/oomol-lab/open-connector) (6336 :star:)
+- [t8y2/dbx](https://github.com/t8y2/dbx) (32420 :star:)
+- [xpzouying/xiaohongshu-mcp](https://github.com/xpzouying/xiaohongshu-mcp) (17472 :star:)
+- [Coding-Solo/godot-mcp](https://github.com/Coding-Solo/godot-mcp) (6880 :star:)
+- [oomol-lab/open-connector](https://github.com/oomol-lab/open-connector) (6338 :star:)
 - [yctimlin/mcp_excalidraw](https://github.com/yctimlin/mcp_excalidraw) (2718 :star:)
-- [yyjeqhc/webcodex](https://github.com/yyjeqhc/webcodex) (2554 :star:)
-- [awdr74100/figwright](https://github.com/awdr74100/figwright) (1641 :star:)
+- [yyjeqhc/webcodex](https://github.com/yyjeqhc/webcodex) (2557 :star:)
+- [awdr74100/figwright](https://github.com/awdr74100/figwright) (1651 :star:)
 - [mark3labs/mcphost](https://github.com/mark3labs/mcphost) (1587 :star:)
-- [better-auth/better-icons](https://github.com/better-auth/better-icons) (1508 :star:)
-- [agentplugins/agent-plugins-spec](https://github.com/agentplugins/agent-plugins-spec) (1499 :star:)
+- [better-auth/better-icons](https://github.com/better-auth/better-icons) (1511 :star:)
+- [agentplugins/agent-plugins-spec](https://github.com/agentplugins/agent-plugins-spec) (1500 :star:)
 
 #### `AI工具`
 <a name="tag-ai工具"></a>
-- [farion1231/cc-switch](https://github.com/farion1231/cc-switch) (158990 :star:)
-- [x1xhlol/system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) (145009 :star:)
-- [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) (125172 :star:)
-- [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) (116943 :star:)
-- [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) (49081 :star:)
-- [luongnv89/claude-howto](https://github.com/luongnv89/claude-howto) (47808 :star:)
-- [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design) (31604 :star:)
-- [tw93/Waza](https://github.com/tw93/Waza) (7673 :star:)
+- [farion1231/cc-switch](https://github.com/farion1231/cc-switch) (159127 :star:)
+- [x1xhlol/system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) (145017 :star:)
+- [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) (125431 :star:)
+- [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) (117095 :star:)
+- [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) (49122 :star:)
+- [luongnv89/claude-howto](https://github.com/luongnv89/claude-howto) (47819 :star:)
+- [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design) (31642 :star:)
+- [tw93/Waza](https://github.com/tw93/Waza) (7674 :star:)
 - [JimmyLv/BibiGPT-v1](https://github.com/JimmyLv/BibiGPT-v1) (6297 :star:)
-- [benjitaylor/agentation](https://github.com/benjitaylor/agentation) (5539 :star:)
+- [benjitaylor/agentation](https://github.com/benjitaylor/agentation) (5546 :star:)
 
 #### `Python`
 <a name="tag-python"></a>
-- [NandhaKishorM/laya](https://github.com/NandhaKishorM/laya) (36168 :star:)
-- [browser-use/jev-ultrafast](https://github.com/browser-use/jev-ultrafast) (24848 :star:)
-- [pydantic/pydantic-ai](https://github.com/pydantic/pydantic-ai) (21528 :star:)
-- [peach-mitao/peach](https://github.com/peach-mitao/peach) (15605 :star:)
+- [NandhaKishorM/laya](https://github.com/NandhaKishorM/laya) (36173 :star:)
+- [browser-use/jev-ultrafast](https://github.com/browser-use/jev-ultrafast) (24853 :star:)
+- [pydantic/pydantic-ai](https://github.com/pydantic/pydantic-ai) (21541 :star:)
+- [peach-mitao/peach](https://github.com/peach-mitao/peach) (15618 :star:)
+- [ZJU-REAL/Easel](https://github.com/ZJU-REAL/Easel) (5110 :star:)
 - [CollegesChat/university-information](https://github.com/CollegesChat/university-information) (5101 :star:)
-- [ZJU-REAL/Easel](https://github.com/ZJU-REAL/Easel) (5094 :star:)
 - [pydantic/logfire](https://github.com/pydantic/logfire) (4577 :star:)
 - [pympler/pympler](https://github.com/pympler/pympler) (1412 :star:)
 - [inspatio/inspatio-world](https://github.com/inspatio/inspatio-world) (1045 :star:)
@@ -6454,102 +6454,102 @@ MoonTVPlus 是基于 MoonTV v100 二次开发的增强版影视聚合播放器�
 
 #### `AI Agent`
 <a name="tag-ai-agent"></a>
-- [tt-a1i/archify](https://github.com/tt-a1i/archify) (102936 :star:)
-- [pingdotgg/t3code](https://github.com/pingdotgg/t3code) (88470 :star:)
-- [trycua/cua](https://github.com/trycua/cua) (34014 :star:)
-- [TencentCloud/TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) (31330 :star:)
-- [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) (28923 :star:)
-- [teng-lin/notebooklm-py](https://github.com/teng-lin/notebooklm-py) (20468 :star:)
-- [TencentCloud/CubeSandbox](https://github.com/TencentCloud/CubeSandbox) (13546 :star:)
-- [chuspeeism/dashi-ppt-skill](https://github.com/chuspeeism/dashi-ppt-skill) (11490 :star:)
+- [tt-a1i/archify](https://github.com/tt-a1i/archify) (103206 :star:)
+- [pingdotgg/t3code](https://github.com/pingdotgg/t3code) (89042 :star:)
+- [trycua/cua](https://github.com/trycua/cua) (34177 :star:)
+- [TencentCloud/TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) (31342 :star:)
+- [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) (29027 :star:)
+- [teng-lin/notebooklm-py](https://github.com/teng-lin/notebooklm-py) (20475 :star:)
+- [TencentCloud/CubeSandbox](https://github.com/TencentCloud/CubeSandbox) (13553 :star:)
+- [chuspeeism/dashi-ppt-skill](https://github.com/chuspeeism/dashi-ppt-skill) (11514 :star:)
 - [ChatLab/ChatLab](https://github.com/ChatLab/ChatLab) (7722 :star:)
-- [DIYgod/pinky](https://github.com/DIYgod/pinky) (3008 :star:)
+- [DIYgod/pinky](https://github.com/DIYgod/pinky) (3021 :star:)
 
 #### `跨平台`
 <a name="tag-跨平台"></a>
-- [t8y2/dbx](https://github.com/t8y2/dbx) (32337 :star:)
-- [ayangweb/BongoCat](https://github.com/ayangweb/BongoCat) (25034 :star:)
+- [t8y2/dbx](https://github.com/t8y2/dbx) (32420 :star:)
+- [ayangweb/BongoCat](https://github.com/ayangweb/BongoCat) (25041 :star:)
 - [nexmoe/VidBee](https://github.com/nexmoe/VidBee) (11252 :star:)
 - [pocoproject/poco](https://github.com/pocoproject/poco) (9506 :star:)
-- [egoist/mygo](https://github.com/egoist/mygo) (7476 :star:)
-- [OpenMinis/OpenMinis](https://github.com/OpenMinis/OpenMinis) (6447 :star:)
-- [jhaizhou-ops/S2Arm](https://github.com/jhaizhou-ops/S2Arm) (4286 :star:)
-- [Open-Less/openless](https://github.com/Open-Less/openless) (4225 :star:)
+- [egoist/mygo](https://github.com/egoist/mygo) (7526 :star:)
+- [OpenMinis/OpenMinis](https://github.com/OpenMinis/OpenMinis) (6462 :star:)
+- [jhaizhou-ops/S2Arm](https://github.com/jhaizhou-ops/S2Arm) (4315 :star:)
+- [Open-Less/openless](https://github.com/Open-Less/openless) (4230 :star:)
 - [sheprd-labs/sheprd](https://github.com/sheprd-labs/sheprd) (2412 :star:)
 - [yetone/native-feel-skill](https://github.com/yetone/native-feel-skill) (1977 :star:)
 
 #### `开发者工具`
 <a name="tag-开发者工具"></a>
-- [affaan-m/ECC](https://github.com/affaan-m/ECC) (315891 :star:)
-- [stablyai/orca](https://github.com/stablyai/orca) (154128 :star:)
-- [garrytan/gstack](https://github.com/garrytan/gstack) (143382 :star:)
-- [tt-a1i/archify](https://github.com/tt-a1i/archify) (102936 :star:)
-- [rtk-ai/rtk](https://github.com/rtk-ai/rtk) (88707 :star:)
-- [pingdotgg/t3code](https://github.com/pingdotgg/t3code) (88470 :star:)
-- [herdrdev/herdr](https://github.com/herdrdev/herdr) (54098 :star:)
-- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (50795 :star:)
-- [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) (28923 :star:)
-- [docmirror/dev-sidecar](https://github.com/docmirror/dev-sidecar) (25317 :star:)
+- [affaan-m/ECC](https://github.com/affaan-m/ECC) (316248 :star:)
+- [stablyai/orca](https://github.com/stablyai/orca) (155582 :star:)
+- [garrytan/gstack](https://github.com/garrytan/gstack) (142474 :star:)
+- [tt-a1i/archify](https://github.com/tt-a1i/archify) (103206 :star:)
+- [pingdotgg/t3code](https://github.com/pingdotgg/t3code) (89042 :star:)
+- [rtk-ai/rtk](https://github.com/rtk-ai/rtk) (88761 :star:)
+- [herdrdev/herdr](https://github.com/herdrdev/herdr) (54184 :star:)
+- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (50820 :star:)
+- [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) (29027 :star:)
+- [docmirror/dev-sidecar](https://github.com/docmirror/dev-sidecar) (25327 :star:)
 
 #### `AI`
 <a name="tag-ai"></a>
-- [JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template) (40506 :star:)
-- [t8y2/dbx](https://github.com/t8y2/dbx) (32337 :star:)
-- [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills) (22784 :star:)
-- [1jehuang/jcode](https://github.com/1jehuang/jcode) (22283 :star:)
-- [Coding-Solo/godot-mcp](https://github.com/Coding-Solo/godot-mcp) (6874 :star:)
-- [OpenMinis/OpenMinis](https://github.com/OpenMinis/OpenMinis) (6447 :star:)
-- [junhoyeo/tokscale](https://github.com/junhoyeo/tokscale) (5948 :star:)
-- [vercel/streamdown](https://github.com/vercel/streamdown) (5799 :star:)
-- [vercel/ai-elements](https://github.com/vercel/ai-elements) (2541 :star:)
-- [fengyiqicoder/awesome-fable-5.2](https://github.com/fengyiqicoder/awesome-fable-5.2) (1882 :star:)
+- [JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template) (40575 :star:)
+- [t8y2/dbx](https://github.com/t8y2/dbx) (32420 :star:)
+- [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills) (22793 :star:)
+- [1jehuang/jcode](https://github.com/1jehuang/jcode) (22297 :star:)
+- [Coding-Solo/godot-mcp](https://github.com/Coding-Solo/godot-mcp) (6880 :star:)
+- [OpenMinis/OpenMinis](https://github.com/OpenMinis/OpenMinis) (6462 :star:)
+- [junhoyeo/tokscale](https://github.com/junhoyeo/tokscale) (5950 :star:)
+- [vercel/streamdown](https://github.com/vercel/streamdown) (5801 :star:)
+- [vercel/ai-elements](https://github.com/vercel/ai-elements) (2542 :star:)
+- [fengyiqicoder/awesome-fable-5.2](https://github.com/fengyiqicoder/awesome-fable-5.2) (1917 :star:)
 
 #### `Claude Code`
 <a name="tag-claude-code"></a>
-- [yetone/magpie](https://github.com/yetone/magpie) (45330 :star:)
-- [musistudio/claude-code-router](https://github.com/musistudio/claude-code-router) (38471 :star:)
-- [op7418/Humanizer-zh](https://github.com/op7418/Humanizer-zh) (24312 :star:)
-- [lidge-jun/opencodex](https://github.com/lidge-jun/opencodex) (18870 :star:)
-- [revfactory/harness](https://github.com/revfactory/harness) (9426 :star:)
-- [eternityspring/shuohao-skills](https://github.com/eternityspring/shuohao-skills) (7464 :star:)
-- [Innei/artideck](https://github.com/Innei/artideck) (1143 :star:)
-- [flyhero/antumi](https://github.com/flyhero/antumi) (755 :star:)
-- [frontier-harness-eval/eval](https://github.com/frontier-harness-eval/eval) (406 :star:)
+- [yetone/magpie](https://github.com/yetone/magpie) (45612 :star:)
+- [musistudio/claude-code-router](https://github.com/musistudio/claude-code-router) (38478 :star:)
+- [op7418/Humanizer-zh](https://github.com/op7418/Humanizer-zh) (24361 :star:)
+- [lidge-jun/opencodex](https://github.com/lidge-jun/opencodex) (18879 :star:)
+- [revfactory/harness](https://github.com/revfactory/harness) (9427 :star:)
+- [eternityspring/shuohao-skills](https://github.com/eternityspring/shuohao-skills) (7479 :star:)
+- [Innei/artideck](https://github.com/Innei/artideck) (1150 :star:)
+- [flyhero/antumi](https://github.com/flyhero/antumi) (871 :star:)
+- [frontier-harness-eval/eval](https://github.com/frontier-harness-eval/eval) (407 :star:)
 - [sawzhang/deep-dive-claude-code](https://github.com/sawzhang/deep-dive-claude-code) (400 :star:)
 
 #### `iOS`
 <a name="tag-ios"></a>
-- [seedds/nxnative](https://github.com/seedds/nxnative) (17217 :star:)
-- [kean/Pulse](https://github.com/kean/Pulse) (7267 :star:)
-- [nab138/iloader](https://github.com/nab138/iloader) (5601 :star:)
+- [seedds/nxnative](https://github.com/seedds/nxnative) (17259 :star:)
+- [kean/Pulse](https://github.com/kean/Pulse) (7266 :star:)
+- [nab138/iloader](https://github.com/nab138/iloader) (5619 :star:)
 - [meta/idb](https://github.com/meta/idb) (5440 :star:)
-- [jhaizhou-ops/S2Arm](https://github.com/jhaizhou-ops/S2Arm) (4286 :star:)
+- [jhaizhou-ops/S2Arm](https://github.com/jhaizhou-ops/S2Arm) (4315 :star:)
 - [openatx/facebook-wda](https://github.com/openatx/facebook-wda) (1881 :star:)
 - [YueChen-C/py-ios-device](https://github.com/YueChen-C/py-ios-device) (801 :star:)
 - [NyaMisty/ipatool-py](https://github.com/NyaMisty/ipatool-py) (734 :star:)
-- [codeskyblue/tidevice3](https://github.com/codeskyblue/tidevice3) (285 :star:)
-- [icodesign/remote-installer](https://github.com/icodesign/remote-installer) (165 :star:)
+- [codeskyblue/tidevice3](https://github.com/codeskyblue/tidevice3) (286 :star:)
+- [icodesign/remote-installer](https://github.com/icodesign/remote-installer) (168 :star:)
 
 #### `自托管`
 <a name="tag-自托管"></a>
-- [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) (342907 :star:)
-- [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) (133039 :star:)
-- [immich-app/immich](https://github.com/immich-app/immich) (120806 :star:)
-- [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) (95171 :star:)
-- [filebrowser/filebrowser](https://github.com/filebrowser/filebrowser) (35819 :star:)
-- [C4illin/ConvertX](https://github.com/C4illin/ConvertX) (19823 :star:)
-- [peach-mitao/peach](https://github.com/peach-mitao/peach) (15605 :star:)
+- [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) (343051 :star:)
+- [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) (133160 :star:)
+- [immich-app/immich](https://github.com/immich-app/immich) (120852 :star:)
+- [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) (95197 :star:)
+- [filebrowser/filebrowser](https://github.com/filebrowser/filebrowser) (35820 :star:)
+- [C4illin/ConvertX](https://github.com/C4illin/ConvertX) (19826 :star:)
+- [peach-mitao/peach](https://github.com/peach-mitao/peach) (15618 :star:)
 - [Afilmory/afilmory](https://github.com/Afilmory/afilmory) (2693 :star:)
-- [yyjeqhc/webcodex](https://github.com/yyjeqhc/webcodex) (2554 :star:)
+- [yyjeqhc/webcodex](https://github.com/yyjeqhc/webcodex) (2557 :star:)
 - [openilink/openilink-hub](https://github.com/openilink/openilink-hub) (1620 :star:)
 
 #### `游戏开发`
 <a name="tag-游戏开发"></a>
-- [tomlooman/ActionRoguelike](https://github.com/tomlooman/ActionRoguelike) (4682 :star:)
-- [jhaizhou-ops/S2Arm](https://github.com/jhaizhou-ops/S2Arm) (4286 :star:)
-- [leigest519/OpenGame](https://github.com/leigest519/OpenGame) (3554 :star:)
-- [fengyiqicoder/awesome-fable-5.2](https://github.com/fengyiqicoder/awesome-fable-5.2) (1882 :star:)
-- [flutter/games](https://github.com/flutter/games) (1051 :star:)
+- [tomlooman/ActionRoguelike](https://github.com/tomlooman/ActionRoguelike) (4683 :star:)
+- [jhaizhou-ops/S2Arm](https://github.com/jhaizhou-ops/S2Arm) (4315 :star:)
+- [leigest519/OpenGame](https://github.com/leigest519/OpenGame) (3578 :star:)
+- [fengyiqicoder/awesome-fable-5.2](https://github.com/fengyiqicoder/awesome-fable-5.2) (1917 :star:)
+- [flutter/games](https://github.com/flutter/games) (1052 :star:)
 - [kp7742/UE4Dumper](https://github.com/kp7742/UE4Dumper) (974 :star:)
 - [vinjn/perf-doctor](https://github.com/vinjn/perf-doctor) (454 :star:)
 - [yukiarrr/Il2cppSpy](https://github.com/yukiarrr/Il2cppSpy) (360 :star:)
@@ -6558,35 +6558,35 @@ MoonTVPlus 是基于 MoonTV v100 二次开发的增强版影视聚合播放器�
 
 #### `浏览器扩展`
 <a name="tag-浏览器扩展"></a>
-- [FluentRead/FluentRead](https://github.com/FluentRead/FluentRead) (11303 :star:)
-- [wxt-dev/wxt](https://github.com/wxt-dev/wxt) (10825 :star:)
-- [mengxi-ream/read-frog](https://github.com/mengxi-ream/read-frog) (10621 :star:)
-- [BewlyBewly/BewlyBewly](https://github.com/BewlyBewly/BewlyBewly) (8749 :star:)
+- [FluentRead/FluentRead](https://github.com/FluentRead/FluentRead) (11307 :star:)
+- [wxt-dev/wxt](https://github.com/wxt-dev/wxt) (10828 :star:)
+- [mengxi-ream/read-frog](https://github.com/mengxi-ream/read-frog) (10620 :star:)
+- [BewlyBewly/BewlyBewly](https://github.com/BewlyBewly/BewlyBewly) (8748 :star:)
 - [antfu-collective/vitesse-webext](https://github.com/antfu-collective/vitesse-webext) (3374 :star:)
 - [wenyuanw/quick-prompt](https://github.com/wenyuanw/quick-prompt) (860 :star:)
-- [yetone/rewind-for-x](https://github.com/yetone/rewind-for-x) (457 :star:)
-- [kubai087/lumno-extension](https://github.com/kubai087/lumno-extension) (374 :star:)
+- [yetone/rewind-for-x](https://github.com/yetone/rewind-for-x) (458 :star:)
+- [kubai087/lumno-extension](https://github.com/kubai087/lumno-extension) (375 :star:)
 - [TheCSir/TerminalStart](https://github.com/TheCSir/TerminalStart) (231 :star:)
 
 #### `agent`
 <a name="tag-agent"></a>
-- [infiniflow/ragflow](https://github.com/infiniflow/ragflow) (95113 :star:)
-- [trycua/cua](https://github.com/trycua/cua) (34014 :star:)
-- [TencentCloud/TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) (31330 :star:)
-- [open-slide/open-slide](https://github.com/open-slide/open-slide) (9990 :star:)
-- [OpenMinis/OpenMinis](https://github.com/OpenMinis/OpenMinis) (6447 :star:)
+- [infiniflow/ragflow](https://github.com/infiniflow/ragflow) (95163 :star:)
+- [trycua/cua](https://github.com/trycua/cua) (34177 :star:)
+- [TencentCloud/TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) (31342 :star:)
+- [open-slide/open-slide](https://github.com/open-slide/open-slide) (10014 :star:)
+- [OpenMinis/OpenMinis](https://github.com/OpenMinis/OpenMinis) (6462 :star:)
 - [browserbase/skills](https://github.com/browserbase/skills) (3761 :star:)
 - [wecode-ai/Wegent](https://github.com/wecode-ai/Wegent) (897 :star:)
-- [flyhero/antumi](https://github.com/flyhero/antumi) (755 :star:)
-- [nexus-research-lab/nexus](https://github.com/nexus-research-lab/nexus) (166 :star:)
+- [flyhero/antumi](https://github.com/flyhero/antumi) (871 :star:)
+- [nexus-research-lab/nexus](https://github.com/nexus-research-lab/nexus) (167 :star:)
 
 #### `llm`
 <a name="tag-llm"></a>
-- [mem0ai/mem0](https://github.com/mem0ai/mem0) (70016 :star:)
-- [TencentCloud/TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) (31330 :star:)
-- [pydantic/pydantic-ai](https://github.com/pydantic/pydantic-ai) (21528 :star:)
-- [wangzan101/Mika](https://github.com/wangzan101/Mika) (10716 :star:)
-- [MiniMax-AI/Mini-Agent](https://github.com/MiniMax-AI/Mini-Agent) (3083 :star:)
+- [mem0ai/mem0](https://github.com/mem0ai/mem0) (70047 :star:)
+- [TencentCloud/TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) (31342 :star:)
+- [pydantic/pydantic-ai](https://github.com/pydantic/pydantic-ai) (21541 :star:)
+- [wangzan101/Mika](https://github.com/wangzan101/Mika) (10757 :star:)
+- [MiniMax-AI/Mini-Agent](https://github.com/MiniMax-AI/Mini-Agent) (3084 :star:)
 - [antoinezambelli/forge](https://github.com/antoinezambelli/forge) (2270 :star:)
 - [mark3labs/mcphost](https://github.com/mark3labs/mcphost) (1587 :star:)
 - [wecode-ai/Wegent](https://github.com/wecode-ai/Wegent) (897 :star:)
@@ -6594,12 +6594,12 @@ MoonTVPlus 是基于 MoonTV v100 二次开发的增强版影视聚合播放器�
 
 #### `命令行工具`
 <a name="tag-命令行工具"></a>
-- [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep) (70728 :star:)
-- [larksuite/cli](https://github.com/larksuite/cli) (18290 :star:)
-- [Lakr233/vphone-cli](https://github.com/Lakr233/vphone-cli) (17229 :star:)
+- [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep) (70761 :star:)
+- [larksuite/cli](https://github.com/larksuite/cli) (18303 :star:)
+- [Lakr233/vphone-cli](https://github.com/Lakr233/vphone-cli) (17240 :star:)
 - [jackwener/xiaohongshu-cli](https://github.com/jackwener/xiaohongshu-cli) (2758 :star:)
 - [riba2534/feishu-cli](https://github.com/riba2534/feishu-cli) (1464 :star:)
-- [jackwener/bilibili-cli](https://github.com/jackwener/bilibili-cli) (1177 :star:)
+- [jackwener/bilibili-cli](https://github.com/jackwener/bilibili-cli) (1178 :star:)
 - [mjpclab/go-http-file-server](https://github.com/mjpclab/go-http-file-server) (489 :star:)
 - [shanselman/toasty](https://github.com/shanselman/toasty) (455 :star:)
 - [QuintinShaw/openasr](https://github.com/QuintinShaw/openasr) (311 :star:)
@@ -6607,9 +6607,9 @@ MoonTVPlus 是基于 MoonTV v100 二次开发的增强版影视聚合播放器�
 #### `性能测试`
 <a name="tag-性能测试"></a>
 - [rakyll/boom](https://github.com/rakyll/boom) (4687 :star:)
-- [link1st/go-stress-testing](https://github.com/link1st/go-stress-testing) (4411 :star:)
+- [link1st/go-stress-testing](https://github.com/link1st/go-stress-testing) (4412 :star:)
 - [bojand/ghz](https://github.com/bojand/ghz) (3361 :star:)
-- [smart-test-ti/SoloX](https://github.com/smart-test-ti/SoloX) (1272 :star:)
+- [smart-test-ti/SoloX](https://github.com/smart-test-ti/SoloX) (1273 :star:)
 - [myzhan/boomer](https://github.com/myzhan/boomer) (1236 :star:)
 - [maxim-saplin/CrossPlatformDiskTest](https://github.com/maxim-saplin/CrossPlatformDiskTest) (879 :star:)
 - [YueChen-C/py-ios-device](https://github.com/YueChen-C/py-ios-device) (801 :star:)
@@ -6618,41 +6618,41 @@ MoonTVPlus 是基于 MoonTV v100 二次开发的增强版影视聚合播放器�
 
 #### `前端开发`
 <a name="tag-前端开发"></a>
-- [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) (125172 :star:)
-- [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) (28923 :star:)
-- [TanStack/table](https://github.com/TanStack/table) (28706 :star:)
-- [jakubkrehel/skills](https://github.com/jakubkrehel/skills) (13424 :star:)
-- [ibelick/ui-skills](https://github.com/ibelick/ui-skills) (11663 :star:)
-- [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev) (6684 :star:)
-- [yetone/rewind-for-x](https://github.com/yetone/rewind-for-x) (457 :star:)
+- [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) (125431 :star:)
+- [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) (29027 :star:)
+- [TanStack/table](https://github.com/TanStack/table) (28712 :star:)
+- [jakubkrehel/skills](https://github.com/jakubkrehel/skills) (13498 :star:)
+- [ibelick/ui-skills](https://github.com/ibelick/ui-skills) (11685 :star:)
+- [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev) (6694 :star:)
+- [yetone/rewind-for-x](https://github.com/yetone/rewind-for-x) (458 :star:)
 - [ds-spec/detent-ui](https://github.com/ds-spec/detent-ui) (123 :star:)
 
 #### `性能分析`
 <a name="tag-性能分析"></a>
 - [iovisor/bcc](https://github.com/iovisor/bcc) (22774 :star:)
-- [benfred/py-spy](https://github.com/benfred/py-spy) (15677 :star:)
-- [joerick/pyinstrument](https://github.com/joerick/pyinstrument) (8040 :star:)
+- [benfred/py-spy](https://github.com/benfred/py-spy) (15678 :star:)
+- [joerick/pyinstrument](https://github.com/joerick/pyinstrument) (8039 :star:)
 - [GameTechDev/PresentMon](https://github.com/GameTechDev/PresentMon) (2722 :star:)
-- [P403n1x87/austin](https://github.com/P403n1x87/austin) (2217 :star:)
+- [P403n1x87/austin](https://github.com/P403n1x87/austin) (2218 :star:)
 - [laixintao/flameshow](https://github.com/laixintao/flameshow) (1127 :star:)
 - [vinjn/perf-doctor](https://github.com/vinjn/perf-doctor) (454 :star:)
 - [ARM-software/libGPUCounters](https://github.com/ARM-software/libGPUCounters) (286 :star:)
 
 #### `可视化`
 <a name="tag-可视化"></a>
-- [tt-a1i/archify](https://github.com/tt-a1i/archify) (102936 :star:)
-- [didi/LogicFlow](https://github.com/didi/LogicFlow) (11799 :star:)
-- [lukilabs/beautiful-mermaid](https://github.com/lukilabs/beautiful-mermaid) (11299 :star:)
-- [shuding/cobe](https://github.com/shuding/cobe) (6106 :star:)
-- [benjitaylor/agentation](https://github.com/benjitaylor/agentation) (5539 :star:)
-- [SSShooter/mind-elixir-core](https://github.com/SSShooter/mind-elixir-core) (3216 :star:)
-- [Innei/artideck](https://github.com/Innei/artideck) (1143 :star:)
+- [tt-a1i/archify](https://github.com/tt-a1i/archify) (103206 :star:)
+- [didi/LogicFlow](https://github.com/didi/LogicFlow) (11797 :star:)
+- [lukilabs/beautiful-mermaid](https://github.com/lukilabs/beautiful-mermaid) (11300 :star:)
+- [shuding/cobe](https://github.com/shuding/cobe) (6107 :star:)
+- [benjitaylor/agentation](https://github.com/benjitaylor/agentation) (5546 :star:)
+- [SSShooter/mind-elixir-core](https://github.com/SSShooter/mind-elixir-core) (3217 :star:)
+- [Innei/artideck](https://github.com/Innei/artideck) (1150 :star:)
 
 #### `ADB`
 <a name="tag-adb"></a>
-- [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv) (62778 :star:)
-- [liriliri/aya](https://github.com/liriliri/aya) (5607 :star:)
-- [DIYgod/pinky](https://github.com/DIYgod/pinky) (3008 :star:)
+- [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv) (62870 :star:)
+- [liriliri/aya](https://github.com/liriliri/aya) (5609 :star:)
+- [DIYgod/pinky](https://github.com/DIYgod/pinky) (3021 :star:)
 - [google/python-adb](https://github.com/google/python-adb) (1857 :star:)
 - [minhalvp/android-mcp-server](https://github.com/minhalvp/android-mcp-server) (818 :star:)
 - [electricbubble/gadb](https://github.com/electricbubble/gadb) (149 :star:)
@@ -6660,158 +6660,158 @@ MoonTVPlus 是基于 MoonTV v100 二次开发的增强版影视聚合播放器�
 
 #### `浏览器自动化`
 <a name="tag-浏览器自动化"></a>
-- [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) (60357 :star:)
-- [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) (55327 :star:)
-- [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) (31582 :star:)
-- [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite) (26102 :star:)
-- [eze-is/web-access](https://github.com/eze-is/web-access) (9511 :star:)
+- [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) (60444 :star:)
+- [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) (55441 :star:)
+- [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) (31601 :star:)
+- [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite) (26247 :star:)
+- [eze-is/web-access](https://github.com/eze-is/web-access) (9519 :star:)
 - [SawyerHood/dev-browser](https://github.com/SawyerHood/dev-browser) (6764 :star:)
 - [browser-use/qa-use](https://github.com/browser-use/qa-use) (605 :star:)
 
 #### `CLI`
 <a name="tag-cli"></a>
-- [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) (70500 :star:)
-- [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) (40465 :star:)
-- [1jehuang/jcode](https://github.com/1jehuang/jcode) (22283 :star:)
-- [openai/codex-security](https://github.com/openai/codex-security) (14561 :star:)
+- [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) (70828 :star:)
+- [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) (40497 :star:)
+- [1jehuang/jcode](https://github.com/1jehuang/jcode) (22297 :star:)
+- [openai/codex-security](https://github.com/openai/codex-security) (14567 :star:)
 - [mark3labs/mcphost](https://github.com/mark3labs/mcphost) (1587 :star:)
-- [renezander030/capcut-cli](https://github.com/renezander030/capcut-cli) (1288 :star:)
+- [renezander030/capcut-cli](https://github.com/renezander030/capcut-cli) (1294 :star:)
 - [leeguooooo/image-use](https://github.com/leeguooooo/image-use) (424 :star:)
 
 #### `UI设计`
 <a name="tag-ui设计"></a>
-- [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) (158178 :star:)
-- [jakubkrehel/skills](https://github.com/jakubkrehel/skills) (13424 :star:)
-- [ibelick/ui-skills](https://github.com/ibelick/ui-skills) (11663 :star:)
+- [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) (158538 :star:)
+- [jakubkrehel/skills](https://github.com/jakubkrehel/skills) (13498 :star:)
+- [ibelick/ui-skills](https://github.com/ibelick/ui-skills) (11685 :star:)
 - [DavidHDev/vue-bits](https://github.com/DavidHDev/vue-bits) (4685 :star:)
-- [ui-layouts/uilayouts](https://github.com/ui-layouts/uilayouts) (3892 :star:)
-- [Innei/artideck](https://github.com/Innei/artideck) (1143 :star:)
+- [ui-layouts/uilayouts](https://github.com/ui-layouts/uilayouts) (3893 :star:)
+- [Innei/artideck](https://github.com/Innei/artideck) (1150 :star:)
 
 #### `游戏开发工具`
 <a name="tag-游戏开发工具"></a>
-- [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) (41888 :star:)
-- [CoplayDev/unity-mcp](https://github.com/CoplayDev/unity-mcp) (16400 :star:)
-- [Perfare/Il2CppDumper](https://github.com/Perfare/Il2CppDumper) (9717 :star:)
-- [chongdashu/unreal-mcp](https://github.com/chongdashu/unreal-mcp) (2142 :star:)
+- [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) (41948 :star:)
+- [CoplayDev/unity-mcp](https://github.com/CoplayDev/unity-mcp) (16408 :star:)
+- [Perfare/Il2CppDumper](https://github.com/Perfare/Il2CppDumper) (9719 :star:)
+- [chongdashu/unreal-mcp](https://github.com/chongdashu/unreal-mcp) (2143 :star:)
 - [jashking/UnrealPakViewer](https://github.com/jashking/UnrealPakViewer) (1466 :star:)
-- [flutter/games](https://github.com/flutter/games) (1051 :star:)
+- [flutter/games](https://github.com/flutter/games) (1052 :star:)
 
 #### `UI组件`
 <a name="tag-ui组件"></a>
-- [pbakaus/impeccable](https://github.com/pbakaus/impeccable) (121528 :star:)
-- [DavidHDev/react-bits](https://github.com/DavidHDev/react-bits) (53375 :star:)
+- [pbakaus/impeccable](https://github.com/pbakaus/impeccable) (121827 :star:)
+- [DavidHDev/react-bits](https://github.com/DavidHDev/react-bits) (53424 :star:)
 - [AnmolSaini16/mapcn](https://github.com/AnmolSaini16/mapcn) (12415 :star:)
-- [lepoco/wpfui](https://github.com/lepoco/wpfui) (9790 :star:)
-- [Caho1/open-claude-ui](https://github.com/Caho1/open-claude-ui) (1814 :star:)
+- [lepoco/wpfui](https://github.com/lepoco/wpfui) (9792 :star:)
+- [Caho1/open-claude-ui](https://github.com/Caho1/open-claude-ui) (1816 :star:)
 - [ds-spec/detent-ui](https://github.com/ds-spec/detent-ui) (123 :star:)
 
 #### `JavaScript`
 <a name="tag-javascript"></a>
-- [juliangarnier/anime](https://github.com/juliangarnier/anime) (75479 :star:)
+- [juliangarnier/anime](https://github.com/juliangarnier/anime) (75492 :star:)
 - [codex-team/editor.js](https://github.com/codex-team/editor.js) (32013 :star:)
-- [Fei-Away/Codex-Dream-Skin](https://github.com/Fei-Away/Codex-Dream-Skin) (15527 :star:)
-- [chuspeeism/dashi-taskboard](https://github.com/chuspeeism/dashi-taskboard) (3573 :star:)
-- [yetone/rewind-for-x](https://github.com/yetone/rewind-for-x) (457 :star:)
+- [Fei-Away/Codex-Dream-Skin](https://github.com/Fei-Away/Codex-Dream-Skin) (15531 :star:)
+- [chuspeeism/dashi-taskboard](https://github.com/chuspeeism/dashi-taskboard) (3579 :star:)
+- [yetone/rewind-for-x](https://github.com/yetone/rewind-for-x) (458 :star:)
 - [zhaoolee/notes](https://github.com/zhaoolee/notes) (354 :star:)
 
 #### `代码生成`
 <a name="tag-代码生成"></a>
-- [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) (238295 :star:)
-- [openai/codex](https://github.com/openai/codex) (137255 :star:)
-- [pingdotgg/t3code](https://github.com/pingdotgg/t3code) (88470 :star:)
-- [greensock/gsap-skills](https://github.com/greensock/gsap-skills) (19496 :star:)
-- [KunAgent/Kun](https://github.com/KunAgent/Kun) (6387 :star:)
-- [leigest519/ScreenCoder](https://github.com/leigest519/ScreenCoder) (3019 :star:)
+- [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) (238432 :star:)
+- [openai/codex](https://github.com/openai/codex) (137304 :star:)
+- [pingdotgg/t3code](https://github.com/pingdotgg/t3code) (89042 :star:)
+- [greensock/gsap-skills](https://github.com/greensock/gsap-skills) (19525 :star:)
+- [KunAgent/Kun](https://github.com/KunAgent/Kun) (6385 :star:)
+- [leigest519/ScreenCoder](https://github.com/leigest519/ScreenCoder) (3020 :star:)
 
 #### `Windows`
 <a name="tag-windows"></a>
-- [zhongyang219/TrafficMonitor](https://github.com/zhongyang219/TrafficMonitor) (47196 :star:)
-- [DavidXanatos/TaskExplorer](https://github.com/DavidXanatos/TaskExplorer) (3868 :star:)
-- [RayrenSX/iPhoneMirror](https://github.com/RayrenSX/iPhoneMirror) (2326 :star:)
+- [zhongyang219/TrafficMonitor](https://github.com/zhongyang219/TrafficMonitor) (47207 :star:)
+- [DavidXanatos/TaskExplorer](https://github.com/DavidXanatos/TaskExplorer) (3870 :star:)
+- [RayrenSX/iPhoneMirror](https://github.com/RayrenSX/iPhoneMirror) (2345 :star:)
 - [shanselman/toasty](https://github.com/shanselman/toasty) (455 :star:)
 - [llccd/RDPWrapOffsetFinder](https://github.com/llccd/RDPWrapOffsetFinder) (239 :star:)
 - [kazimics/podara](https://github.com/kazimics/podara) (30 :star:)
 
 #### `Kotlin`
 <a name="tag-kotlin"></a>
-- [Droid-Deck/DroidDeck](https://github.com/Droid-Deck/DroidDeck) (23335 :star:)
-- [shihabal3amri/DiPlay](https://github.com/shihabal3amri/DiPlay) (14453 :star:)
-- [wangzan101/Mika](https://github.com/wangzan101/Mika) (10716 :star:)
-- [hxh19950701/WebViewTvLive](https://github.com/hxh19950701/WebViewTvLive) (5454 :star:)
+- [Droid-Deck/DroidDeck](https://github.com/Droid-Deck/DroidDeck) (23410 :star:)
+- [shihabal3amri/DiPlay](https://github.com/shihabal3amri/DiPlay) (14467 :star:)
+- [wangzan101/Mika](https://github.com/wangzan101/Mika) (10757 :star:)
+- [hxh19950701/WebViewTvLive](https://github.com/hxh19950701/WebViewTvLive) (5459 :star:)
 - [opencyvis/opencyvis-phone](https://github.com/opencyvis/opencyvis-phone) (425 :star:)
 - [kazimics/podara](https://github.com/kazimics/podara) (30 :star:)
 
 #### `开源`
 <a name="tag-开源"></a>
-- [nexu-io/open-design](https://github.com/nexu-io/open-design) (110880 :star:)
-- [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) (85354 :star:)
-- [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills) (22784 :star:)
-- [anomalyco/models.dev](https://github.com/anomalyco/models.dev) (7840 :star:)
-- [Tongyi-MAI/OpenGCUA](https://github.com/Tongyi-MAI/OpenGCUA) (636 :star:)
+- [nexu-io/open-design](https://github.com/nexu-io/open-design) (110990 :star:)
+- [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) (85471 :star:)
+- [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills) (22793 :star:)
+- [anomalyco/models.dev](https://github.com/anomalyco/models.dev) (7843 :star:)
+- [Tongyi-MAI/OpenGCUA](https://github.com/Tongyi-MAI/OpenGCUA) (639 :star:)
 - [kazimics/podara](https://github.com/kazimics/podara) (30 :star:)
 
 #### `视频编辑`
 <a name="tag-视频编辑"></a>
-- [OpenCut-app/OpenCut](https://github.com/OpenCut-app/OpenCut) (99832 :star:)
-- [browser-use/video-use](https://github.com/browser-use/video-use) (31896 :star:)
-- [Augani/openreel-video](https://github.com/Augani/openreel-video) (6690 :star:)
-- [AIEraDev/Clypra](https://github.com/AIEraDev/Clypra) (3414 :star:)
+- [OpenCut-app/OpenCut](https://github.com/OpenCut-app/OpenCut) (99854 :star:)
+- [browser-use/video-use](https://github.com/browser-use/video-use) (31920 :star:)
+- [Augani/openreel-video](https://github.com/Augani/openreel-video) (6697 :star:)
+- [AIEraDev/Clypra](https://github.com/AIEraDev/Clypra) (3415 :star:)
 - [tejaswigowda/ffmpeg-webCLI](https://github.com/tejaswigowda/ffmpeg-webCLI) (1483 :star:)
-- [renezander030/capcut-cli](https://github.com/renezander030/capcut-cli) (1288 :star:)
+- [renezander030/capcut-cli](https://github.com/renezander030/capcut-cli) (1294 :star:)
 
 #### `Android工具`
 <a name="tag-android工具"></a>
-- [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) (156490 :star:)
-- [termux/termux-app](https://github.com/termux/termux-app) (66261 :star:)
-- [clearw5/Auto.js](https://github.com/clearw5/Auto.js) (12848 :star:)
+- [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) (156546 :star:)
+- [termux/termux-app](https://github.com/termux/termux-app) (66295 :star:)
+- [clearw5/Auto.js](https://github.com/clearw5/Auto.js) (12847 :star:)
 - [JZ-Darkal/AndroidHttpCapture](https://github.com/JZ-Darkal/AndroidHttpCapture) (4608 :star:)
-- [modstart-lib/linkandroid](https://github.com/modstart-lib/linkandroid) (2868 :star:)
+- [modstart-lib/linkandroid](https://github.com/modstart-lib/linkandroid) (2869 :star:)
 - [alibaba/mobileperf](https://github.com/alibaba/mobileperf) (764 :star:)
 
 #### `本地优先`
 <a name="tag-本地优先"></a>
-- [nexu-io/open-design](https://github.com/nexu-io/open-design) (110880 :star:)
-- [peach-mitao/peach](https://github.com/peach-mitao/peach) (15605 :star:)
-- [kenn-io/agentsview](https://github.com/kenn-io/agentsview) (6603 :star:)
-- [JimLiu/open-artifact](https://github.com/JimLiu/open-artifact) (963 :star:)
+- [nexu-io/open-design](https://github.com/nexu-io/open-design) (110990 :star:)
+- [peach-mitao/peach](https://github.com/peach-mitao/peach) (15618 :star:)
+- [kenn-io/agentsview](https://github.com/kenn-io/agentsview) (6611 :star:)
+- [JimLiu/open-artifact](https://github.com/JimLiu/open-artifact) (989 :star:)
 - [QuintinShaw/openasr](https://github.com/QuintinShaw/openasr) (311 :star:)
 
 #### `Claude`
 <a name="tag-claude"></a>
-- [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) (37583 :star:)
-- [chuspeeism/dashi-ppt-skill](https://github.com/chuspeeism/dashi-ppt-skill) (11490 :star:)
-- [tw93/Waza](https://github.com/tw93/Waza) (7673 :star:)
+- [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) (37602 :star:)
+- [chuspeeism/dashi-ppt-skill](https://github.com/chuspeeism/dashi-ppt-skill) (11514 :star:)
+- [tw93/Waza](https://github.com/tw93/Waza) (7674 :star:)
 - [browserbase/skills](https://github.com/browserbase/skills) (3761 :star:)
-- [fengyiqicoder/awesome-fable-5.2](https://github.com/fengyiqicoder/awesome-fable-5.2) (1882 :star:)
+- [fengyiqicoder/awesome-fable-5.2](https://github.com/fengyiqicoder/awesome-fable-5.2) (1917 :star:)
 
 #### `设计系统`
 <a name="tag-设计系统"></a>
-- [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) (132138 :star:)
-- [pbakaus/impeccable](https://github.com/pbakaus/impeccable) (121528 :star:)
-- [nexu-io/open-design](https://github.com/nexu-io/open-design) (110880 :star:)
-- [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev) (6684 :star:)
-- [Caho1/open-claude-ui](https://github.com/Caho1/open-claude-ui) (1814 :star:)
+- [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) (132411 :star:)
+- [pbakaus/impeccable](https://github.com/pbakaus/impeccable) (121827 :star:)
+- [nexu-io/open-design](https://github.com/nexu-io/open-design) (110990 :star:)
+- [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev) (6694 :star:)
+- [Caho1/open-claude-ui](https://github.com/Caho1/open-claude-ui) (1816 :star:)
 
 #### `macOS`
 <a name="tag-macos"></a>
-- [seedds/nxnative](https://github.com/seedds/nxnative) (17217 :star:)
-- [darrylmorley/whatcable](https://github.com/darrylmorley/whatcable) (9485 :star:)
-- [kean/Pulse](https://github.com/kean/Pulse) (7267 :star:)
+- [seedds/nxnative](https://github.com/seedds/nxnative) (17259 :star:)
+- [darrylmorley/whatcable](https://github.com/darrylmorley/whatcable) (9488 :star:)
+- [kean/Pulse](https://github.com/kean/Pulse) (7266 :star:)
 - [oomol-lab/LockIME](https://github.com/oomol-lab/LockIME) (630 :star:)
 - [maka-agent/maka-cu](https://github.com/maka-agent/maka-cu) (48 :star:)
 
 #### `Swift`
 <a name="tag-swift"></a>
-- [matteocrippa/awesome-swift](https://github.com/matteocrippa/awesome-swift) (26410 :star:)
-- [darrylmorley/whatcable](https://github.com/darrylmorley/whatcable) (9485 :star:)
-- [kean/Pulse](https://github.com/kean/Pulse) (7267 :star:)
+- [matteocrippa/awesome-swift](https://github.com/matteocrippa/awesome-swift) (26411 :star:)
+- [darrylmorley/whatcable](https://github.com/darrylmorley/whatcable) (9488 :star:)
+- [kean/Pulse](https://github.com/kean/Pulse) (7266 :star:)
 - [oomol-lab/LockIME](https://github.com/oomol-lab/LockIME) (630 :star:)
 - [maka-agent/maka-cu](https://github.com/maka-agent/maka-cu) (48 :star:)
 
 #### `AI集成`
 <a name="tag-ai集成"></a>
-- [vercel-labs/json-render](https://github.com/vercel-labs/json-render) (19964 :star:)
-- [CoplayDev/unity-mcp](https://github.com/CoplayDev/unity-mcp) (16400 :star:)
-- [drl990114/MarkFlowy](https://github.com/drl990114/MarkFlowy) (2450 :star:)
-- [chongdashu/unreal-mcp](https://github.com/chongdashu/unreal-mcp) (2142 :star:)
+- [vercel-labs/json-render](https://github.com/vercel-labs/json-render) (19969 :star:)
+- [CoplayDev/unity-mcp](https://github.com/CoplayDev/unity-mcp) (16408 :star:)
+- [drl990114/MarkFlowy](https://github.com/drl990114/MarkFlowy) (2452 :star:)
+- [chongdashu/unreal-mcp](https://github.com/chongdashu/unreal-mcp) (2143 :star:)
 - [RavaniRoshan/winscript-mcp](https://github.com/RavaniRoshan/winscript-mcp) (8 :star:)
